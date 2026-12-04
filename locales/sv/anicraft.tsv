@@ -38,6 +38,7 @@
 	A file with this name is already there. Replace it? This can't be undone.	Det finns redan en fil med det här namnet. Vill du ersätta den? Det går inte att ångra.
 	A frame script: it runs while the movie plays. Pick it for a keyframe in the Actions panel (F9)	Ett bildruteskript: det körs medan filmen spelas upp. Välj det för en nyckelbildruta i panelen Åtgärder (F9)
 	A keyframe on the layer wherever the value changes, as if you had set each by hand	En nyckelbildruta på lagret överallt där värdet ändras, som om du hade satt var och en för hand
+	A layer's colour effect, blend mode and filters are in Properties, under Layer effects.	Ett lagers färgeffekt, blandningsläge och filter finns i Egenskaper, under Lagereffekter.
 	A leaning pen paints wider, up to twice as wide lying flat	En lutad penna målar bredare, upp till dubbelt så brett när den ligger platt
 	A light touch already paints wide	Redan en lätt beröring målar brett
 	A line whose width you can shape with the Width tool.	En linje vars bredd du kan forma med breddverktyget.
@@ -47,9 +48,14 @@
 	A Lottie animation (JSON) for web and apps.	En Lottie-animering (JSON) för webb och appar.
 	A menu entry of AniCraft's name that AniCraft didn't add is there; it is left as it is	Det finns en menypost med AniCrafts namn som AniCraft inte har lagt till; den lämnas som den är
 	A Mouth graphic symbol with ten labelled mouth shapes to redraw, placed on a face guide	En grafiksymbol, Mouth, med tio etiketterade munformer att rita om, placerad på ett hjälplager med ett ansikte
+	A movie clip or button plays its own timeline, so its first frame has no effect. Set the instance's symbol Type to Graphic in Properties to pose it frame by frame.	Ett filmklipp eller en knapp spelar upp sin egen tidslinje, så dess första bildruta har ingen effekt. Ställ in instansens symboltyp på Grafik i Egenskaper för att posera den bildruta för bildruta.
+	A name is one layer's: open Layer Properties with one layer selected to rename it	Ett namn hör till ett enda lager: öppna Lageregenskaper med ett lager markerat för att byta namn på det
+	A negative radius turns the corner inwards.	En negativ radie vänder hörnet inåt.
 	A paper grain shows through the paint, like charcoal on rough paper. The grain stays put on the stage, so strokes over each other share it	Ett papperskorn syns genom färgen, som kol på grovt papper. Kornet ligger fast på scenen, så penseldrag ovanpå varandra delar det
 	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	Ett mönster som h.llo eller \\d+ (Rusts regex-syntax; körs i linjär tid)
+	A pick makes a keyframe at the playhead first, so the frames before keep what they showed (lip-sync, pose to pose)	Ett val skapar först en nyckelbildruta vid spelmarkören, så bildrutorna före behåller det de visade (läppsynk, pose to pose)
 	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	Ett fastnålat ben, och benen det hänger i, stannar kvar medan du drar benen under det
+	A primitive is always a drawing object. Its options stay editable here after it is drawn, until its outline is reshaped by hand.	En primitiv är alltid ett ritobjekt. Dess alternativ går att redigera här även efter att den ritats, tills dess kontur formas om för hand.
 	A recovery copy of your unsaved work. If AniCraft closes unexpectedly, the next start offers it back.	En återställningskopia av ditt osparade arbete. Om AniCraft stängs oväntat erbjuds den vid nästa start.
 	A round eraser	Ett runt suddgummi
 	A round or oval tip	En rund eller oval spets
@@ -64,7 +70,9 @@
 	A symbol's first frame is set with keyframes	En symbols första bildruta anges med nyckelbildrutor
 	A template called “{name}” is in this category already: saving asks to replace it.	Det finns redan en mall som heter ”{name}” i den här kategorin: när du sparar får du frågan om du vill ersätta den.
 	A theme is a small file that names colours for the interface's roles. A theme whose text would be hard to read is not used, and says which colours to change.	Ett tema är en liten fil som namnger färger för gränssnittets roller. Ett tema vars text skulle bli svårläst används inte, och det anges vilka färger som ska ändras.
+	A whole, closed oval with no hole.	En hel, sluten oval utan hål.
 	About AniCraft	Om AniCraft
+	About AniCraft Nightly	Om AniCraft Nightly
 	actions	åtgärder
 	Actions Panel	Panelen Åtgärder
 	ActionScript 1.0 & 2.0	ActionScript 1.0 & 2.0
@@ -73,6 +81,7 @@
 	Actual size (100%)	Verklig storlek (100 %)
 	Add a point where the object is on frame {frame}, pinned to it: nothing moves now, and the object passes the point then however the path is edited	Lägg till en punkt där objektet är på bildruta {frame}, fäst vid den: inget flyttas nu, och objektet passerar punkten då hur banan än redigeras
 	Add a saved command (a .json file)	Lägg till ett sparat kommando (en .json-fil)
+	Add a set of characters to embed	Lägg till en uppsättning tecken att bädda in
 	Add a shortcut	Lägg till ett kortkommando
 	Add a shortcut for {action}	Lägg till ett kortkommando för {action}
 	Add a {property} keyframe at frame {frame}	Lägg till en nyckelbildruta för {property} vid bildruta {frame}
@@ -84,6 +93,7 @@
 	Add Bone	Lägg till ben
 	Add Camera	Lägg till kamera
 	Add camera	Lägg till kamera
+	Add change event	Lägg till händelse vid ändring
 	Add Classic Motion Guide	Lägg till klassiskt rörelsehjälplager
 	Add Colour Effect	Lägg till färgeffekt
 	Add colour stop	Lägg till färgstopp
@@ -126,11 +136,16 @@
 	Adds the brushes in a brush set file to yours	Lägger till penslarna från en penseluppsättningsfil till dina
 	Adjust Color	Justera färg
 	Adjust colour	Justera färg
+	Advanced Smooth	Avancerad utjämning
+	Advanced Straighten	Avancerad upprätning
 	Advertising	Reklam
 	After	Efter
 	After a timeline jump the keys can drift from this sound. Stream sync keeps them locked.	Efter ett hopp på tidslinjen kan nyckelbildrutorna glida ur synk med det här ljudet. Strömsynkronisering håller dem låsta.
 	After colour	Färg efter
 	Agent / contributor guide	Guide för agenter och bidragsgivare
+	AI agents can't connect	AI-agenter kan inte ansluta
+	AI agents on	AI-agenter på
+	AI apps such as Claude can edit this document while ArtCraft Launcher › Settings › AI agents is on. Their edits appear here at once and undo like your own. Only programs on this computer can connect.	AI-appar som Claude kan redigera det här dokumentet medan ArtCraft Launcher › Inställningar › AI-agenter är på. Deras redigeringar visas här direkt och ångras som dina egna. Endast program på den här datorn kan ansluta.
 	Align centre	Justera mot mitten
 	Align on Multiple Frames	Justera på flera bildrutor
 	Align Panel	Justeringspanel
@@ -138,6 +153,8 @@
 	Align to the stage instead of the selection's bounds (a single shape always aligns to the stage)	Justera mot scenen i stället för markeringens gränser (en enskild form justeras alltid mot scenen)
 	Align: to stage	Justera: mot scenen
 	Align: to the selection	Justera: mot markeringen
+	All frames	Alla bildrutor
+	All of it	Hela
 	All scenes	Alla scener
 	Allow Smoothing	Tillåt utjämning
 	Allow smoothing	Tillåt utjämning
@@ -159,6 +176,7 @@
 	An export format: find it in File › Export	Ett exportformat: finns under Arkiv › Exportera
 	An open jaw: ah, as in father and cat	Öppen käke: a, som i far och katt
 	Anchor Markers	Ankarmarkörer
+	AniCraft	AniCraft
 	AniCraft couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps.	AniCraft kunde inte öppna sitt fönster med den här datorns grafikdrivrutin ({why}). Det brukar hjälpa att uppdatera grafikdrivrutinen.
 	AniCraft couldn't open its window with this computer's graphics driver ({why}). Updating the graphics driver usually helps. If it doesn't, please attach this file to a bug report: {log}	AniCraft kunde inte öppna sitt fönster med den här datorns grafikdrivrutin ({why}). Det brukar hjälpa att uppdatera grafikdrivrutinen. Om det inte hjälper, bifoga den här filen till en felrapport: {log}
 	AniCraft couldn't start	AniCraft kunde inte starta
@@ -166,6 +184,8 @@
 	AniCraft document	AniCraft-dokument
 	AniCraft is free software: MIT OR Apache-2.0, at your option.	AniCraft är fri programvara: MIT eller Apache-2.0, efter ditt val.
 	AniCraft is in your applications menu, and opens .anicraft, .fla and .xfl files. Preferences › About removes it.	AniCraft finns i programmenyn och öppnar .anicraft-, .fla- och .xfl-filer. Inställningar › Om tar bort det.
+	AniCraft Nightly	AniCraft Nightly
+	AniCraft Nightly is updated by ArtCraft Launcher. Change its version there.	AniCraft Nightly uppdateras av ArtCraft Launcher. Byt version där.
 	AniCraft opens .anicraft, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	AniCraft öppnar .anicraft-, .fla- och .xfl-dokument och importerar SVG-teckningar, PNG- och JPEG-bilder samt WAV-, Ogg- och MP3-ljud
 	AniCraft opens one document at a time; drop the others on their own	AniCraft öppnar ett dokument i taget; släpp de andra var för sig
 	AniCraft reads video with ffmpeg, which is not on this computer: install it from ffmpeg.org.	AniCraft läser video med ffmpeg, som inte finns på den här datorn: installera det från ffmpeg.org.
@@ -192,6 +212,7 @@
 	Applied the preset “{name}” — {undo} to undo	Använde förinställningen ”{name}” – {undo} för att ångra
 	Apply a preset	Använd en förinställning
 	Apply Style	Använd stil
+	Apply to	Använd på
 	Apply to Fill	Använd på fyllning
 	Apply to Stroke	Använd på kontur
 	Apply: {filters} (replaces the filters)	Använd: {filters} (ersätter filtren)
@@ -279,6 +300,9 @@
 	Bone: {name}	Ben: {name}
 	Both channels	Båda kanalerna
 	Bottom 9-slice guide	Nedre stödlinje för 9-delning
+	Bottom corners	Nedre hörn
+	Bottom-left corner radius	Hörnradie nere till vänster
+	Bottom-right corner radius	Hörnradie nere till höger
 	Box	Ruta
 	Break Apart	Bryt isär
 	broken tween	bruten interpolering
@@ -296,6 +320,7 @@
 	Brush size {size} px	Penselstorlek {size} px
 	Brush smoothing	Penselutjämning
 	Brush Stroke	Penseldrag
+	Built from commit {commit}	Byggd från commit {commit}
 	built in	inbyggt
 	Built-in	Inbyggd
 	Built-in Presets	Inbyggda förinställningar
@@ -324,6 +349,8 @@
 	Can't open {file}: {why}	Det går inte att öppna {file}: {why}
 	Cancelled	Avbrutet
 	cancelling	avbryter
+	cannot read back the nightly Windows identity: {e}	kan inte läsa tillbaka nightly-versionens Windows-identitet: {e}
+	cannot set the nightly Windows identity: {e}	kan inte ange nightly-versionens Windows-identitet: {e}
 	Cap	Linjeslut
 	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	Celler längs bildmaterialets längre sida: fler ger mjukare böjning, färre går snabbare
 	Centre	Centrera
@@ -334,6 +361,8 @@
 	Channel measured	Uppmätt kanal
 	Character position	Teckenposition
 	Character turnaround	Turnaround för figur
+	characters	tecken
+	Characters to embed	Tecken att bädda in
 	Check again	Kontrollera igen
 	Check for Updates	Sök efter uppdateringar
 	Check for Updates…	Sök efter uppdateringar…
@@ -373,10 +402,12 @@
 	Click a shape to give it the current stroke colour and width.	Klicka på en form för att ge den aktuell konturfärg och bredd.
 	Click a shape to give it this line.	Klicka på en form för att ge den den här linjen.
 	Click a shape to set the text along its outline. Esc cancels.	Klicka på en form för att placera texten längs dess kontur. Esc avbryter.
+	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); Alt-drag an anchor to pull out curve handles; drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay), and so does the path of text on a path (the text follows).	Klicka på en form för att visa dess punkter; på en sammanfogad ritning visas punkterna för allt som är kopplat till den. Dra punkter eller handtag för att omforma (en delad punkt flyttar alla former som har den; en mjuk punkts handtag hålls i linje, Alt flyttar ett ensamt); Alt-dra ett ankare för att dra ut kurvhandtag; dra en linje eller fyllning för att flytta allt som är kopplat. Shift lägger till i punktmarkeringen, dra på tom yta för att markera punkter med en markeringsram, piltangenterna flyttar dem stegvis. Dubbelklicka på en kant för att lägga till en punkt, Delete tar bort punkter och högerklick gör en punkt mjuk eller till ett hörn. En rörelsebanas punkter redigeras på samma sätt (dess ändpunkter ligger kvar), liksom banan för text längs en bana (texten följer med).
 	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	Klicka på en form för att visa dess punkter; på en sammanfogad ritning visas punkterna för allt som är kopplat till den. Dra punkter eller handtag för att omforma (en delad punkt flyttar alla former som har den; en mjuk punkts handtag hålls i linje, Alt flyttar ett ensamt); dra en linje eller fyllning för att flytta allt som är kopplat. Shift lägger till i punktmarkeringen, dra på en tom yta för att markera punkter med markeringsram, och piltangenterna flyttar dem stegvis. Dubbelklicka på en kant för att lägga till en punkt, Delete tar bort punkter och högerklick gör en punkt mjuk eller till ett hörn. En rörelsebanas punkter redigeras på samma sätt (dess ändar ligger kvar).
 	Click a shape with a gradient or bitmap fill to show its handles. Drag the centre to move the fill, the square to change its width, the circle to change its size, the knob to rotate it (Shift: 15° steps) and, on a radial gradient, the triangle to move its focal point. A bitmap fill also has a square for its height and diamonds to skew it. Each drag is one undo step.	Klicka på en form med gradient- eller bitmappsfyllning för att visa dess handtag. Dra mitten för att flytta fyllningen, fyrkanten för att ändra bredden, cirkeln för att ändra storleken, ratten för att rotera den (Shift: steg om 15°) och, på en radiell gradient, triangeln för att flytta brännpunkten. En bitmappsfyllning har också en fyrkant för höjden och romber för att skeva den. Varje dragning är ett ångringssteg.
 	Click a shape…	Klicka på en form…
 	Click again to delete it; this can't be undone	Klicka igen för att ta bort den; det går inte att ångra
+	Click an area of colour in a bitmap that has been broken apart (Modify › Break Apart) to select it.	Klicka på ett färgområde i en bitmapp som har brutits isär (Ändra › Bryt isär) för att markera det.
 	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	Klicka innanför en kontur för att fylla den (på lagrets linjer) eller på en fyllning för att byta dess färg. Mellanrumsstorleken täpper till små öppningar.
 	Click the curve to add a point. Drag a point or handle; double-click a point for smooth or corner, right-click to delete it.	Klicka på kurvan för att lägga till en punkt. Dra en punkt eller ett handtag; dubbelklicka på en punkt för mjuk eller hörn, högerklicka för att ta bort den.
 	Click the curve to add a point; drag points and handles. Keys: [ ] pick a point, arrows move it, S smooth or corner, + add, Delete remove.	Klicka på kurvan för att lägga till en punkt; dra punkter och handtag. Tangenter: [ ] väljer en punkt, pilarna flyttar den, S mjuk eller hörn, + lägger till, Delete tar bort.
@@ -387,6 +418,7 @@
 	Click to change · right-click to remove	Klicka för att ändra · högerklicka för att ta bort
 	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	Klicka för att gå tillbaka till det här steget · Ctrl+klick väljer det för Spara som kommando, Shift+klick ett intervall
 	Click to place corner points, drag to pull smooth handles (Alt moves one handle, Shift keeps 45° steps). Click the first point to close; Enter, Esc or a double-click finishes. Click the last point to make it a corner, drag from it for a new handle, Alt-drag it to draw its curve again; Backspace removes it. On a selected path: click a point to make it a corner and again to delete it, click the outline to add a point, click an open end to continue it. Ctrl-click a path to select it. Points snap to points and lines while Snap to Objects is on.	Klicka för att placera hörnpunkter, dra för att dra ut mjuka handtag (Alt flyttar ett handtag, Shift håller steg om 45°). Klicka på den första punkten för att sluta banan; Enter, Esc eller ett dubbelklick avslutar. Klicka på den senaste punkten för att göra den till ett hörn, dra från den för ett nytt handtag, Alt-dra den för att rita om dess kurva; Backspace tar bort den. På en markerad bana: klicka på en punkt för att göra den till ett hörn och igen för att ta bort den, klicka på konturen för att lägga till en punkt, klicka på en öppen ände för att fortsätta den. Ctrl-klicka på en bana för att markera den. Punkter fästs mot punkter och linjer när Fäst mot objekt är på.
+	Click to place each corner of a straight-sided area. Double-click, press Enter or click the first corner to close it; Backspace takes the last corner back, Esc cancels.	Klicka för att placera varje hörn av ett område med raka sidor. Dubbelklicka, tryck på Enter eller klicka på det första hörnet för att sluta det; Backspace tar bort det senaste hörnet, Esc avbryter.
 	Click to select, drag to move, drag on empty space to marquee-select. Shift adds to the selection.	Klicka för att markera, dra för att flytta, dra på en tom yta för att markera med markeringsram. Shift lägger till i markeringen.
 	Click to set the fill	Klicka för att ange fyllning
 	Click to set the stroke	Klicka för att ange kontur
@@ -394,12 +426,14 @@
 	Click to zoom in, Alt-click to zoom out. Ctrl+wheel zooms anywhere.	Klicka för att zooma in, Alt-klicka för att zooma ut. Ctrl+hjul zoomar var som helst.
 	Clip Content Outside the Stage	Beskär innehåll utanför scenen
 	Clip content outside the stage	Beskär innehåll utanför scenen
+	Clockwise from three o'clock. Equal start and end angles draw the whole oval.	Medurs från klockan tre. Lika start- och slutvinkel ritar hela ovalen.
 	Close All Documents	Stäng alla dokument
 	Close Document	Stäng dokumentet
 	Close folder	Stäng mapp
 	Close large gaps	Täpp till stora mellanrum
 	Close medium gaps	Täpp till medelstora mellanrum
 	Close Others	Stäng övriga
+	Close path	Stäng bana
 	Close small gaps	Täpp till små mellanrum
 	Close Tab Group	Stäng flikgrupp
 	Close Window	Stäng fönster
@@ -447,9 +481,11 @@
 	Convert Audio to Keyframes	Konvertera ljud till nyckelbildrutor
 	Convert audio to keyframes	Konvertera ljud till nyckelbildrutor
 	Convert Audio to Keyframes: the sound's loudness keys an object's scale, alpha, position, rotation or first frame	Konvertera ljud till nyckelbildrutor: ljudets ljudstyrka sätter nyckelbildrutor för ett objekts skala, alfa, position, rotation eller första bildruta
+	Convert Lines to Fills	Konvertera linjer till fyllningar
 	Convert Motion Path Point	Konvertera rörelsebanepunkt
 	Convert to Symbol	Konvertera till symbol
 	Convert to Symbol…	Konvertera till symbol…
+	Converted to {kind} “{name}” and created a motion tween — {undo} to undo	Konverterade till {kind} ”{name}” och skapade en rörelseinterpolering – {undo} för att ångra
 	Copied from AniCraft	Kopierat från AniCraft
 @plural	Copied {n} element. Paste in Place ({key}) puts it back on its keyframe.|Copied {n} elements. Paste in Place ({key}) puts each back on its keyframe.	Kopierade {n} element. Klistra in på plats ({key}) lägger tillbaka det på sin nyckelbildruta.|Kopierade {n} element. Klistra in på plats ({key}) lägger tillbaka vart och ett på sin nyckelbildruta.
 @plural	Copied {n} frame|Copied {n} frames	Kopierade {n} bildruta|Kopierade {n} bildrutor
@@ -480,10 +516,14 @@
 	CPU (reference)	CPU (referens)
 	CPU for {reason}	CPU för {reason}
 	Create Classic Tween	Skapa klassisk interpolering
+	Create keyframe	Skapa nyckelbildruta
 	Create Motion Tween	Skapa rörelseinterpolering
 	Create new	Skapa ny
+	Create New Symbol	Skapa ny symbol
+	Create Object	Skapa objekt
 	Create Shape Tween	Skapa forminterpolering
 	Create tween	Skapa interpolering
+	Created symbol “{name}” — {undo} to undo	Skapade symbolen ”{name}” – {undo} för att ångra
 	Ctrl+click steps to save them as a command	Ctrl+klicka på steg för att spara dem som ett kommando
 	Current document	Aktuellt dokument
 	Current frame	Aktuell bildruta
@@ -498,6 +538,7 @@
 	Custom width	Anpassad bredd
 	Cut Frames	Klipp ut bildrutor
 	Cut on Multiple Frames	Klipp ut på flera bildrutor
+	Cut the sound at the playhead into two keyframes, each with its own sound settings	Dela ljudet vid spelmarkören i två nyckelbildrutor, var och en med egna ljudinställningar
 @plural	Cut {n} element from the frames between the markers. {undo} to undo.|Cut {n} elements from the frames between the markers. {undo} to undo.	Klippte ut {n} element från bildrutorna mellan markörerna. {undo} för att ångra.|Klippte ut {n} element från bildrutorna mellan markörerna. {undo} för att ångra.
 @plural	Cut {n} frame — {undo} to undo|Cut {n} frames — {undo} to undo	Klippte ut {n} bildruta — {undo} för att ångra|Klippte ut {n} bildrutor — {undo} för att ångra
 	Dab spacing	Avtrycksavstånd
@@ -580,6 +621,7 @@
 	Discard…	Släng…
 	Distribute Horizontal Centers	Fördela vågräta mittpunkter
 	Distribute Vertical Centers	Fördela lodräta mittpunkter
+	Do something each time the viewer types in this field	Gör något varje gång tittaren skriver i det här fältet
 	Dock	Docka
 	Dock Above the Stage	Docka ovanför scenen
 	Dock Below the Stage	Docka nedanför scenen
@@ -599,7 +641,10 @@
 	Down: the button while it is pressed	Ned: knappen medan den är nedtryckt
 	Downloading and verifying the update…	Hämtar och verifierar uppdateringen…
 	Drag	Dra
-	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	Dra i ett handtag för att skala (Shift behåller proportionerna, Alt skalar från mitten), i en linje mellan handtagen för att skeva (Alt skevar kring mitten), strax utanför ett hörn för att rotera (Shift fäster i steg om 15°) och inuti för att flytta.
+	Drag a corner to reshape the selection (Shift tapers it), or a side's handle to move the side.	Dra i ett hörn för att omforma markeringen (Shift gör den avsmalnande), eller i en sidas handtag för att flytta sidan.
+	Drag a freehand loop round what to select.	Dra en frihandsslinga runt det som ska markeras.
+	Drag a freehand loop to select the parts of raw shapes inside it and objects wholly inside it. Shift adds to the selection, Esc cancels. The options change the mode: Polygon selects a straight-sided area from clicked corners, Magic Wand an area of colour in a broken-apart bitmap.	Dra en frihandsslinga för att markera de delar av råa former som ligger inuti den och objekt som ligger helt inuti den. Shift lägger till i markeringen, Esc avbryter. Alternativen byter läge: Polygon markerar ett område med raka sidor utifrån klickade hörn, Trollstav ett färgområde i en isärbruten bitmapp.
+	Drag a handle to scale (Shift keeps proportions, Alt scales from the centre), a line between handles to skew (Alt skews about the centre), just outside a corner to rotate (Shift snaps 15°, Alt rotates about the opposite corner), inside to move.	Dra i ett handtag för att skala (Shift behåller proportionerna, Alt skalar från mitten), i en linje mellan handtagen för att skeva (Alt skevar kring mitten), strax utanför ett hörn för att rotera (Shift fäster i steg om 15°, Alt roterar kring motsatt hörn) och inuti för att flytta.
 	Drag a key sideways to move it in time, or up or down to change it; drag a handle to shape the ease. Shift-click picks more keys, Left and Right move them a frame. Double-click to add a key.	Dra en nyckel i sidled för att flytta den i tid, eller uppåt eller nedåt för att ändra den; dra i ett handtag för att forma hastighetskurvan. Shift-klicka för att välja fler nycklar, Vänsterpil och Högerpil flyttar dem en bildruta. Dubbelklicka för att lägga till en nyckel.
 	Drag a layer along its track, or type its depth. The diamond keys the depth on this frame.	Dra ett lager längs dess spår eller skriv in dess djup. Romben sätter en nyckel för djupet i den här bildrutan.
 	Drag a panel's tab to dock it on any side, stack it with others or float it	Dra en panels flik för att docka den på valfri sida, stapla den med andra eller göra den flytande
@@ -613,6 +658,7 @@
 	Drag over the shape to brush this bone's influence onto its points, shown as a heat map: blue none, red all. Off: click or box points to bind them	Dra över formen för att måla det här benets påverkan på dess punkter, visad som en värmekarta: blå ingen, röd full. Av: klicka på punkter eller dra en ruta runt dem för att binda dem
 	Drag pins with the Asset Warp tool to bend the artwork; a pin moved at another frame keys it, and pins tween.	Dra nålar med resursförvrängningsverktyget för att böja bildmaterialet; en nål som flyttas i en annan bildruta blir en nyckel, och nålar interpoleras.
 	Drag the handles to bend the shapes. Squares move a corner, circles bend a side.	Dra i handtagen för att böja formerna. Fyrkanter flyttar ett hörn, cirklar böjer en sida.
+	Drag the path's points to reshape it; the text follows.	Dra banans punkter för att omforma den; texten följer med.
 	Drag the tab to dock the panel elsewhere, stack it with others or float it	Dra fliken för att docka panelen på ett annat ställe, stapla den med andra eller göra den flytande
 	Drag to another layer to make it the parent of {name}; click to pick one	Dra till ett annat lager för att göra det till överordnat lager för {name}; klicka för att välja ett
 	Drag to change the order (filters apply from the top down)	Dra för att ändra ordningen (filtren tillämpas uppifrån och ned)
@@ -621,7 +667,11 @@
 	Drag to dock the whole window; drag a tab to move one panel	Dra för att docka hela fönstret; dra en flik för att flytta en panel
 	Drag to draw a line in the stroke colour whose width follows the pen's pressure and the brush's tapers. Shape it afterwards with the Width tool. [ and ] change the size; the options set the brush and its pressure curve.	Dra för att rita en linje i konturfärgen vars bredd följer pennans tryck och penselns avsmalningar. Forma den sedan med breddverktyget. [ och ] ändrar storleken; alternativen anger penseln och dess tryckkurva.
 	Drag to draw a line. Shift snaps to 45°.	Dra för att rita en linje. Shift fäster i 45°.
+	Drag to draw a rectangle whose corner radii stay editable in Properties after it is drawn. Shift draws a square, Alt draws from the centre.	Dra för att rita en rektangel vars hörnradier går att redigera i Egenskaper efter att den ritats. Shift ritar en kvadrat, Alt ritar från mitten.
+	Drag to draw a rectangle. Shift draws a square, Alt draws from the centre.	Dra för att rita en rektangel. Shift ritar en kvadrat, Alt ritar från mitten.
 	Drag to draw a rectangle. Shift draws a square.	Dra för att rita en rektangel. Shift ritar en kvadrat.
+	Drag to draw an oval whose start angle, end angle and inner radius stay editable in Properties after it is drawn. Shift draws a circle, Alt draws from the centre.	Dra för att rita en oval vars startvinkel, slutvinkel och inre radie går att redigera i Egenskaper efter att den ritats. Shift ritar en cirkel, Alt ritar från mitten.
+	Drag to draw an oval. Shift draws a circle, Alt draws from the centre.	Dra för att rita en oval. Shift ritar en cirkel, Alt ritar från mitten.
 	Drag to draw an oval. Shift draws a circle.	Dra för att rita en oval. Shift ritar en cirkel.
 	Drag to draw freehand. The options bar sets Smooth, Straighten or Ink.	Dra för att rita fritt. I alternativfältet väljer du Mjuk, Räta upp eller Tryckfärg.
 	Drag to erase lines and fills drawn with Object Drawing off (drawing objects and symbols are kept). [ and ] change the size; the options set the shape and erase mode, and the Faucet deletes a whole fill or line with a click. Double-click the tool to erase everything on the stage.	Dra för att radera linjer och fyllningar som ritats med Objektritning av (ritobjekt och symboler behålls). [ och ] ändrar storleken; alternativen anger formen och raderingsläget, och Kranen tar bort en hel fyllning eller linje med ett klick. Dubbelklicka på verktyget för att radera allt på scenen.
@@ -660,6 +710,8 @@
 	Each selected object turns, scales and skews about the centre of its own box	Varje markerat objekt roteras, skalas och skevas kring mitten av sin egen ruta
 	Each selected object turns, scales and skews where it stands: a symbol or group about its registration point, anything else about its centre	Varje markerat objekt roteras, skalas och skevas där det står: en symbol eller grupp kring sin registreringspunkt, allt annat kring sin mittpunkt
 	Each step is a band of the fill's colour, fainter the farther out. Works best on a fill without an outline.	Varje steg är ett band i fyllningens färg, svagare ju längre ut. Fungerar bäst på en fyllning utan kontur.
+	Earlier	Tidigare
+	Earlier frames	Tidigare bildrutor
 	early alpha	tidig alfa
 	Ease	Hastighetskurva
 	Ease curve, {count} points. [ and ] pick a point, the arrows move it, S makes it smooth or a corner, + adds one, Delete removes it	Hastighetskurva, {count} punkter. [ och ] väljer en punkt, piltangenterna flyttar den, S gör den mjuk eller till ett hörn, + lägger till en, Delete tar bort den
@@ -673,6 +725,8 @@
 	Edit Ease…	Redigera easing…
 	Edit Envelope — {name}	Redigera volymkurva — {name}
 	Edit Envelope: the volume of each channel over the sound's time	Redigera volymkurva: volymen i varje kanal under ljudets längd
+	Edit Envelope: the volume of each channel over the sound's time, and its in and out points	Redigera kuvert: volymen för varje kanal över ljudets tid, samt dess in- och ut-punkter
+	Edit Envelope…	Redigera kuvert…
 	Edit event	Redigera händelse
 	Edit Grid	Redigera rutnät
 	Edit Guides	Redigera stödlinjer
@@ -681,6 +735,7 @@
 	Edit Multiple Frames moves, transforms, aligns, deletes, copies and pastes artwork on several keyframes; for this, turn it off and work frame by frame.	Redigera flera bildrutor flyttar, transformerar, justerar, raderar, kopierar och klistrar in bildmaterial på flera nyckelbildrutor; för det här stänger du av det och arbetar bildruta för bildruta.
 	Edit Multiple Frames: the keyframes between the onion markers show at full strength. Select and drag artwork to move it on all of them; drag the markers on the frame ruler to choose the frames.	Redigera flera bildrutor: nyckelbildrutorna mellan lökskalsmarkörerna visas med full styrka. Markera och dra bildmaterial för att flytta det på alla; dra markörerna på bildrutelinjalen för att välja bildrutor.
 	Edit Multiple Frames: {first}–{last}	Redigera flera bildrutor: {first}–{last}
+	Edit Path	Redigera bana
 	Edit script	Redigera skript
 	Edit sound envelope	Redigera ljudets volymkurva
 	Edit Symbol	Redigera symbol
@@ -692,12 +747,16 @@
 	Edit this saved ease	Redigera den här sparade easingen
 	Edit what it does on clicks and the pointer ({key})	Redigera vad den gör vid klick och med pekaren ({key})
 	Edits show immediately; heavy scenes render in the background with an outline preview.	Ändringar visas direkt; tunga scener renderas i bakgrunden med förhandsgranskning i konturläge.
+	Effects apply to layers that draw artwork: a folder, the camera, a mask or a guide layer takes none.	Effekter gäller lager som ritar bildmaterial: en mapp, kameran, en mask eller ett hjälplager tar inga.
+	Embed characters	Bädda in tecken
+	Embed nothing: the page draws changed text with the browser's fonts	Bädda inte in något: sidan ritar ändrad text med webbläsarens typsnitt
 	Empty frame — press F7 for a blank keyframe	Tom bildruta – tryck på F7 för en tom nyckelbildruta
 	Empty text	Tom text
 	Enable	Aktivera
 	Enable All	Aktivera alla
 	Enable guides for 9-slice scaling	Aktivera stödlinjer för 9-delad skalning
 	Enable springs	Aktivera fjädring
+	End angle	Slutvinkel
 	End the name in .webm (VP9) or .mp4 (H.264). AniCraft uses the ffmpeg on this computer.	Avsluta namnet med .webm (VP9) eller .mp4 (H.264). AniCraft använder ffmpeg på den här datorn.
 	Engine crates (source)	Motorns crates (källkod)
 	Enter applies · Esc cancels · one undo step	Enter verkställer · Esc avbryter · ett ångrasteg
@@ -715,6 +774,7 @@
 	Erase mode	Suddläge
 	Erase Normal	Sudda normalt
 	Erase Selected Fills	Sudda markerade fyllningar
+	Erase with the Brush tool's size, shape, angle and roundness; changing the size with either tool changes both	Radera med penselverktygets storlek, form, vinkel och rundhet; om du ändrar storleken med det ena verktyget ändras båda
 @plural	Erased everything at frame {frame} ({n} element). {undo} to undo.|Erased everything at frame {frame} ({n} elements). {undo} to undo.	Raderade allt vid bildruta {frame} ({n} element). {undo} för att ångra.|Raderade allt vid bildruta {frame} ({n} element). {undo} för att ångra.
 	Erased the lines and fills. {undo} to undo. Symbols and drawing objects are kept: double-click one with the Selection tool to erase inside it.	Linjerna och fyllningarna suddades ut. {undo} för att ångra. Symboler och ritobjekt behålls: dubbelklicka på ett med markeringsverktyget för att sudda inuti det.
 	Erased. {undo} to undo.	Utsuddat. {undo} för att ångra.
@@ -786,6 +846,7 @@
 	Exported {path} ({secs} s).	Exporterade {path} ({secs} s).
 	Exported {path} ({secs} s). No sounds play in that range, so the file is silent.	Exporterade {path} ({secs} s). Inga ljud spelas i det omfånget, så filen är tyst.
 	Exported {path} ({size} KB)	Exporterade {path} ({size} KB)
+	Exported {path} to your downloads	Exporterade {path} till dina hämtade filer
 	Extend	Förläng
 	Extra start gap	Extra mellanrum i början
 	Fade by Distance	Tona efter avstånd
@@ -807,6 +868,8 @@
 	File › Start Screen brings it back	Arkiv › Startskärm visar den igen
 	Files go beside the document, in {folder}	Filerna sparas bredvid dokumentet, i {folder}
 	Files go to your downloads (several as one ZIP).	Filerna hamnar bland dina hämtade filer (flera som en ZIP).
+	Fill alpha	Fyllningsalfa
+	Fill alpha: 0 % is clear, 100 % opaque	Fyllningsalfa: 0 % är genomskinligt, 100 % ogenomskinligt
 	Fill bitmap	Bitmapp för fyllning
 	Fill Colour	Fyllnadsfärg
 	Fill colour	Fyllnadsfärg
@@ -851,6 +914,7 @@
 	Focused point	Fokuserad punkt
 	Fold Group	Fäll ihop grupp
 	Fold this panel group	Fäll ihop den här panelgruppen
+	Fold {filter}	Fäll ihop {filter}
 @plural	Folder · {n} item|Folder · {n} items	Mapp · {n} objekt|Mapp · {n} objekt
 @plural	Folder · {n} layer|Folder · {n} layers	Mapp · {n} lager|Mapp · {n} lager
 	Folders and guide layers don't run actions. Pick another layer in the timeline.	Mappar och hjälplager kör inga åtgärder. Välj ett annat lager i tidslinjen.
@@ -869,12 +933,15 @@
 	for	för
 	Formats	Format
 	Frame	Bildruta
+	Frame Colour Effect	Färgeffekt för bildruta
 	Frame for the {mouth} mouth	Bildruta för munformen {mouth}
 	Frame Label	Bildruteetikett
 	Frame label	Bildruteetikett
 	Frame labels	Bildruteetiketter
 	Frame labels survive frames being added or moved	Bildruteetiketter följer med när bildrutor läggs till eller flyttas
 	Frame number	Bildrutenummer
+	Frame Picker	Bildrutsväljare
+	Frame Picker Panel	Panelen Bildrutsväljare
 	Frame rate	Bildfrekvens
 	Frame rate, and the time the last picture took to draw	Bildfrekvens och tiden det tog att rita den senaste bilden
 	Frame rate: click to type frames per second, or drag	Bildfrekvens: klicka för att skriva in bilder per sekund, eller dra
@@ -898,7 +965,10 @@
 	Frame {frame} · {seconds} s · X {x} Y {y} · {keys}	Bildruta {frame} · {seconds} s · X {x} Y {y} · {keys}
 	Frame {frame}: {label}	Bildruta {frame}: {label}
 	frame {number}	bildruta {number}
+	Frame {n}	Bildruta {n}
+	Frame {n}: {label}	Bildruta {n}: {label}
 	Frames	Bildrutor
+	Frames as pictures in a grid	Bildrutor som bilder i ett rutnät
 	Frames between keys	Bildrutor mellan nyckelbildrutor
 	Frames farther from the playhead are fainter	Bildrutor längre från spelmarkören visas svagare
 	Frames here don't run (graphic and button timelines, guide layers); the script is kept with the document.	Bildrutor här körs inte (grafik- och knapptidslinjer, hjälplager); skriptet sparas med dokumentet.
@@ -909,7 +979,9 @@
 	Frames quieter than this share of the loudest frame are silence: the mouth rests, or closes for a short stop	Bildrutor som är tystare än den här andelen av den starkaste bildrutan räknas som tystnad: munnen vilar eller stängs vid en kort paus
 	Frames quieter than this share of the loudest frame count as silence: raise it to ignore background noise	Bildrutor som är tystare än den här andelen av den starkaste bildrutan räknas som tystnad: höj värdet för att ignorera bakgrundsbrus
 	Frames read	Lästa bildrutor
+	Frames shown each second	Bildrutor som visas per sekund
 	Frames that repeat the one before are stored once, shown longer.	Bildrutor som upprepar den föregående sparas en gång och visas längre.
+	Frames to show	Bildrutor att visa
 	Frames {a}–{b}	Bildrutor {a}–{b}
 	From {file}	Från {file}
 	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	Vyer framifrån, i trekvartsprofil, från sidan och bakifrån sida vid sida, på stödlinjer i huvudhöjder för en figur som är åtta huvuden hög
@@ -953,6 +1025,7 @@
 	Guides in this scene	Stödlinjer i den här scenen
 	Guides x	Stödlinjer x
 	Guides y	Stödlinjer y
+	Handles can't be pulled out of a point where more than two lines meet.	Handtag kan inte dras ut ur en punkt där fler än två linjer möts.
 	Handles in line (S); off: a corner	Handtag i linje (S); av: ett hörn
 	HD video	HD-video
 	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	Hörs i {time} ({why}). Förinställningarna formas över den här tiden; om du redigerar en blir den Anpassad.
@@ -967,6 +1040,7 @@
 	Hide Panels	Dölj paneler
 	Hide Panels / Show Panels	Dölj paneler / Visa paneler
 	High contrast	Hög kontrast
+	Higher values drop more points and allow curves to move slightly further from the original	Högre värden tar bort fler punkter och låter kurvorna avvika lite mer från originalet
 	Highlight	Högdager
 	History Panel	Historikpanel
 button state	Hit	Träffyta
@@ -979,8 +1053,10 @@ button state	Hit	Träffyta
 	Horizontal spacing	Horisontellt avstånd
 	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	Håll pekaren över en kontur för att se dess breddpunkter. Dra i en punkts handtag för att göra konturen bredare eller smalare där (Alt: bara en sida), dra i dess prick för att flytta den längs konturen, eller dra var som helst på konturen för att lägga till en punkt. Klicka på en punkt och tryck på Delete för att ta bort den.
 	How closely the outlines follow the pixels: Pixels follows them exactly, Very Smooth rounds them most	Hur nära konturlinjerna följer pixlarna: Pixlar följer dem exakt, Mycket mjuk rundar av dem mest
+	How closely the selection's edge follows the pixels: Pixels follows every one, Smooth evens out stair steps.	Hur nära markeringens kant följer pixlarna: Pixlar följer varenda en, Mjuk jämnar ut trappsteg.
 	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	Hur hörnen vänder: skarpa (Gering), rundade eller avskurna (Fasat)
 	How deep the points are: near 0 they are thin spikes, at 1 the star is the polygon through its tips.	Hur djupa spetsarna är: nära 0 är de tunna piggar, vid 1 är stjärnan polygonen genom spetsarna.
+	How far a pixel's colour may be from the clicked pixel's and still be selected with it: 0 takes only the same colour, 200 nearly any.	Hur långt en pixels färg får ligga från den klickade pixelns och ändå markeras med den: 0 tar bara samma färg, 200 nästan vilken som helst.
 	How far behind the stage this layer is: through the camera a deeper layer moves and zooms less, and draws behind nearer ones. Negative is in front.	Hur långt bakom scenen lagret ligger: genom kameran rör sig och zoomar ett djupare lager mindre, och det ritas bakom närmare lager. Negativa värden ligger framför.
 	How far the fill's edge moves, in stage pixels	Hur långt fyllningens kant flyttas, i scenpixlar
 	How far the joint has slid at the playhead, from where it was drawn	Hur långt leden har glidit vid spelmarkören, från där den ritades
@@ -1025,9 +1101,15 @@ button state	Hit	Träffyta
 	Import to Stage…	Importera till scen…
 	Import Video	Importera video
 	Import video (frames in the document, or a reference layer for tracing)	Importera video (bildrutor i dokumentet eller ett referenslager att rita av)
+	Imported	Importerad
+	Imported from {path}. Saving makes a new AniCraft document; the original is never changed.	Importerad från {path}. När du sparar skapas ett nytt AniCraft-dokument; originalet ändras aldrig.
 	Importing Video	Importerar video
 	Importing video runs ffmpeg, which a web browser can't start: use the desktop app, or import the frames as PNG images	Videoimport kör ffmpeg, som en webbläsare inte kan starta: använd skrivbordsappen eller importera bildrutorna som PNG-bilder
 	in	in
+	In	In
+	In point	In-punkt
+	In point · drag to cut the start of the sound	In-punkt · dra för att klippa bort början av ljudet
+	In point: the sound starts {time} in	In-punkt: ljudet börjar efter {time}
 	In silence	Vid tystnad
 	In the browser: settings are kept in this site's storage	I webbläsaren: inställningarna sparas i webbplatsens lagring
 	in use	används
@@ -1038,7 +1120,10 @@ button state	Hit	Träffyta
 	Ink	Bläck
 	Ink Bottle	Bläckflaska
 	Inner	Inre
+	Inner radius	Inre radie
 	Input text	Inmatningstext
+	Input text (unnamed)	Inmatningstext (namnlös)
+	Input text “{name}”	Inmatningstext ”{name}”
 	Insert blank keyframe	Infoga tom nyckelbildruta
 	Insert frame	Infoga bildruta
 	Insert keyframe	Infoga nyckelbildruta
@@ -1084,6 +1169,7 @@ button state	Hit	Träffyta
 	Keep area: follows Scale X	Behåll ytan: följer Skala X
 	Keep area: follows Scale Y	Behåll ytan: följer Skala Y
 	Keep it at the top of the list	Behåll den överst i listan
+	Keep simplifying until the point count stops dropping	Fortsätt förenkla tills antalet punkter slutar minska
 	Keep the markers on their frames instead of moving them with the playhead	Låt markörerna ligga kvar på sina bildrutor i stället för att flytta dem med spelmarkören
 	Keep the picked steps as a command in the Commands menu, to run on any selection	Spara de valda stegen som ett kommando i menyn Kommandon, att köra på valfri markering
 	Keep these filters under a name, for any document	Spara de här filtren under ett namn, för alla dokument
@@ -1105,6 +1191,7 @@ button state	Hit	Träffyta
 	Keyframe at {frame} · {frames} · {elements}	Nyckelbildruta vid {frame} · {frames} · {elements}
 	Keyframes	Nyckelbildrutor
 	Keyframes Only	Endast nyckelbildrutor
+	Keyframes only	Endast nyckelbildrutor
 	Keys	Nycklar
 	Keys go to the movie	Tangenttryck går till filmen
 	keys stay (Shift)	nycklar ligger kvar (Shift)
@@ -1118,16 +1205,19 @@ left channel	L	L
 	Last frame	Sista bildrutan
 	Last key of the span	Sista nyckeln i intervallet
 	Later	Senare
+	Later frames	Senare bildrutor
 	Later keeps them: File › Recover Autosaved Documents… brings this back.	Med Senare behålls de: Arkiv › Återställ autosparade dokument… tar tillbaka det här.
 	Layer Colour	Lagerfärg
 	Layer colour	Lagerfärg
 	Layer colour as hex	Lagerfärg som hex
+	Layer Colour Effect	Färgeffekt för lager
 	Layer colour {hex}	Lagerfärg {hex}
 	Layer colour: its outlines and its bar on the timeline	Lagerfärg: dess konturlinjer och dess fält i tidslinjen
 	Layer Depth	Lagerdjup
 	Layer depth	Lagerdjup
 	Layer depth belongs to a scene's layers. Edit the document (Edit › Edit Document) to set it.	Lagerdjup hör till en scens lager. Redigera dokumentet (Redigera › Redigera dokument) för att ange det.
 	Layer Depth Panel	Lagerdjupspanel
+	Layer effects	Lagereffekter
 	Layer Height	Lagerhöjd
 	Layer height	Lagerhöjd
 	Layer name	Lagernamn
@@ -1210,16 +1300,21 @@ left channel	L	L
 	Loop Playback	Loopa uppspelning
 	Loop playback	Loopa uppspelning
 	Looping	Loopning
+	Looping of the selected instance	Loopning för den markerade instansen
 @plural	looping to the end of the movie, {n} frame on|looping to the end of the movie, {n} frames on	loopar till filmens slut, {n} bildruta längre fram|loopar till filmens slut, {n} bildrutor längre fram
 	Lottie	Lottie
 	Lottie animation	Lottie-animering
+	Lowercase (a–z)	Gemener (a–z)
 	Lowers how much the bone moves the points under the brush; their other bones take up the rest	Minskar hur mycket benet flyttar punkterna under penseln; deras övriga ben tar över resten
 	Luminance	Luminans
 	macOS	macOS
 	Made a corner point. Click it again to delete it. {undo} to undo.	Hörnpunkt skapad. Klicka på den igen för att ta bort den. Ångra med {undo}.
+	Magic Wand	Trollstav
+	Magic Wand: the area's edge is very detailed, so it was evened out to within {px} bitmap pixels to select it.	Trollstav: områdets kant är mycket detaljerad, så den jämnades ut till inom {px} bitmappspixlar för att kunna markeras.
 	Main timeline frame	Bildruta i huvudtidslinjen
 	Make Corner	Gör till hörn
 	Make Smooth	Gör mjuk
+	Makes nearly straight segments into lines and flattens gentle curves; a higher strength straightens more.	Gör nästan raka segment till linjer och plattar till svaga kurvor; högre styrka rätar upp mer.
 	Manage Plug-ins…	Hantera plugins…
 	Manage Saved Commands	Hantera sparade kommandon
 	Manage Workspaces	Hantera arbetslayouter
@@ -1228,8 +1323,10 @@ left channel	L	L
 	Markers	Markörer
 	Mask layer	Masklager
 	Mask layer: its fills reveal the masked layers below. Lock it to hide its outline.	Masklager: dess fyllningar visar de maskerade lagren nedanför. Lås det för att dölja dess kontur.
+	Mask made and locked. Unlock the mask layer to see its edge and reshape it.	Masken har skapats och låsts. Lås upp masklagret för att se dess kant och omforma den.
 	Mask type	Masktyp
 	Masked	Maskerat
+	Match Brush tip	Matcha penselspets
 	Match case	Matcha skiftläge
 	Max characters	Max antal tecken
 	memory only	endast minne
@@ -1263,6 +1360,7 @@ left channel	L	L
 	motion tween	rörelseinterpolering
 	Motion tween curve	Kurva för rörelseinterpolering
 	Motion tween: {property} at frame {frame}	Rörelseinterpolering: {property} vid bildruta {frame}
+	Motion tweens animate a symbol. Convert this artwork to a symbol and create the tween?	Rörelseinterpoleringar animerar en symbol. Vill du konvertera det här bildmaterialet till en symbol och skapa interpoleringen?
 	Mouse	Mus
 	Mouths: the frame of {symbol} for each sound	Munnar: bildrutan i {symbol} för varje ljud
 	Move 9-Slice Guide	Flytta stödlinje för 9-delning
@@ -1273,6 +1371,7 @@ left channel	L	L
 	Move Envelope Point	Flytta kuvertpunkt
 	Move Guide	Flytta stödlinje
 	Move Handle	Flytta handtag
+	Move In Point	Flytta in-punkt
 	Move Keyframes	Flytta nyckelbildrutor
 	Move Layer Down	Flytta ned lager
 	Move layer down	Flytta ned lager
@@ -1280,6 +1379,7 @@ left channel	L	L
 	Move layer up	Flytta upp lager
 	Move Motion Path	Flytta rörelsebana
 	Move on Multiple Frames	Flytta på flera bildrutor
+	Move Out Point	Flytta ut-punkt
 	Move Point	Flytta punkt
 	Move Points	Flytta punkter
 	Move property keyframes	Flytta nyckelbildrutor för egenskap
@@ -1311,6 +1411,7 @@ left channel	L	L
 	MP3	MP3
 	Multiline	Multilinje
 	Multiline no wrap	Multilinje utan radbrytning
+	Multiple passes	Flera pass
 	Must be close	Måste vara sluten
 	Mute	Tysta
 	Mute layer	Tysta lager
@@ -1330,6 +1431,7 @@ left channel	L	L
 	New document from the template “{name}”	Nytt dokument från mallen ”{name}”
 	New Folder	Ny mapp
 	New folder above the active layer (move layers in under it with Up and Down)	Ny mapp ovanför det aktiva lagret (flytta in lager under den med uppil och nedpil)
+	New folder above the active layer (several selected layers go into it)	Ny mapp ovanför det aktiva lagret (flera markerade lager flyttas in i den)
 	New from Sample	Ny från exempel
 	New from template {name}	Ny från mallen {name}
 	New from Template…	Ny från mall…
@@ -1339,6 +1441,8 @@ left channel	L	L
 	New name for “{name}”	Nytt namn för ”{name}”
 	New preset name	Namn på ny förinställning
 	New shapes and text use these colours.	Nya former och texter får de här färgerna.
+	New Symbol	Ny symbol
+	New Symbol…	Ny symbol…
 	New Text	Ny text
 	New {name}, {size}	Ny {name}, {size}
 	Next Document	Nästa dokument
@@ -1347,10 +1451,12 @@ left channel	L	L
 	Next Panel	Nästa panel
 	Next Scene	Nästa scen
 	Next scene	Nästa scen
+	Nightly: everything is kept in this preview's own profile, apart from AniCraft	Nightly: allt sparas i den här förhandsversionens egen profil, utom AniCraft
 	No actions yet. Add one: Stop on a frame holds the movie there; a button's Click can then go on.	Inga åtgärder än. Lägg till en: Stoppa på en bildruta håller kvar filmen där, och sedan kan ett klick på en knapp låta den fortsätta.
 	No autosaved work to recover	Det finns inget automatiskt sparat arbete att återställa
 	No bone: the point stays where it was drawn	Inget ben: punkten stannar där den ritades
 	No colour	Ingen färg
+	No colour effect, Normal blending and no filters	Ingen färgeffekt, blandningen Normal och inga filter
 	No Ease	Ingen easing
 	No ease: a steady speed	Ingen easing: jämn hastighet
 	No fill	Ingen fyllning
@@ -1361,6 +1467,7 @@ left channel	L	L
 	No frame labels yet: name a keyframe in Properties › Label	Inga bildruteetiketter än: namnge en nyckelbildruta i Egenskaper › Etikett
 	No frame-script plug-ins are installed (Commands › Install Plug-in…)	Inga plugins för bildruteskript är installerade (Kommandon › Installera plugin…)
 	No installer is available for this platform.	Det finns inget installationsprogram för den här plattformen.
+	No instance of this symbol is on the stage at this frame.	Ingen instans av den här symbolen finns på scenen i den här bildrutan.
 	no limit	ingen gräns
 	No matching commands	Inga matchande kommandon
 	no name	inget namn
@@ -1411,10 +1518,13 @@ left channel	L	L
 	Number of points	Antal punkter
 	Number of sides	Antal sidor
 	Number of steps	Antal steg
+	Numerals (0–9)	Siffror (0–9)
 	Object Drawing	Objektritning
 	Object drawing	Objektritning
 	Object that gets the keys	Objekt som tar emot tangenterna
 	of {frames}	av {frames}
+	Off, dragging a box with the Selection tool takes only the objects that are wholly inside it. Shapes drawn without Object Drawing are cut at the box's edges either way.	Av: när du drar en ram med markeringsverktyget tas bara de objekt som ligger helt inuti den. Former som ritats utan Objektritning klipps vid ramens kanter i båda fallen.
+	Off: each corner has a radius of its own.	Av: varje hörn har en egen radie.
 	Off: it floats inside the editor. On Wayland the desktop places the window, so it can't open where it was last.	Av: den flyter inuti redigeraren. På Wayland placerar skrivbordsmiljön fönstret, så det kan inte öppnas där det var senast.
 	Off: it floats inside the editor. The window opens where it was last.	Av: den flyter inuti redigeraren. Fönstret öppnas där det var senast.
 	Off: it plays once and stops on the last frame	Av: den spelas upp en gång och stannar på sista bildrutan
@@ -1426,6 +1536,7 @@ left channel	L	L
 	Offset of the value	Förskjutning av värdet
 	Ogg Vorbis	Ogg Vorbis
 	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	Äldre och långsammare, men fungerar med de flesta grafikdrivrutiner. Scenen ritas på CPU:n eller på en egen grafikenhet.
+	On change	Vid ändring
 	On click	Vid klick
 	On pointer out	När pekaren lämnar
 	On pointer over	När pekaren är över
@@ -1435,11 +1546,15 @@ left channel	L	L
 @plural	on {n} layer|on {n} layers	på {n} lager|på {n} lager
 	On: a click deletes the whole fill or line under it. Off: drag to erase	På: ett klick raderar hela fyllningen eller linjen under pekaren. Av: dra för att radera
 	On: a gradient or bitmap is poured where it lies on the stage, so it runs on across shapes. Off: each shape gets it fitted to its own bounds.	På: en gradient eller bitmapp läggs där den ligger på scenen, så att den fortsätter över formerna. Av: varje form får den anpassad till sina egna gränser.
+	On: a part of the oval is closed through its centre and filled. Off: it is an open arc, a line with no fill.	På: en del av ovalen sluts genom dess mittpunkt och fylls. Av: den är en öppen båge, en linje utan fyllning.
 	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	På: varje form är ett eget objekt. Av: former skär och slås samman med de former de rör vid ({key})
+	One frame a row, with its number and label	En bildruta per rad, med nummer och etikett
 	One frame as a PNG image.	En bildruta som PNG-bild.
 	One frame as an SVG drawing.	En bildruta som SVG-teckning.
 	One picture every this many frames of the document. 2 animates on twos: half the pictures, each held for two frames	En bild per så här många bildrutor i dokumentet. 2 animerar på tvåor: hälften så många bilder, var och en hålls i två bildrutor
+	One play: {length} of {total}	En uppspelning: {length} av {total}
 	One PNG per frame, in a folder.	En PNG per bildruta, i en mapp.
+	One radius for all corners	En radie för alla hörn
 	One strength: −100 eases in, +100 eases out	En styrka: −100 ger ease in, +100 ger ease out
 	One web page that plays the movie, buttons and actions included.	En webbsida som spelar upp filmen, med knappar och åtgärder.
 	Onion All	Lökskal på alla
@@ -1462,6 +1577,7 @@ left channel	L	L
 	Onion-skin only the frames where a keyframe starts	Lökskal endast för bildrutor där en nyckelbildruta börjar
 	Only a layer right under a mask layer can be masked	Endast ett lager direkt under ett masklager kan maskeras
 	Only a layer right under a motion guide can be guided	Endast ett lager direkt under en rörelseguide kan guidas
+	Only the frames where a keyframe starts: one per drawn pose	Endast bildrutorna där en nyckelbildruta börjar: en per ritad pose
 	Only workspaces of your own can be renamed	Du kan bara byta namn på dina egna arbetslayouter
 	Open document	Öppna dokument
 	Open documents	Öppna dokument
@@ -1484,6 +1600,9 @@ left channel	L	L
 	Opened the user guide in your browser	Öppnade användarhandboken i webbläsaren
 	Opened the user guide's search in your browser	Öppnade sökningen i användarhandboken i webbläsaren
 	OpenGL	OpenGL
+	Optimize Curves	Optimera kurvor
+	Optimize Curves: nothing to remove at this strength ({before} curves)	Optimera kurvor: inget att ta bort vid den här styrkan ({before} kurvor)
+	Optimize Curves: {before} curves became {after}	Optimera kurvor: {before} kurvor blev {after}
 	Or after	Eller efter
 	Or click anything on the stage to take its colour.	Eller klicka på något på scenen för att hämta dess färg.
 	Or drop a document anywhere on this window.	Eller släpp ett dokument var som helst i det här fönstret.
@@ -1491,6 +1610,10 @@ left channel	L	L
 	Orient to path	Orientera efter banan
 	other	annat
 	Other language	Annat språk
+	Out	Ut
+	Out point	Ut-punkt
+	Out point · drag to cut the end of the sound	Ut-punkt · dra för att kapa slutet av ljudet
+	Out point: the sound ends {time} in	Ut-punkt: ljudet slutar efter {time}
 	Outer	Yttre
 	Outline colour	Konturlinjefärg
 	Outline Layer	Visa lager som konturlinjer
@@ -1498,6 +1621,8 @@ left channel	L	L
 	Outlines	Konturlinjer
 	Output Panel	Utdatapanel
 	Outside the artwork's edge	Utanför grafikens kant
+	Oval options	Ovalalternativ
+	Oval Primitive	Ovalprimitiv
 button state	Over	Hovring
 	Over: the button with the pointer over it	Över: knappen när pekaren är över den
 	Overflow	Överflöde
@@ -1563,12 +1688,15 @@ button state	Over	Hovring
 	Picked {color} into the fill colour.	Hämtade {color} till fyllnadsfärgen.
 	Picked {color} into the stroke colour.	Hämtade {color} till konturfärgen.
 	Picked {colour} from the stage.	Hämtade {colour} från scenen.
+	Picture size	Bildstorlek
+	Pictures	Bilder
 	Pin	Nål
 	Pin Bone	Fäst ben
 	Pin Here	Fäst här
 	Pin Motion Path Point	Fäst punkt på rörelsebanan
 	Pin removed. {undo} to undo.	Nålen togs bort. {undo} för att ångra.
 	Pin the motion path at this frame	Fäst rörelsebanan i den här bildrutan
+	Pin this symbol	Fäst den här symbolen
 	Pin to Frame {frame}	Fäst vid bildruta {frame}
 	Pin to Recent Files	Fäst i Senaste filer
 	Pinch	Nyp
@@ -1662,6 +1790,7 @@ button state	Over	Hovring
 	Previous Panel	Föregående panel
 	Previous Scene	Föregående scen
 	Previous scene	Föregående scen
+	Primitive Options	Alternativ för primitiver
 	Project Files	Projektfiler
 	Project Files & Docs	Projektfiler och dokumentation
 	Project Files & Docs…	Projektfiler och dokumentation…
@@ -1689,11 +1818,14 @@ button state	Over	Hovring
 	Publishing	Publicering
 	Publishing is already running	Publicering pågår redan
 	Publishing is running	Publicering pågår
+	Punctuation and space	Skiljetecken och blanksteg
 	Put every shortcut back to the defaults	Återställ alla kortkommandon till standardvärdena
 	Put on {layer} at frame {frame}	Lägg på {layer} vid bildruta {frame}
+	Put the in and out points back at the sound's start and end	Flytta tillbaka in- och ut-punkterna till ljudets början och slut
 	Put the object to animate on a layer first: the sound's loudness then keys its scale, alpha, position or rotation.	Lägg först objektet som ska animeras på ett lager: ljudets ljudstyrka skapar sedan nyckelbildrutor för dess skala, alfa, position eller rotation.
 	Put the panel back in the dock it came from	Lägg tillbaka panelen i dockan den kom från
 	Put the panels back in the docks they came from	Lägg tillbaka panelerna i dockorna de kom från
+	Put the playhead inside a Stream sound, after its first frame	Placera spelmarkören i ett ljud av typen Ström, efter dess första bildruta
 	Put the transformation point back at the centre	Flytta tillbaka ombildningspunkten till mitten
 	Put {what} on {layer}'s keyframe at frame {frame}	Lägg {what} på nyckelbildrutan i {layer} vid bildruta {frame}
 	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	Lägger det på det aktiva lagrets nyckelbildruta vid spelmarkören (Enter, eller dra det till scenen)
@@ -1719,6 +1851,8 @@ right channel	R	R
 	Recover Autosaved Documents…	Återställ automatiskt sparade dokument…
 	Recover unsaved work	Återställ osparat arbete
 	Rectangle banner	Rektangelbanner
+	Rectangle options	Rektangelalternativ
+	Rectangle Primitive	Rektangelprimitiv
 	Red multiplier	Röd multiplikator
 	Red offset	Röd offset
 	Redid {action}	Gjorde om {action}
@@ -1742,6 +1876,7 @@ right channel	R	R
 	Remove Camera	Ta bort kamera
 	Remove camera	Ta bort kamera
 	Remove colour stop	Ta bort färgstopp
+	Remove Effects	Ta bort effekter
 	Remove event	Ta bort händelse
 	Remove every swatch but black and white	Ta bort alla färgrutor utom svart och vitt
 	Remove Filter	Ta bort filter
@@ -1774,6 +1909,7 @@ right channel	R	R
 	Removed frame — {undo} to undo	Tog bort bildrutan — {undo} för att ångra
 	Removed shape hint {letter}. {undo} to undo.	Tog bort formtips {letter}. {undo} för att ångra.
 	Removed the actions — {undo} to undo	Tog bort åtgärderna — {undo} för att ångra
+	Removed the change event — {undo} to undo	Ändringshändelsen togs bort – {undo} för att ångra
 	Removed the click event — {undo} to undo	Tog bort klickhändelsen — {undo} för att ångra
 	Removed the plug-in	Tog bort pluginet
 	Removed the plug-in frame script — {undo} to undo	Tog bort pluginets bildruteskript — {undo} för att ångra
@@ -1786,6 +1922,7 @@ right channel	R	R
 	Removed the width point. {undo} to undo.	Tog bort breddpunkten. {undo} för att ångra.
 	Removed {name}	Tog bort {name}
 @plural	Removed {n} frame — {undo} to undo|Removed {n} frames — {undo} to undo	Tog bort {n} bildruta — {undo} för att ångra|Tog bort {n} bildrutor — {undo} för att ångra
+	Removes extra points from selected lines and fill outlines while keeping their shape.	Tar bort överflödiga punkter från markerade linjer och fyllningskonturer men behåller deras form.
 	Removes the bone and the bones below it; the shape's points follow the bones that are left	Tar bort benet och benen under det; formens punkter följer de ben som är kvar
 	Removes the bone and the bones below it; what they moved stays where it is, on a layer of its own	Tar bort benet och benen under det; det som de flyttade stannar där det är, på ett eget lager
 	Removes the picked pin from every keyframe (Delete)	Tar bort den valda nålen från alla nyckelbildrutor (Delete)
@@ -1819,6 +1956,7 @@ right channel	R	R
 	Reset {action}	Återställ {action}
 @plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	Återställa {n} ändrat kortkommando till standardvärdena?|Återställa {n} ändrade kortkommandon till standardvärdena?
 	Reset “{name}”	Återställ ”{name}”
+	Reshape the path with the Subselection tool ({key}): drag its points and handles, double-click it to add a point; the text follows	Omforma banan med delmarkeringsverktyget ({key}): dra i dess punkter och handtag, dubbelklicka på den för att lägga till en punkt; texten följer med
 	Resize	Ändra storlek
 	Resize the dock above the stage	Ändra storlek på dockan ovanför scenen
 	Resize the dock below the stage	Ändra storlek på dockan nedanför scenen
@@ -1834,6 +1972,7 @@ right channel	R	R
 	Restored “{name}”. It isn't saved yet: Save to keep it.	Återställde ”{name}”. Det är inte sparat än: spara för att behålla det.
 	Result {n} of {total}	Resultat {n} av {total}
 	Reveal in Finder	Visa i Finder
+	Reversed frames {from} to {to} — {undo} to undo	Bildrutorna {from} till {to} vändes – {undo} för att ångra
 	Right 9-slice guide	Höger stödlinje för 9-delad skalning
 	Right channel	Höger kanal
 	Right channel volume	Volym för höger kanal
@@ -1844,6 +1983,7 @@ right channel	R	R
 	Rotate 90° CCW	Rotera 90° moturs
 	Rotate 90° CW	Rotera 90° medurs
 	Rotate Camera	Rotera kamera
+	Rough	Grov
 	Rough edge	Ojämn kant
 	Round	Rund
 	Rounded lips: oh, oo and w	Rundade läppar: oh, oo och w
@@ -1856,6 +1996,7 @@ right channel	R	R
 	Run Plug-in	Kör plugin
 	Run the text along the path the other way, on its other side	Låt texten löpa längs banan åt andra hållet, på dess andra sida
 	Run “{name}”	Kör ”{name}”
+	Runs each time the viewer changes the field's text, on the timeline the field is on. Scripts hear the same event with addEventListener(Event.CHANGE, …).	Körs varje gång tittaren ändrar fältets text, på tidslinjen där fältet ligger. Skript tar emot samma händelse med addEventListener(Event.CHANGE, …).
 	Runs in Test Movie and the HTML canvas export	Körs i Testa film och i HTML canvas-exporten
 	Run…	Kör…
 	Rust crates: licence inventory	Rust-crates: licensförteckning
@@ -1869,6 +2010,7 @@ right channel	R	R
 	Save As Command…	Spara som kommando…
 	Save as Preset…	Spara som förinställning…
 	Save Brush	Spara pensel
+	Save brush as preset	Spara pensel som förinställning
 	Save changes to “{name}” before closing?	Spara ändringar i ”{name}” innan du stänger?
 	Save document as	Spara dokument som
 	Save it in this category	Spara det i den här kategorin
@@ -1876,6 +2018,7 @@ right channel	R	R
 	Save Template	Spara mall
 	Save the document first: files go beside it.	Spara dokumentet först: filerna hamnar bredvid det.
 	Save the document first: Publish writes its files beside it.	Spara dokumentet först: Publicera skriver sina filer bredvid det.
+	Save these settings as one of your brushes	Spara de här inställningarna som en av dina penslar
 	Save these swatches as a swatch file (.json) for other documents	Spara de här färgrutorna som en färgrutefil (.json) för andra dokument
 	Save Workspace	Spara arbetslayout
 	Save Workspace…	Spara arbetslayout…
@@ -1920,7 +2063,9 @@ right channel	R	R
 	Seconds	Sekunder
 	Seconds into the video to begin at	Sekunder in i videon att börja vid
 	Seconds of video to take. 0 takes it to its end	Sekunder video att ta med. 0 tar med den till slutet
+	Select a graphic symbol instance on the stage to choose the frame it starts on.	Markera en instans av en grafiksymbol på scenen för att välja vilken bildruta den börjar på.
 	Select a keyframe with a sound to edit its envelope	Markera en nyckelbildruta med ett ljud för att redigera dess volymkurva
+	Select a line to turn it into a fill. A fill on its own stays as it is	Markera en linje för att göra om den till en fyllning. En fyllning för sig förblir som den är
 	Select a tweened span to edit its ease	Markera ett interpolerat avsnitt för att redigera dess hastighetskurva
 	Select All Frames	Markera alla bildrutor
 	Select an item to preview it	Markera ett objekt för att förhandsgranska det
@@ -1930,6 +2075,7 @@ right channel	R	R
 	Select Layer	Markera lager
 	Select one button or movie clip instance on the stage	Markera en knapp- eller filmklippsinstans på scenen
 	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	Markera en knapp- eller filmklippsinstans på scenen för att ge den händelser (en grafik kan inte ha några: ange symbolens Typ i Egenskaper).
+	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties). An input text field has a change event.	Markera en knapp- eller filmklippsinstans på scenen för att ge den händelser (en grafik kan inte ha några: ange symbolens Typ i Egenskaper). Ett inmatningstextfält har en ändringshändelse.
 	Select one symbol instance to bind to data.	Markera en symbolinstans att binda till data.
 	Select Parts	Markera delar
 	Select some artwork first	Markera bildmaterial först
@@ -1939,6 +2085,8 @@ right channel	R	R
 	selected	markerad
 	Selected {name}	Markerade {name}
 @plural	Selected {n} element on the frames between the markers|Selected {n} elements on the frames between the markers	Markerade {n} element på bildrutorna mellan markörerna|Markerade {n} element på bildrutorna mellan markörerna
+	Selection edges hidden	Markeringskanter dolda
+	Selection edges shown	Markeringskanter visas
 	Selection Tool Target	Mål för markeringsverktyget
 	Set Actions	Ange åtgärder
 	Set Frame Script	Ange bildruteskript
@@ -1994,15 +2142,25 @@ right channel	R	R
 	Silence this layer's sounds while you work and in every export	Tysta lagrets ljud medan du arbetar och i varje export
 	Silence: the mouth at rest	Tystnad: munnen i vila
 	Single frame	Enskild bildruta
+	Single frame holds the chosen frame; Loop and Play once play on from it	Enskild bildruta håller kvar den valda bildrutan; Loopa och Spela upp en gång spelar vidare från den
 	Single line	Enkel rad
 	Six 2-second panels at 1920 × 1080, labelled Panel 1 to 6, with action- and title-safe areas	Sex paneler på 2 sekunder i 1920 × 1080, märkta Panel 1 till 6, med bildsäkra och titelsäkra områden
 	Skipped	Överhoppad
 	Slide X	Glidning X
 	Slide Y	Glidning Y
+	Smaller pictures fit more frames in view	Med mindre bilder syns fler bildrutor
 	Smooth	Mjuk
 	Smooth (bezier)	Mjuk (bezier)
+	Smooth angle above	Jämna ut vinklar över
+	Smooth angle above, degrees	Jämna ut vinklar över, grader
+	Smooth angle below	Jämna ut vinklar under
+	Smooth angle below, degrees	Jämna ut vinklar under, grader
 	Smooth when scaled or turned; off keeps hard pixel edges, for pixel art	Mjuk vid skalning eller rotation; av behåller hårda pixelkanter, för pixelgrafik
 	Smoothing	Utjämning
+	Smoothing strength	Utjämningsstyrka
+	Smooths only the corners in the ranges of angles that are on; the others keep their place and their handles.	Jämnar bara ut hörnen inom de vinkelomfång som är påslagna; övriga behåller sin plats och sina handtag.
+	Smooths the corners at least this open, such as the small bumps along a hand-drawn line.	Jämnar ut hörn som är minst så här öppna, till exempel små ojämnheter längs en handritad linje.
+	Smooths the corners at least this sharp: a corner's angle is the one between the two lines meeting there, 180° where the outline runs straight through.	Jämnar ut hörn som är minst så här skarpa: ett hörns vinkel är den mellan de två linjer som möts där, 180° där konturen löper rakt igenom.
 	Snap accuracy	Fästprecision
 	Snap Point	Fästpunkt
 	Snap to grid	Fäst mot rutnät
@@ -2015,6 +2173,7 @@ right channel	R	R
 	Soften Fill Edges	Mjuka upp fyllningskanter
 	Solid	Enfärgad
 	Solid, dashed or dotted	Hel, streckad eller prickad
+	Some artwork on this frame is left out: it holds more than AniCraft draws at once. Nothing is lost. Look for symbols nested many times over.	En del bildmaterial på den här bildrutan utelämnas: den innehåller mer än AniCraft kan rita på en gång. Inget går förlorat. Leta efter symboler som är kapslade i många nivåer.
 	Some plug-ins could not be loaded: {list}	Vissa plugins kunde inte läsas in: {list}
 	Sound	Ljud
 	sound	ljud
@@ -2031,14 +2190,18 @@ right channel	R	R
 	Spacing ↔	Avstånd ↔
 	Spacing ↕	Avstånd ↕
 	Speed as pressure	Hastighet som tryck
+	Split Audio	Dela ljud
 	Split Motion	Dela rörelse
 	Split the motion tween in two at frame {frame} — {undo} to undo	Dela rörelseinterpoleringen i två vid bildruta {frame} — {undo} för att ångra
+	Split the sound at frame {frame} — {undo} to undo	Ljudet delades vid bildruta {frame} – {undo} för att ångra
 	Spread lips: ee and e, and the hiss of s and t	Utdragna läppar: ee och e, och väsljudet i s och t
 	Spring	Fjäder
 	Spring damping	Fjäderdämpning
 	Spring strength	Fjäderstyrka
 	Springs	Fjädrar
 	Sprite sheet	Sprite sheet
+	Square corners.	Fyrkantiga hörn.
+	Square corners; a whole, closed oval with no hole.	Fyrkantiga hörn; en hel, sluten oval utan hål.
 	Square post	Kvadratiskt inlägg
 	Squash and stretch without growing: scale goes geometrically between keys, and a scale axis without keys follows the other so the area stays	Squash and stretch utan att växa: skalan ändras geometriskt mellan nyckelbildrutor, och en skalaxel utan nyckelbildrutor följer den andra så att ytan består
 	Squash and stretch without growing: scale goes geometrically between keys, so keys of one area keep it on every frame	Squash and stretch utan att växa: skalan ändras geometriskt mellan nyckelbildrutor, så nyckelbildrutor med samma yta behåller den i varje bildruta
@@ -2058,6 +2221,7 @@ right channel	R	R
 	Star point size	Stjärnspetsarnas storlek
 	Start	Start
 	Start a bone inside a shape, or on a symbol instance and drag to the instance or shape it moves.	Börja ett ben inuti en form eller på en symbolinstans och dra till instansen eller formen som det flyttar.
+	Start angle	Startvinkel
 	Start at	Börja vid
 	Start at (seconds)	Börja vid (sekunder)
 	Start it from the menu like any app, and open .anicraft, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Starta det från menyn som vilken app som helst och öppna .anicraft-, .fla- och .xfl-filer genom att dubbelklicka på dem. Bara din egen datamapp ändras; Inställningar › Om tar bort det igen.
@@ -2065,6 +2229,7 @@ right channel	R	R
 	Starting the graphics card…	Startar grafikkortet…
 	Static text	Statisk text
 	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	Statisk text ritas som den är upplagd. Skript anger dynamisk text medan filmen spelas; tittarna skriver i inmatningstext.
+	Stay on this symbol whatever is selected; a pick then goes to its instance at the playhead	Stanna på den här symbolen oavsett vad som är markerat; ett val går då till dess instans vid spelmarkören
 	Step	Steg
 	Step one frame	Stega en bildruta
 	Steps	Steg
@@ -2085,6 +2250,7 @@ right channel	R	R
 	Straighten	Räta upp
 	Straighten motion path	Räta upp rörelsebanan
 	Straighten Path	Räta upp bana
+	Straighten strength	Upprätningsstyrka
 	Stream	Ström
 	Stroke cap	Konturände
 	Stroke colour	Konturfärg
@@ -2161,6 +2327,7 @@ right channel	R	R
 	The applications menu belongs to an AppImage on Linux: use the desktop app	Programmenyn hör till en AppImage på Linux: använd skrivbordsappen
 	The applications menu now starts this copy of AniCraft	Programmenyn startar nu den här kopian av AniCraft
 	The artwork has a warp mesh. Add more pins, then drag one to bend it around the others.	Bildmaterialet har ett förvrängningsnät. Lägg till fler nålar och dra sedan i en för att böja det runt de andra.
+	The artwork keeps its place and size: the stage changes around it.	Bildmaterialet behåller sin plats och storlek: scenen ändras runt det.
 	The base "{base}" is not one of "dark", "light" or "high-contrast".	Basen "{base}" är inte någon av "dark", "light" eller "high-contrast".
 	The bones that move the point, and their shares	Benen som flyttar punkten och deras andelar
 	the browser could not read it	webbläsaren kunde inte läsa den
@@ -2169,6 +2336,7 @@ right channel	R	R
 	The brush's radius on the stage ({keys})	Penselns radie på scenen ({keys})
 	The camera layer is hidden: the movie shows the stage as it is.	Kameralagret är dolt: filmen visar scenen som den är.
 	The characters differ here; it shows the first one's. A change applies to all of them	Tecknen skiljer sig åt här; det första tecknets värde visas. En ändring gäller alla
+	The characters in this text	Tecknen i den här texten
 	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	Klassen som skript skapar symbolen med (dess länkning), som utökar {base}. Sparas med dokumentet; skript körs inte än
 	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	Klassen som skript skapar symbolen med (dess länkning). Sparas med dokumentet; skript körs inte än
 	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	Klassen som skript kör huvudtidslinjen som (dokumentklassen). Sparas med dokumentet; skript körs inte än
@@ -2182,6 +2350,8 @@ right channel	R	R
 	The direction the shadow falls (the light comes from the opposite side)	Riktningen som skuggan faller åt (ljuset kommer från motsatt håll)
 	The distance between dabs, as a part of the size	Avståndet mellan penselavtrycken, som en andel av storleken
 	The document that is open stays as it is	Dokumentet som är öppet förblir som det är
+	The effects apply over the keyframe at the playhead, inside the layer's own; a classic or shape tween carries them to the next keyframe's	Effekterna läggs ovanpå nyckelbildrutan vid spelmarkören, innanför lagrets egna; en klassisk interpolering eller forminterpolering för dem vidare till nästa nyckelbildrutas
+	The effects apply to everything the layer draws, on every frame	Effekterna gäller för allt som lagret ritar, på varje bildruta
 	The ends of a motion path are always pinned, to the first and last position keys	Rörelsebanans ändar är alltid fästa vid den första och sista positionsnyckeln
 	The ends of a motion path are where the motion starts and ends: drag them to move them	Rörelsebanans ändar är där rörelsen börjar och slutar: dra i dem för att flytta dem
 	The export stopped unexpectedly	Exporten avbröts oväntat
@@ -2201,6 +2371,8 @@ right channel	R	R
 @plural	The first {n} row|The first {n} rows	Den första {n} raden|De första {n} raderna
 	The frame rate is for every new document made here. Change the size later in Modify › Document Settings.	Bildfrekvensen gäller alla nya dokument som skapas här. Ändra storleken senare i Ändra › Dokumentinställningar.
 	The frame the playhead is on	Bildrutan som spelmarkören står på
+	The frames after these	Bildrutorna efter dessa
+	The frames before these	Bildrutorna före dessa
 	The GPU stage drew a picture the window can't show.	GPU-scenen ritade en bild som fönstret inte kan visa.
 	The graphics card can't draw the stage, so the CPU does: {why}	Grafikkortet kan inte rita scenen, så CPU:n gör det: {why}
 	The graphics card draws the stage again.	Grafikkortet ritar scenen igen.
@@ -2209,14 +2381,19 @@ right channel	R	R
 	The graphics card stopped drawing the stage, so the CPU draws it for the rest of this session.	Grafikkortet slutade rita scenen, så CPU:n ritar den under resten av sessionen.
 	The graphics card stopped drawing the stage, so the CPU draws it now; AniCraft tries the graphics card again in {seconds} s.	Grafikkortet slutade rita scenen, så CPU:n ritar den nu; AniCraft försöker med grafikkortet igen om {seconds} s.
 	The graphics driver reported a problem; AniCraft carried on and autosaved your work (the details are in anicraft.log).	Grafikdrivrutinen rapporterade ett problem; AniCraft fortsatte och sparade ditt arbete automatiskt (detaljerna finns i anicraft.log).
+	The hole in the middle, as a share of the oval's radius.	Hålet i mitten, som andel av ovalens radie.
+	The HTML export carries these characters' outlines in this field's font, so text a script sets looks the same in every browser. Left out, with a note in the export's report, when the font's licence doesn't allow embedding.	HTML-exporten innehåller konturerna för de här tecknen i fältets typsnitt, så att text som ett skript anger ser likadan ut i alla webbläsare. Utelämnas, med en anteckning i exportrapporten, när typsnittets licens inte tillåter inbäddning.
 	The HTML page on, every other format off	HTML-sidan på, alla andra format av
 	The joint's turn from where the bone was drawn, measured from the bone it hangs from	Ledens vridning från där benet ritades, mätt från benet det hänger i
 	The layer stays where it is on screen while the camera moves: for titles and HUDs	Lagret står still på skärmen medan kameran rör sig: för titlar och HUD:er
 	The layer stays; it no longer shows a video	Lagret blir kvar; det visar inte längre någon video
 	The layer whose object the sound drives: the keys are written on it	Lagret vars objekt ljudet styr: nycklarna skrivs på det
+	The layers are now the symbol “{name}” — {undo} to undo	Lagren är nu symbolen ”{name}” – {undo} för att ångra
+	The Library folder the new symbol goes into	Biblioteksmappen som den nya symbolen hamnar i
 	The Library folder the new symbol goes into (the next conversion offers it again)	Mappen i Bibliotek som den nya symbolen hamnar i (nästa konvertering föreslår den igen)
 	The Library has none	Biblioteket har inga
 	The Mac's own graphics.	Mac-datorns egen grafik.
+	The marquee takes objects it touches	Markeringsramen tar med objekt som den nuddar
 	The mask's brightness reveals: white shows, black hides, greys show partly	Maskens ljusstyrka visar: vitt visas, svart döljs, grått visas delvis
 	The mask's fills reveal fully, whatever their colour or opacity	Maskens fyllningar visar fullt ut, oavsett färg eller opacitet
 	The mask's opacity reveals: gradients to transparent and faded shapes give soft edges	Maskens opacitet visar: gradienter mot transparent och halvgenomskinliga former ger mjuka kanter
@@ -2229,6 +2406,7 @@ right channel	R	R
 	The movie: point, click and type to play it	Filmen: peka, klicka och skriv för att spela den
 	The name actions use to address it (letters, digits and _)	Namnet som åtgärder använder för att referera till den (bokstäver, siffror och _)
 	The name scripts use for the field, as in score_txt.text = "10" (letters, digits and _)	Namnet som skript använder för fältet, som i score_txt.text = "10" (bokstäver, siffror och _)
+	the native Windows identity did not match the selected nightly channel	den ursprungliga Windows-identiteten matchade inte den valda nightly-kanalen
 	The next segment starts as a corner. Click the point again, or press Enter, to finish.	Nästa segment börjar som ett hörn. Klicka på punkten igen, eller tryck på Enter, för att slutföra.
 	The object doesn't move yet	Objektet rör sig inte än
 	The object is not an instance of a graphic symbol	Objektet är inte en instans av en grafiksymbol
@@ -2256,6 +2434,7 @@ right channel	R	R
 	The reference video is relinked — {undo} to undo	Referensvideon är omlänkad – {undo} för att ångra
 	The selected bitmaps become filled shapes, one for each area of colour. Pixels under half opacity stay empty.	De markerade bitmappsbilderna blir fyllda former, en för varje färgyta. Pixlar under halv opacitet förblir tomma.
 	The selected elements differ here; it shows the first one's. A change applies to all of them	De markerade elementen skiljer sig här; det första elementets värde visas. En ändring gäller för alla
+	The selected layers differ here; it shows the first one's. A change applies to all of them	De markerade lagren skiljer sig åt här; det första lagrets värde visas. En ändring gäller för alla
 	The selected objects turn, scale and skew together, as one arrangement	De markerade objekten roteras, skalas och skevas tillsammans, som ett arrangemang
 	the shortcut editor	kortkommandoredigeraren
 	The soft edge is added round the fill	Den mjuka kanten läggs till runt fyllningen
@@ -2264,9 +2443,13 @@ right channel	R	R
 	the sound device stopped working	ljudenheten slutade fungera
 	the sound device wants {format} samples, which AniCraft doesn't write yet	ljudenheten kräver {format}-sampel, som AniCraft inte kan skriva än
 	The sound that is read: any sound on this timeline's keyframes	Ljudet som läses: allt ljud på den här tidslinjens nyckelbildrutor
+	The sound's in and out points: set them in Edit Envelope	Ljudets in- och ut-punkter: ange dem i Redigera volymkurva
 	The sound's loudness on each frame keys a property of an object.	Ljudstyrkan på varje bildruta blir nyckelbildrutor för en egenskap hos ett objekt.
 	The speech picks a mouth for each frame: a first pass to polish by hand.	Talet väljer en munform för varje bildruta: ett första utkast att finslipa för hand.
+	The stage's height, in pixels	Scenens höjd i pixlar
+	The stage's width, in pixels	Scenens bredd i pixlar
 	The standard dark look: graphite panels, colour where it means something.	Det mörka standardutseendet: grafitgrå paneler, färg där den betyder något.
+	The symbol is now layers, without: {what} — {undo} to undo	Symbolen är nu lager, utan: {what} – {undo} för att ångra
 	The template keeps the document as it is now. The open document doesn't change.	Mallen sparar dokumentet som det är nu. Det öppna dokumentet ändras inte.
 	The text follows the shape's outline. {undo} to undo.	Texten följer formens kontur. {undo} för att ångra.
 	The text is darker than the panels, but the base is dark. Use "base": "light".	Texten är mörkare än panelerna, men basen är mörk. Använd "base": "light".
@@ -2286,12 +2469,14 @@ right channel	R	R
 	The video was not imported: another document was opened while it was being read. Import it again.	Videon importerades inte: ett annat dokument öppnades medan den lästes. Importera den igen.
 	The video's frames become bitmaps on a new layer, one keyframe each at the document's frame rate, with its sound. They are saved in the document and export with the movie	Videons bildrutor blir bitmappsbilder på ett nytt lager, en nyckelbildruta var med dokumentets bildfrekvens, tillsammans med ljudet. De sparas i dokumentet och exporteras med filmen
 	The video's sound goes on a layer of its own as a stream sound, in time with the frames	Videons ljud hamnar på ett eget lager som strömmande ljud, i takt med bildrutorna
+	The viewer changed the field's text	Tittaren ändrade fältets text
 	The volume of this layer's sounds, and of the sounds in the symbols on it	Volymen för det här lagrets ljud och för ljuden i symbolerna på det
 	the web version of AniCraft has no sound output yet	webbversionen av AniCraft har ingen ljudutgång än
 	The web-safe palette and the colours used lately	Den webbsäkra paletten och de senast använda färgerna
 	The whole document	Hela dokumentet
 	The whole selection	Hela markeringen
 	The whole table, however long it gets	Hela tabellen, hur lång den än blir
+	the window launch identity was already selected	fönstrets startidentitet var redan vald
 	Theme	Tema
 	Then click a shape on the stage: the text follows its outline (Esc cancels)	Klicka sedan på en form på scenen: texten följer dess kontur (Esc avbryter)
 	There are too many workspaces; replace one of yours	Det finns för många arbetslayouter; ersätt en av dina
@@ -2312,14 +2497,18 @@ right channel	R	R
 	This copy of AniCraft has no themes folder	Den här kopian av AniCraft har ingen temamapp
 	This file doesn't say how long it is, so it can only come in as frames	Den här filen anger inte hur lång den är, så den kan bara importeras som bildrutor
 	This file is missing. Relink it to show the video again.	Den här filen saknas. Länka om den för att visa videon igen.
+	This frame is empty on the layer: a keyframe's effects need a keyframe	Den här bildrutan är tom på lagret: en nyckelbildrutas effekter kräver en nyckelbildruta
 	This installation is managed externally. Update it with its package manager or open Releases.	Den här installationen hanteras externt. Uppdatera den med dess pakethanterare eller öppna Releases.
+	This keyframe	Den här nyckelbildrutan
 	This kind of layer can't follow a parent	Den här typen av lager kan inte följa ett överordnat lager
 	this page has no window	den här sidan har inget fönster
 	This pattern has more dashes and gaps than these two; they stay as they are	Det här mönstret har fler streck och luckor än de här två; de förblir som de är
+	This preview build is managed by ArtCraft Launcher; its updates come from there.	Den här förhandsversionen hanteras av ArtCraft Launcher; dess uppdateringar kommer därifrån.
 	This scene	Den här scenen
 	This span has no motion tween. Create one to animate its object property by property.	Det här intervallet har ingen rörelseinterpolering. Skapa en för att animera objektet egenskap för egenskap.
 	This span has no tween: create a classic or motion tween to ease it	Det här intervallet har ingen interpolering: skapa en klassisk interpolering eller en rörelseinterpolering för att lägga på easing
 	This span is empty. Draw or place an object, then create a motion tween.	Det här intervallet är tomt. Rita eller placera ett objekt och skapa sedan en rörelseinterpolering.
+	This symbol has no frames to show.	Den här symbolen har inga bildrutor att visa.
 	This table has no rows.	Den här tabellen har inga rader.
 	Three documents are open: click a tab to show it, or press {key}.	Tre dokument är öppna: klicka på en flik för att visa den, eller tryck på {key}.
 	Throws dabs either side of the stroke, up to this part of the size away, and varies their size: spatter and stipple	Sprider stämplar på båda sidor om penseldraget, upp till den här andelen av storleken bort, och varierar deras storlek: stänk och prickning
@@ -2338,6 +2527,7 @@ right channel	R	R
 	Tint green	Färgton grön
 	Tint red	Färgton röd
 	Tiny	Mycket liten
+	Tip	Tips
 	Title card	Titelskylt
 	to	till
 	To Keyframes…	Till nyckelbildrutor…
@@ -2346,6 +2536,9 @@ right channel	R	R
 	Tools Panel	Panelen Verktyg
 	Tools panel menu	Verktygspanelens meny
 	Top 9-slice guide	Övre stödlinje för 9-delning
+	Top corners	Övre hörn
+	Top-left corner radius	Hörnradie uppe till vänster
+	Top-right corner radius	Hörnradie uppe till höger
 	Trace	Trace
 	Trace actions, frame-script logs and anything that couldn't run appear here.	Trace-åtgärder, loggar från bildruteskript och allt som inte kunde köras visas här.
 	Trace Bitmap	Vektorisera bitmapp
@@ -2362,11 +2555,14 @@ right channel	R	R
 	Turn off on Linux desktops without an XDG desktop portal; AniCraft then asks for a path instead.	Stäng av på Linux-skrivbord utan XDG-skrivbordsportal; AniCraft frågar då efter en sökväg i stället.
 	Turn off to see and pose the armature's keyed poses without the springs' swing; every export plays them on	Stäng av för att se och posera skelettets nyckelposer utan fjädrarnas svängning; alla exporter spelar upp dem med fjädrarna på
 	Turn On	Slå på
+	Turn on at least one range of angles to smooth.	Slå på minst ett vinkelomfång att jämna ut.
 	Turn the object as its motion path turns	Rotera objektet i takt med att rörelsebanan svänger
+	Turn the selected raw shapes into a drawing object	Gör om de markerade råa formerna till ett ritobjekt
 	Turn with the motion guide as it bends	Rotera med rörelsestödlinjen när den böjer sig
 	Turn {filter} off (it keeps its settings)	Stäng av {filter} (inställningarna behålls)
 	Turn {filter} on	Slå på {filter}
 	Turns a flattened tip (clockwise)	Vrider en tillplattad spets (medurs)
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	Gör om varje markerad linje till en fyllning av dess kontur, i linjens färg, och behåller en fyllning som formen redan har
 	Turns the stroke into straight segments.	Gör om konturen till raka segment.
 	Tween	Interpolering
 	Tween kind	Interpoleringstyp
@@ -2383,6 +2579,7 @@ right channel	R	R
 	undo {steps} · {size} MB	ångra {steps} · {size} MB
 	Unfold Group	Fäll ut grupp
 	Unfold this panel group	Fäll ut den här panelgruppen
+	Unfold {filter}	Fäll ut {filter}
 	Unlock all layers	Lås upp alla lager
 	Unmute sounds	Slå på ljuden
 	Unmute this layer's sounds	Slå på ljuden i det här lagret
@@ -2403,6 +2600,7 @@ right channel	R	R
 	Updated the preset “{name}”	Förinställningen ”{name}” har uppdaterats
 	Updated to {version}.	Uppdaterad till {version}.
 	Updated {name} {version} — find it in Commands › Plug-ins	{name} {version} har uppdaterats – du hittar det under Kommandon › Plugins
+	Uppercase (A–Z)	Versaler (A–Z)
 	Use	Använd
 	Use count	Antal användningar
 	Use it for {action}	Använd den för {action}
@@ -2429,6 +2627,8 @@ right channel	R	R
 	View action	Visa åtgärd
 	View as outlines in the layer's colour (on the stage only)	Visa som konturlinjer i lagrets färg (endast på scenen)
 	View layer as outlines	Visa lager som konturlinjer
+	View only the active layer	Visa endast det aktiva lagret
+	View only the active layer: hide the other layers' rows here (they stay on the stage). Click again to show every layer	Visa endast det aktiva lagret: dölj de andra lagrens rader här (de finns kvar på scenen). Klicka igen för att visa alla lager
 	View Table	Visa tabell
 	Viewers can select the text while the movie plays	Tittarna kan markera texten medan filmen spelas upp
 	Visible	Synlig
@@ -2463,6 +2663,8 @@ right channel	R	R
 	What to search for	Vad du vill söka efter
 	Wheel	Hjul
 	Where AniCraft's documents and files are on this computer	Var AniCrafts dokument och filer finns på den här datorn
+	Where in the sound each play ends	Var i ljudet varje uppspelning slutar
+	Where in the sound each play starts	Var i ljudet varje uppspelning börjar
 	Where the characters link to in SVG and other exports; empty for no link	Vart tecknen länkar i SVG och andra exporter; tomt för ingen länk
 	Where the motion starts. Changing it moves the whole path, and the object with it; the timing stays.	Där rörelsen börjar. Om du ändrar den flyttas hela banan, och objektet med den; tidsinställningen behålls.
 	Where the ramp starts, from the centre along the gradient's axis (drag the triangle with the Gradient Transform tool)	Där färgrampen börjar, från mitten längs gradientens axel (dra triangeln med verktyget Gradienttransformering)
@@ -2471,6 +2673,8 @@ right channel	R	R
 	Whether sharp turns in the outlines stay corners or are smoothed	Om skarpa vändningar i konturlinjerna förblir hörn eller jämnas ut
 	Whichever comes first. 0 changes: by time only. Copies are written in the background, so drawing never waits.	Det som inträffar först. 0 ändringar: endast efter tid. Kopior skrivs i bakgrunden, så ritandet behöver aldrig vänta.
 	White text on black, a yellow focus and selection colour, outlined controls.	Vit text på svart, gul fokus- och markeringsfärg, kontroller med kontur.
+	Whole layer	Hela lagret
+	Whole Sound	Hela ljudet
 	Whole word	Hela ord
 	Wide	Bred
 	Width at Point	Bredd vid punkt
@@ -2531,6 +2735,7 @@ right channel	R	R
 	{description} · {fps} fps	{description} · {fps} bild/s
 	{detail} · locked	{detail} · låst
 	{done}. Left out {file}: {why}	{done}. Utelämnade {file}: {why}
+	{enter} converts · {esc} cancels	{enter} konverterar · {esc} avbryter
 	{family} {direction}	{family} {direction}
 	{file} is not used. {why}	{file} används inte. {why}
 	{file} isn't a saved command: {why}	{file} är inte ett sparat kommando: {why}
@@ -2555,11 +2760,17 @@ right channel	R	R
 	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
 	{filter}: {property}	{filter}: {property}
 @plural	{first}–{last} of {n} layer|{first}–{last} of {n} layers	{first}–{last} av {n} lager|{first}–{last} av {n} lager
+	{first}–{last} of {total}	{first}–{last} av {total}
 	{folder} already has “{name}”; the new symbol will be “{becomes}”.	{folder} innehåller redan ”{name}”; den nya symbolen får namnet ”{becomes}”.
 	{format} output name	Namn på {format}-utdata
 	{fps} fps	{fps} bild/s
 	{frames}: {what}	{frames}: {what}
+	{frame} is the instance's first frame, from a new keyframe at the playhead.	{frame} är instansens första bildruta, från en ny nyckelbildruta vid spelmarkören.
+	{frame} is the instance's first frame.	{frame} är instansens första bildruta.
+	{frame}: click to make it the instance's first frame	{frame}: klicka för att göra den till instansens första bildruta
+	{frame}: the instance's first frame	{frame}: instansens första bildruta
 	{frame}: {label}	{frame}: {label}
+	{from} s to {to} s	{from} s till {to} s
 	{from} to {to}	{from} till {to}
 	{hex}, a document swatch	{hex}, en färgruta i dokumentet
 	{instance} ({bitmap})	{instance} ({bitmap})
@@ -2579,6 +2790,9 @@ right channel	R	R
 	{level} % at {time} · drag to move, right-click to delete	{level} % vid {time} · dra för att flytta, högerklicka för att ta bort
 	{name} (button)	{name} (knapp)
 	{name} (graphic)	{name} (grafik)
+	{name} (imported)	{name} (importerad)
+	{name} (keyframe)	{name} (nyckelbildruta)
+	{name} (layer)	{name} (lager)
 	{name} (main timeline)	{name} (huvudtidslinje)
 	{name} (missing)	{name} (saknas)
 	{name} (movie clip)	{name} (filmklipp)
@@ -2606,6 +2820,8 @@ right channel	R	R
 	{name} · {state} · Enter selects, Esc goes back to the stage	{name} · {state} · Enter markerar, Esc går tillbaka till scenen
 	{name} · {what}	{name} · {what}
 	{name} — {undo} to undo	{name} — {undo} för att ångra
+	{name}, imported	{name}, importerad
+	{name}, imported, unsaved changes	{name}, importerad, osparade ändringar
 	{name}, missing	{name}, saknas
 	{name}, unsaved changes	{name}, osparade ändringar
 	{name}: off\nDragged points and selections snap to points, lines and fill edges within 10 pixels.	{name}: av\nPunkter och markeringar som dras fästs mot punkter, linjer och fyllningskanter inom 10 pixlar.
