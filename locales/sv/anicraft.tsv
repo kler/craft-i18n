@@ -11,6 +11,7 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	 px/turn	 px/varv
 	"{key}" is not part of a theme file.	"{key}" ingår inte i en temafil.
 	"{key}" must be a short line of text, up to {max} characters.	"{key}" måste vara en kort textrad på högst {max} tecken.
 	$1 puts back a group	$1 lägger tillbaka en grupp
@@ -73,6 +74,7 @@
 	A whole, closed oval with no hole.	En hel, sluten oval utan hål.
 	About AniCraft	Om AniCraft
 	About AniCraft Nightly	Om AniCraft Nightly
+	Accumulate	Ackumulera
 	actions	åtgärder
 	Actions Panel	Panelen Åtgärder
 	ActionScript 1.0 & 2.0	ActionScript 1.0 & 2.0
@@ -90,6 +92,7 @@
 	Add AniCraft to your applications menu?	Vill du lägga till AniCraft i programmenyn?
 	Add another shortcut	Lägg till ytterligare ett kortkommando
 	Add another shortcut for {action}	Lägg till ytterligare ett kortkommando för {action}
+	Add array stop	Lägg till arraystopp
 	Add Bone	Lägg till ben
 	Add Camera	Lägg till kamera
 	Add camera	Lägg till kamera
@@ -158,6 +161,7 @@
 	All scenes	Alla scener
 	Allow Smoothing	Tillåt utjämning
 	Allow smoothing	Tillåt utjämning
+	Along Path	Längs banan
 	Alpha	Alfa
 	Alpha multiplier	Alfamultiplikator
 	Alpha offset	Alfaförskjutning
@@ -186,6 +190,7 @@
 	AniCraft is in your applications menu, and opens .anicraft, .fla and .xfl files. Preferences › About removes it.	AniCraft finns i programmenyn och öppnar .anicraft-, .fla- och .xfl-filer. Inställningar › Om tar bort det.
 	AniCraft Nightly	AniCraft Nightly
 	AniCraft Nightly is updated by ArtCraft Launcher. Change its version there.	AniCraft Nightly uppdateras av ArtCraft Launcher. Byt version där.
+	AniCraft opens .anicraft, .fla and .xfl documents and Lottie animations, and imports SVG drawings, PNG, JPEG, BMP, WebP and GIF images, and WAV, Ogg and MP3 sounds	AniCraft öppnar .anicraft-, .fla- och .xfl-dokument och Lottie-animeringar och importerar SVG-teckningar, PNG-, JPEG-, BMP-, WebP- och GIF-bilder samt WAV-, Ogg- och MP3-ljud
 	AniCraft opens .anicraft, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	AniCraft öppnar .anicraft-, .fla- och .xfl-dokument och importerar SVG-teckningar, PNG- och JPEG-bilder samt WAV-, Ogg- och MP3-ljud
 	AniCraft opens one document at a time; drop the others on their own	AniCraft öppnar ett dokument i taget; släpp de andra var för sig
 	AniCraft reads video with ffmpeg, which is not on this computer: install it from ffmpeg.org.	AniCraft läser video med ffmpeg, som inte finns på den här datorn: installera det från ffmpeg.org.
@@ -202,6 +207,8 @@
 	Animated GIF	Animerad GIF
 	Animated PNG	Animerad PNG
 	Animated WebP	Animerad WebP
+	Animation settings appear on Commit.	Animeringsinställningarna visas när du verkställer.
+	Animation Type	Animeringstyp
 	Animator	Animatör
 	Applications menu	Programmenyn
 @plural	Applied the picked bitmap fill to {n} shape. {undo} to undo.|Applied the picked bitmap fill to {n} shapes. {undo} to undo.	Använde den valda bitmappsfyllningen på {n} form. {undo} för att ångra.|Använde den valda bitmappsfyllningen på {n} former. {undo} för att ångra.
@@ -211,7 +218,9 @@
 @plural	Applied the picked radial gradient to {n} shape. {undo} to undo.|Applied the picked radial gradient to {n} shapes. {undo} to undo.	Använde den valda radiella gradienten på {n} form. {undo} för att ångra.|Använde den valda radiella gradienten på {n} former. {undo} för att ångra.
 	Applied the preset “{name}” — {undo} to undo	Använde förinställningen ”{name}” – {undo} för att ångra
 	Apply a preset	Använd en förinställning
+	Apply Array and Quit	Använd array och avsluta
 	Apply Style	Använd stil
+	Apply the Array to your document or discard the preview before quitting.	Använd arrayen i dokumentet eller släng förhandsvisningen innan du avslutar.
 	Apply to	Använd på
 	Apply to Fill	Använd på fyllning
 	Apply to Stroke	Använd på kontur
@@ -221,6 +230,15 @@
 	Armature	Skelett
 	Armature layer	Skelettlager
 	Armatures	Skelett
+	Array	Array
+	Array edit	Arrayredigering
+	Array Panel	Arraypanel
+	Array preview	Förhandsvisning av array
+	Array stop position	Arraystoppets position
+	Array stop properties	Arraystoppets egenskaper
+	Array stop {stop} of {count} at {at}%, alpha {alpha}%	Arraystopp {stop} av {count} vid {at} %, alfa {alpha} %
+	Array type	Arraytyp
+	Array: add a property stop	Array: lägg till ett egenskapsstopp
 	Arrow keys	Piltangenter
 	ArtCraft Launcher manages this app's version. Change its version there.	ArtCraft Launcher hanterar den här appens version. Byt version där.
 	Artwork on Multiple Frames	Bildmaterial på flera bildrutor
@@ -255,6 +273,7 @@
 	autosaved {when}	sparades automatiskt {when}
 @plural	Autosaved {when} · {n} frame · {scenes} scenes|Autosaved {when} · {n} frames · {scenes} scenes	Autosparat {when} · {n} bildruta · {scenes} scener|Autosparat {when} · {n} bildrutor · {scenes} scener
 @plural	Autosaved {when} · {n} frame|Autosaved {when} · {n} frames	Autosparat {when} · {n} bildruta|Autosparat {when} · {n} bildrutor
+	Available when the source has a filter.	Tillgänglig när källan har ett filter.
 	Back to lines of text, where the text starts	Tillbaka till textrader, där texten börjar
 	Back to the default ({keys})	Tillbaka till standard ({keys})
 	Back to the document	Tillbaka till dokumentet
@@ -354,6 +373,11 @@
 	Cap	Linjeslut
 	Cells along the artwork's longer side: more bends more smoothly, fewer is faster	Celler längs bildmaterialets längre sida: fler ger mjukare böjning, färre går snabbare
 	Centre	Centrera
+	Centre Drift	Centrumavdrift
+	Centre Drift X	Centrumavdrift X
+	Centre Drift Y	Centrumavdrift Y
+	Centre X	Centrum X
+	Centre Y	Centrum Y
 	Changed the stroke's width. {undo} to undo.	Konturens bredd har ändrats. {undo} ångrar.
 	changes	ändringar
 	Changes apply to the selection and to new drawing.	Ändringarna gäller markeringen och det du ritar härnäst.
@@ -381,6 +405,7 @@
 	Classic Ease {strength}	Klassisk easing {strength}
 	Classic tween	Klassisk interpolering
 	classic tween	klassisk interpolering
+	Classic Tween	Klassisk interpolering
 	Clear Actions	Rensa åtgärder
 	Clear Frame Script	Rensa bildruteskript
 	Clear Keyframe	Rensa nyckelbildruta
@@ -414,6 +439,7 @@
 	Click the movie to give it the keyboard	Klicka på filmen för att ge den tangentbordsfokus
 	Click to add a colour stop	Klicka för att lägga till ett färgstopp
 	Click to add a colour stop. Drag a stop to move it, or off the bar to remove it. With a stop focused, the arrow keys move it and Delete removes it.	Klicka för att lägga till ett färgstopp. Dra ett stopp för att flytta det, eller bort från fältet för att ta bort det. När ett stopp har fokus flyttar piltangenterna det och Delete tar bort det.
+	Click to add a property stop. Drag a stop to move it, or off the track to remove it. With a stop focused, the arrow keys move it and Delete removes it.	Klicka för att lägga till ett egenskapsstopp. Dra ett stopp för att flytta det, eller bort från fältet för att ta bort det. När ett stopp har fokus flyttar piltangenterna det och Delete tar bort det.
 	Click to apply; drag to move; right-click for more.	Klicka för att använda, dra för att flytta, högerklicka för mer.
 	Click to change · right-click to remove	Klicka för att ändra · högerklicka för att ta bort
 	Click to go back to this step · Ctrl+click picks it for Save As Command, Shift+click a range	Klicka för att gå tillbaka till det här steget · Ctrl+klick väljer det för Spara som kommando, Shift+klick ett intervall
@@ -464,11 +490,18 @@
 	Colours	Färger
 	Colours you mix or type show here	Färger som du blandar eller skriver in visas här
 	Column	Kolumn
+	Column offset Every N	Kolumnförskjutning var N:e
+	Column Spacing (X)	Kolumnavstånd (X)
+	Column X Offset	Kolumnens X-förskjutning
+	Column Y Offset	Kolumnens Y-förskjutning
 	Combine Objects	Kombinera objekt
 	Command palette	Kommandopalett
 	Command Palette…	Kommandopalett…
 	Command {n}	Kommando {n}
 	Commands	Kommandon
+	Commit	Verkställ
+	Commit As	Verkställ som
+	Commit or cancel the Array preview first.	Verkställ eller avbryt förhandsvisningen av arrayen först.
 	Confirmations	Bekräftelser
 	Constrain	Begränsa
 	Constrain rotation	Begränsa rotation
@@ -515,6 +548,7 @@
 	CPU (GPU unavailable)	CPU (GPU inte tillgänglig)
 	CPU (reference)	CPU (referens)
 	CPU for {reason}	CPU för {reason}
+	Create Animation	Skapa animering
 	Create Classic Tween	Skapa klassisk interpolering
 	Create keyframe	Skapa nyckelbildruta
 	Create Motion Tween	Skapa rörelseinterpolering
@@ -522,7 +556,9 @@
 	Create New Symbol	Skapa ny symbol
 	Create Object	Skapa objekt
 	Create Shape Tween	Skapa forminterpolering
+	Create Timeline Animation	Skapa tidslinjeanimering
 	Create tween	Skapa interpolering
+	Create Unique Symbols	Skapa unika symboler
 	Created symbol “{name}” — {undo} to undo	Skapade symbolen ”{name}” – {undo} för att ångra
 	Ctrl+click steps to save them as a command	Ctrl+klicka på steg för att spara dem som ett kommando
 	Current document	Aktuellt dokument
@@ -611,9 +647,11 @@
 	Deselected {name}	Avmarkerade {name}
 	Designer	Designer
 	Desktop app (source)	Skrivbordsapp (källkod)
+	Dim Stage	Dämpa scenen
 	Direction	Riktning
 	DirectX 12	DirectX 12
 	Disable All	Inaktivera alla
+	Discard Array and Quit	Släng array och avsluta
 	Discard Autosaved Document	Släng autosparat dokument
 	Discard {name}…	Släng {name}…
 	Discarded the autosaved copy	Den autosparade kopian slängdes
@@ -621,6 +659,7 @@
 	Discard…	Släng…
 	Distribute Horizontal Centers	Fördela vågräta mittpunkter
 	Distribute Vertical Centers	Fördela lodräta mittpunkter
+	Distribution	Fördelning
 	Do something each time the viewer types in this field	Gör något varje gång tittaren skriver i det här fältet
 	Dock	Docka
 	Dock Above the Stage	Docka ovanför scenen
@@ -695,6 +734,7 @@
 	Draws a regular polygon.	Ritar en regelbunden polygon.
 	Draws a star.	Ritar en stjärna.
 	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	Ritar scenen på grafikkortet, och på CPU:n när det inte finns något kort som klarar det. Bilden blir densamma i båda fallen.
+	Drift	Avdrift
 	Drop	Släpp
 	Drop at most {n} files at once	Släpp högst {n} filer åt gången
 	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	Släpp ritningar, bilder och ljud på scenen eller i ett lagers bildruta för att placera dem, eller i Biblioteket för att lägga till dem
@@ -703,6 +743,8 @@
 	Duplicate Swatch	Duplicera färgruta
 	Duplicate Symbol	Duplicera symbol
 	Duplicate the selected swatch	Duplicera den markerade färgrutan
+	Duration (frames)	Längd (bildrutor)
+	Duration (seconds)	Längd (sekunder)
 	Dynamic text	Dynamisk text
 	Each frame becomes the average of itself and this many frames either side: higher is calmer, 0 follows every flick	Varje bildruta blir medelvärdet av sig själv och så här många bildrutor på var sida: högre är lugnare, 0 följer varje ryck
 	Each object's centre	Varje objekts mittpunkt
@@ -720,6 +762,7 @@
 	Eased separately: {groups}	Separata hastighetskurvor: {groups}
 	Eases: pick them in a tween's ease menu	Hastighetskurvor: välj dem i hastighetskurvemenyn för en interpolering
 	Easing	Hastighetskurva
+	Easing mode	Läge för hastighetskurva
 	Edit actions	Redigera åtgärder
 	Edit Document	Redigera dokument
 	Edit Ease…	Redigera easing…
@@ -756,8 +799,11 @@
 	Enable All	Aktivera alla
 	Enable guides for 9-slice scaling	Aktivera stödlinjer för 9-delad skalning
 	Enable springs	Aktivera fjädring
+	End	End
 	End angle	Slutvinkel
 	End the name in .webm (VP9) or .mp4 (H.264). AniCraft uses the ffmpeg on this computer.	Avsluta namnet med .webm (VP9) eller .mp4 (H.264). AniCraft använder ffmpeg på den här datorn.
+	End X	Slut X
+	End Y	Slut Y
 	Engine crates (source)	Motorns crates (källkod)
 	Enter applies · Esc cancels · one undo step	Enter verkställer · Esc avbryter · ett ångrasteg
 	Enter confirms · Esc cancels	Enter bekräftar · Esc avbryter
@@ -796,6 +842,7 @@
 	Every frame of every scene, in order	Alla bildrutor i alla scener, i ordning
 	Every frame of the movie	Alla bildrutor i filmen
 	Every frame of the timeline	Alla bildrutor i tidslinjen
+	Every N	Var N:e
 	Every property of this instance is bound already: change them under Data in Properties.	Alla egenskaper för den här instansen är redan bundna: ändra dem under Data i Egenskaper.
 	Every property's keys at frame {frame}: click to pick them, drag to move them in time	Alla egenskapers nyckelbildrutor vid bildruta {frame}: klicka för att välja dem, dra för att flytta dem i tid
 	Every scene, and every symbol in the Library	Alla scener och alla symboler i biblioteket
@@ -898,6 +945,7 @@
 	Filter type	Filtertyp
 	Filters	Filter
 	Find Previous	Sök föregående
+	Finish the current edit before starting an array.	Slutför den aktuella redigeringen innan du startar en array.
 	Finish with the open dialog first.	Avsluta den öppna dialogrutan först.
 	First frame	Första bildrutan
 	First frame of the span	Första bildrutan i intervallet
@@ -909,6 +957,7 @@
 	Fit stage in window	Anpassa scenen till fönstret
 	Fits smooth curves to the stroke, keeping sharp corners.	Anpassar mjuka kurvor efter konturen och behåller skarpa hörn.
 	fixed	fast
+	Flip on Reverse	Vänd vid omvänd riktning
 	Float in a Window	Gör flytande i ett fönster
 	Focal point	Fokuspunkt
 	Focused point	Fokuserad punkt
@@ -1018,6 +1067,7 @@
 	Green multiplier	Grön multiplikator
 	Green offset	Grön offset
 	Grid colour	Rutnätsfärg
+	Grid registration points stay evenly spaced.	Rutnätets registreringspunkter förblir jämnt fördelade.
 	Guide	Stödlinje
 	Guide colour	Stödlinjefärg
 	Guide layer	Hjälplager
@@ -1036,6 +1086,7 @@
 	Hex colour: #rrggbb	Hexfärg: #rrggbb
 	Hex colour: #rrggbb, or #rrggbbaa with alpha	Hexfärg: #rrggbb, eller #rrggbbaa med alfa
 	Hide all layers	Dölj alla lager
+	Hide Array Handles	Dölj arrayhandtag
 	Hide object	Dölj objekt
 	Hide Panels	Dölj paneler
 	Hide Panels / Show Panels	Dölj paneler / Visa paneler
@@ -1046,6 +1097,7 @@
 button state	Hit	Träffyta
 	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	Träff: området som reagerar på pekaren, visas aldrig (ritas över de andra lägena medan du redigerar dem)
 	Hold each mouth	Håll varje munform
+	Hold Keyframes	Håll nyckelbildrutor
 	Holds each key until the next one (no ease)	Håller varje nyckel till nästa (ingen easing)
 	Horizontal Center	Centrera vågrätt
 	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	Vågräta stödlinjer ligger vid y, lodräta vid x, i scenpixlar från scenens övre vänstra hörn
@@ -1096,8 +1148,10 @@ button state	Hit	Träffyta
 	Import Swatches…	Importera färgrutor…
 	Import the sound track	Importera ljudspåret
 	Import to library (WAV, OGG or MP3 sound; PNG or JPEG image)	Importera till bibliotek (WAV-, OGG- eller MP3-ljud; PNG- eller JPEG-bild)
+	Import to library (WAV, OGG or MP3 sound; PNG, JPEG, BMP, WebP or GIF image)	Importera till biblioteket (WAV-, OGG- eller MP3-ljud; PNG-, JPEG-, BMP-, WebP- eller GIF-bild)
 	Import to Library…	Importera till bibliotek…
 	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	Importera till scen (SVG, PNG eller JPEG; WAV, OGG eller MP3 på ett nytt lager)
+	Import to stage (SVG, PNG, JPEG, BMP, WebP, GIF or PSD; WAV, OGG or MP3 onto a new layer)	Importera till scenen (SVG, PNG, JPEG, BMP, WebP, GIF eller PSD; WAV, OGG eller MP3 på ett nytt lager)
 	Import to Stage…	Importera till scen…
 	Import Video	Importera video
 	Import video (frames in the document, or a reference layer for tracing)	Importera video (bildrutor i dokumentet eller ett referenslager att rita av)
@@ -1140,6 +1194,7 @@ button state	Hit	Träffyta
 	Instance name	Instansnamn
 	instance name	instansnamn
 	Instance names	Instansnamn
+	Instances	Instanser
 	Interface font	Gränssnittets typsnitt
 	Interface scale	Gränssnittsskala
 	It is an independent project, not affiliated with or endorsed by Adobe. Bundled fonts and Rust crates keep their own permissive licences, listed below.	Det är ett oberoende projekt som inte är knutet till eller godkänt av Adobe. Medföljande typsnitt och Rust-crates behåller sina egna tillåtande licenser, som listas nedan.
@@ -1168,7 +1223,9 @@ button state	Hit	Träffyta
 	Keep area	Behåll ytan
 	Keep area: follows Scale X	Behåll ytan: följer Skala X
 	Keep area: follows Scale Y	Behåll ytan: följer Skala Y
+	Keep Editing	Fortsätt redigera
 	Keep it at the top of the list	Behåll den överst i listan
+	Keep Settings	Behåll inställningar
 	Keep simplifying until the point count stops dropping	Fortsätt förenkla tills antalet punkter slutar minska
 	Keep the markers on their frames instead of moving them with the playhead	Låt markörerna ligga kvar på sina bildrutor i stället för att flytta dem med spelmarkören
 	Keep the picked steps as a command in the Commands menu, to run on any selection	Spara de valda stegen som ett kommando i menyn Kommandon, att köra på valfri markering
@@ -1289,7 +1346,9 @@ left channel	L	L
 	Lock all layers	Lås alla lager
 	Lock fill	Lås fyllning
 	Lock guides	Lås stödlinjer
+	Lock row and column counts	Lås antal rader och kolumner
 	Lock scale	Lås skala
+	Lock spacing	Lås avstånd
 	Lock {name}	Lås {name}
 	Lock/Unlock Layer	Lås/lås upp lager
 	Locked guides can't be dragged; new ones can still be added	Låsta stödlinjer kan inte dras; nya kan fortfarande läggas till
@@ -1365,6 +1424,7 @@ left channel	L	L
 	Mouths: the frame of {symbol} for each sound	Munnar: bildrutan i {symbol} för varje ljud
 	Move 9-Slice Guide	Flytta stödlinje för 9-delning
 	Move Armature	Flytta skelett
+	Move array stop	Flytta arraystopp
 	Move Camera	Flytta kamera
 	Move colour stop	Flytta färgstopp
 	Move down	Flytta ned
@@ -1511,7 +1571,9 @@ left channel	L	L
 	nothing to erase there	inget att radera där
 	Nothing to erase: the visible, unlocked layers are empty at this frame.	Inget att radera: de synliga, upplåsta lagren är tomma på den här bildrutan.
 	Nothing to paint behind there: Paint Behind only paints empty areas.	Inget att måla bakom där: Måla bakom målar bara tomma ytor.
+	Nothing to redo in this Array session.	Inget att göra om i den här arraysessionen.
 	Nothing to show: turn on more Show buttons.	Inget att visa: slå på fler Visa-knappar.
+	Nothing to undo in this Array session.	Inget att ångra i den här arraysessionen.
 	NOTICE	MEDDELANDE
 	Nudge selection 1 px	Flytta markeringen stegvis 1 px
 	Nudge selection 10 px	Flytta markeringen stegvis 10 px
@@ -1533,7 +1595,9 @@ left channel	L	L
 	Off: transparent	Av: transparent
 	Off: what is on them, straight under the scene	Av: det som finns på dem, direkt under scenen
 	Offset along the path	Förskjutning längs banan
+	Offset Columns	Förskjut kolumner
 	Offset of the value	Förskjutning av värdet
+	Offset Rows	Förskjut rader
 	Ogg Vorbis	Ogg Vorbis
 	Older and slower, but works with most graphics drivers. The stage is drawn on the CPU or on a graphics device of its own.	Äldre och långsammare, men fungerar med de flesta grafikdrivrutiner. Scenen ritas på CPU:n eller på en egen grafikenhet.
 	On change	Vid ändring
@@ -1670,6 +1734,7 @@ button state	Over	Hovring
 	Pen pressure sets the stroke's opacity (its average over the stroke)	Penntrycket styr dragets opacitet (dess medelvärde över hela draget)
 	Pen pressure varies the size, from 10 % to the full size	Penntrycket varierar storleken, från 10 % till full storlek
 	Pencil Stroke	Drag med blyertspenna
+	Per Segment	Per segment
 	Performance & budgets	Prestanda och budgetar
 	Pick a bone of a shape first (click it), then drag a box around the points it should move.	Välj först ett ben i en form (klicka på det) och dra sedan en ruta runt punkterna det ska flytta.
 	Pick a bone of a shape first (click it), then paint its weights.	Välj först ett ben i en form (klicka på det) och måla sedan dess vikter.
@@ -1799,10 +1864,12 @@ button state	Over	Hovring
 	Properties…	Egenskaper…
 	Property	Egenskap
 	Property curves of the motion tween at the playhead (double-click a motion span)	Egenskapskurvor för rörelseinterpoleringen vid spelmarkören (dubbelklicka på ett rörelseintervall)
+	Property Distribution	Egenskapsfördelning
 	Property Ease	Easing per egenskap
 	Property ease	Easing per egenskap
 	Property Keyframe	Egenskapsnyckelbildruta
 	Property keyframe	Egenskapsnyckelbildruta
+	Property stops	Egenskapsstopp
 	Property the sound drives	Egenskap som ljudet styr
 	Publish	Publicera
 @plural	Publish cancelled after {n} format|Publish cancelled after {n} formats	Publiceringen avbröts efter {n} format|Publiceringen avbröts efter {n} format
@@ -1831,6 +1898,7 @@ button state	Over	Hovring
 	Puts it on the active layer's keyframe at the playhead (Enter, or drag it onto the stage)	Lägger det på det aktiva lagrets nyckelbildruta vid spelmarkören (Enter, eller dra det till scenen)
 	Quit	Avsluta
 	Quit AniCraft	Avsluta AniCraft
+	Quit during an Array preview?	Avsluta under en förhandsvisning av array?
 	quitting	avslutar
 right channel	R	R
 	Radial gradient	Radiell gradient
@@ -1856,6 +1924,7 @@ right channel	R	R
 	Red multiplier	Röd multiplikator
 	Red offset	Röd offset
 	Redid {action}	Gjorde om {action}
+	Redo Array edit	Gör om arrayredigering
 	Reference layer for tracing	Referenslager att rita av
 	Reference video	Referensvideo
 	Reflect	Spegla
@@ -1871,6 +1940,7 @@ right channel	R	R
 	Remote control on (port {port})	Fjärrstyrning på (port {port})
 	Remove All	Ta bort alla
 	Remove All Hints	Ta bort alla tips
+	Remove array stop	Ta bort arraystopp
 	Remove Bone	Ta bort ben
 	Remove bone	Ta bort ben
 	Remove Camera	Ta bort kamera
@@ -1895,7 +1965,7 @@ right channel	R	R
 	Remove the {property} keyframe at frame {frame}	Ta bort nyckelbildrutan för {property} i bildruta {frame}
 	Remove this action	Ta bort den här åtgärden
 	Remove this colour stop	Ta bort det här färgstoppet
-	Remove this colour stop (or drag it off the bar)	Ta bort det här färgstoppet (eller dra bort det från fältet)
+	Remove this stop (or drag it off the bar)	Ta bort det här stoppet (eller dra bort det från fältet)
 	Remove Transform	Ta bort transformering
 	Remove Tween	Ta bort interpolering
 	Remove tween	Ta bort interpolering
@@ -1952,6 +2022,9 @@ right channel	R	R
 	Reset all	Återställ alla
 	Reset all…	Återställ alla…
 	Reset camera	Återställ kamera
+	Reset Settings	Återställ inställningar
+	Reset Settings to Defaults	Återställ inställningarna till standardvärden
+	Reset the remembered Array settings?	Vill du återställa de sparade arrayinställningarna?
 	Reset transformation point	Återställ transformeringspunkt
 	Reset {action}	Återställ {action}
 @plural	Reset {n} changed shortcut to the defaults?|Reset {n} changed shortcuts to the defaults?	Återställa {n} ändrat kortkommando till standardvärdena?|Återställa {n} ändrade kortkommandon till standardvärdena?
@@ -1983,12 +2056,17 @@ right channel	R	R
 	Rotate 90° CCW	Rotera 90° moturs
 	Rotate 90° CW	Rotera 90° medurs
 	Rotate Camera	Rotera kamera
+	Rotate instances	Rotera instanser
 	Rough	Grov
 	Rough edge	Ojämn kant
 	Round	Rund
 	Rounded lips: oh, oo and w	Rundade läppar: oh, oo och w
 	Roundness	Rundhet
 	Row number	Radnummer
+	Row offset Every N	Radförskjutning var N:e
+	Row Spacing (Y)	Radavstånd (Y)
+	Row X Offset	Radens X-förskjutning
+	Row Y Offset	Radens Y-förskjutning
 	Rows	Rader
 	Run	Kör
 	Run a saved command (a .json file)	Kör ett sparat kommando (en .json-fil)
@@ -2076,6 +2154,7 @@ right channel	R	R
 	Select one button or movie clip instance on the stage	Markera en knapp- eller filmklippsinstans på scenen
 	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties).	Markera en knapp- eller filmklippsinstans på scenen för att ge den händelser (en grafik kan inte ha några: ange symbolens Typ i Egenskaper).
 	Select one button or movie clip instance on the stage to give it events (a graphic can't have them: set its symbol's Type in Properties). An input text field has a change event.	Markera en knapp- eller filmklippsinstans på scenen för att ge den händelser (en grafik kan inte ha några: ange symbolens Typ i Egenskaper). Ett inmatningstextfält har en ändringshändelse.
+	Select one symbol instance on the active layer to make an array.	Markera en symbolinstans på det aktiva lagret för att skapa en array.
 	Select one symbol instance to bind to data.	Markera en symbolinstans att binda till data.
 	Select Parts	Markera delar
 	Select some artwork first	Markera bildmaterial först
@@ -2110,6 +2189,8 @@ right channel	R	R
 	Show all layers as outlines	Visa alla lager som konturlinjer
 	Show another bitmap from the Library here, keeping its position and transform	Visa en annan bitmapp från biblioteket här, med samma position och transformering
 	Show another symbol here, keeping position, colour effect, filters and name	Visa en annan symbol här, med samma position, färgeffekt, filter och namn
+	Show Array	Visa array
+	Show Array Handles	Visa arrayhandtag
 	Show border	Visa kant
 	Show Folder	Visa mapp
 	Show grid	Visa rutnät
@@ -2187,9 +2268,14 @@ right channel	R	R
 	Sounds and bitmaps	Ljud och bitmappar
 	Sounds on keyframes, and bitmaps	Ljud på nyckelbildrutor, och bitmappar
 	Space between the dots	Avstånd mellan punkterna
+	Spacing X	Avstånd X
+	Spacing Y	Avstånd Y
 	Spacing ↔	Avstånd ↔
 	Spacing ↕	Avstånd ↕
+	Spatial Array	Rumslig array
 	Speed as pressure	Hastighet som tryck
+	Spiral	Spiral
+	Spiral Offset	Spiralförskjutning
 	Split Audio	Dela ljud
 	Split Motion	Dela rörelse
 	Split the motion tween in two at frame {frame} — {undo} to undo	Dela rörelseinterpoleringen i två vid bildruta {frame} — {undo} för att ångra
@@ -2205,6 +2291,7 @@ right channel	R	R
 	Square post	Kvadratiskt inlägg
 	Squash and stretch without growing: scale goes geometrically between keys, and a scale axis without keys follows the other so the area stays	Squash and stretch utan att växa: skalan ändras geometriskt mellan nyckelbildrutor, och en skalaxel utan nyckelbildrutor följer den andra så att ytan består
 	Squash and stretch without growing: scale goes geometrically between keys, so keys of one area keep it on every frame	Squash and stretch utan att växa: skalan ändras geometriskt mellan nyckelbildrutor, så nyckelbildrutor med samma yta behåller den i varje bildruta
+	Stack first copy in front	Stapla första kopian framför
 	Stack With	Stapla med
 	Stage	Scen
 	Stage colour	Scenfärg
@@ -2217,6 +2304,7 @@ right channel	R	R
 	Stage · {tool} tool · frame {frame}	Scen · verktyget {tool} · bildruta {frame}
 @plural	Stage · {tool} tool · frame {frame} · {n} element selected {on_layers}|Stage · {tool} tool · frame {frame} · {n} elements selected {on_layers}	Scen · verktyget {tool} · bildruta {frame} · {n} element markerat {on_layers}|Scen · verktyget {tool} · bildruta {frame} · {n} element markerade {on_layers}
 @plural	Stage · {tool} tool · frame {frame} · {n} element selected|Stage · {tool} tool · frame {frame} · {n} elements selected	Scen · verktyget {tool} · bildruta {frame} · {n} element markerat|Scen · verktyget {tool} · bildruta {frame} · {n} element markerade
+	Stagger	Förskjut
 	Stamp the tip as separate dabs along the stroke	Stämpla spetsen som separata avtryck längs penseldraget
 	Star point size	Stjärnspetsarnas storlek
 	Start	Start
@@ -2226,6 +2314,8 @@ right channel	R	R
 	Start at (seconds)	Börja vid (sekunder)
 	Start it from the menu like any app, and open .anicraft, .fla and .xfl files by double-clicking them. Only your own data folder changes; Preferences › About removes it again.	Starta det från menyn som vilken app som helst och öppna .anicraft-, .fla- och .xfl-filer genom att dubbelklicka på dem. Bara din egen datamapp ändras; Inställningar › Om tar bort det igen.
 	Start Screen	Startskärm
+	Start X	Start X
+	Start Y	Start Y
 	Starting the graphics card…	Startar grafikkortet…
 	Static text	Statisk text
 	Static text is drawn as laid out. Scripts set dynamic text while the movie plays; viewers type into input text.	Statisk text ritas som den är upplagd. Skript anger dynamisk text medan filmen spelas; tittarna skriver i inmatningstext.
@@ -2285,6 +2375,7 @@ right channel	R	R
 	Swatches Panel	Färgrutepanel
 	Swatches set the	Färgrutorna anger
 	Swatches: the web-safe palette, the colours used lately and the document's swatches	Färgrutor: den webbsäkra paletten, nyligen använda färger och dokumentets färgrutor
+	Sweep	Svep
 	Symbol definitions	Symboldefinitioner
 	Symbol instance	Symbolinstans
 	Symbol name	Symbolnamn
@@ -2345,6 +2436,7 @@ right channel	R	R
 	The column's number times this	Kolumnens tal gånger detta
 	the command palette	kommandopaletten
 	The copied picture could not be pasted: {error}	Den kopierade bilden kunde inte klistras in: {error}
+	The current Array preview cannot be applied.	Den aktuella förhandsvisningen av arrayen kan inte användas.
 	The current scene and every symbol in it	Den aktuella scenen och alla symboler i den
 	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	Datatypsnittet visar siffror, tidskod, linjaler och kortkommandon; bara familjer med fast teckenbredd listas så att siffrorna förblir justerade.
 	The direction the shadow falls (the light comes from the opposite side)	Riktningen som skuggan faller åt (ljuset kommer från motsatt håll)
@@ -2366,6 +2458,7 @@ right channel	R	R
 	The file's name	Filens namn
 	The fill grows by the distance; its corners round	Fyllningen växer med avståndet; dess hörn rundas av
 	The fill shrinks by the distance; its corners stay sharp	Fyllningen krymper med avståndet; dess hörn förblir skarpa
+	The final stop has no outgoing segment.	Det sista stoppet har inget utgående segment.
 	The first frame of the span the table is played over	Den första bildrutan i intervallet som tabellen spelas upp över
 @plural	The first {n} result|The first {n} results	Det första {n} resultatet|De första {n} resultaten
 @plural	The first {n} row|The first {n} rows	Den första {n} raden|De första {n} raderna
@@ -2445,6 +2538,7 @@ right channel	R	R
 	The sound that is read: any sound on this timeline's keyframes	Ljudet som läses: allt ljud på den här tidslinjens nyckelbildrutor
 	The sound's in and out points: set them in Edit Envelope	Ljudets in- och ut-punkter: ange dem i Redigera volymkurva
 	The sound's loudness on each frame keys a property of an object.	Ljudstyrkan på varje bildruta blir nyckelbildrutor för en egenskap hos ett objekt.
+	The source filter sets the number and order of colour stops	Källfiltret bestämmer antalet färgstopp och deras ordning
 	The speech picks a mouth for each frame: a first pass to polish by hand.	Talet väljer en munform för varje bildruta: ett första utkast att finslipa för hand.
 	The stage's height, in pixels	Scenens höjd i pixlar
 	The stage's width, in pixels	Scenens bredd i pixlar
@@ -2517,6 +2611,8 @@ right channel	R	R
 	Tilt	Lutning
 	Time at the playhead	Tid vid spelmarkören
 	Timeline	Tidslinje
+	Timeline Animation	Tidslinjeanimering
+	Timeline Animation is available for Linear and Radial Arrays only.	Tidslinjeanimering finns bara för linjära och radiella arrayer.
 	Timeline Panel	Panelen Tidslinje
 	Times it plays	Antal uppspelningar
 	Times it plays in a row	Antal uppspelningar i följd
@@ -2576,6 +2672,7 @@ right channel	R	R
 	Type what to find: results show as you type.	Skriv vad du vill söka efter: resultaten visas medan du skriver.
 	Typefaces: {fonts}	Typsnitt: {fonts}
 	Undid {action}	Ångrade {action}
+	Undo Array edit	Ångra arrayredigering
 	undo {steps} · {size} MB	ångra {steps} · {size} MB
 	Unfold Group	Fäll ut grupp
 	Unfold this panel group	Fäll ut den här panelgruppen
@@ -2608,10 +2705,12 @@ right channel	R	R
 	Use the format's usual name: {name}	Använd formatets vanliga namn: {name}
 	Use the system's open and save dialogs	Använd systemets dialogrutor för att öppna och spara
 	Use This Copy	Använd den här kopian
+	Use {frames} frames	Använd {frames} bildrutor
 @plural	used {n} time|used {n} times	använd {n} gång|använd {n} gånger
 	User Guide	Användarhandbok
 	User guide	Användarhandbok
 	Uses	Användningar
+	Uses source settings	Använder källinställningarna
 	Value at the loudest frame	Värde i den starkaste bildrutan
 	Value in silence	Värde vid tystnad
 	Variable	Variabel
@@ -2698,9 +2797,12 @@ right channel	R	R
 	Writes what the bindings show as plain keyframes and removes the bindings: every frame looks as it did	Skriver det som bindningarna visar som vanliga nyckelbildrutor och tar bort bindningarna: varje bildruta ser ut som förut
 	Writes your brushes to a brush set file, to use on another computer	Skriver dina penslar till en penseluppsättningsfil, för att använda på en annan dator
 	written to Output	skrivet till Utdata
+	X + Y	X + Y
 	X offset	X-förskjutning
+	X Offset	X-förskjutning
 	X translation	X-förflyttning
 	Y offset	Y-förskjutning
+	Y Offset	Y-förskjutning
 	Y translation	Y-förflyttning
 	yesterday	igår
 	You can add AniCraft to the applications menu any time in Preferences › About.	Du kan lägga till AniCraft i programmenyn när som helst under Inställningar › Om.
@@ -2756,6 +2858,9 @@ right channel	R	R
 	{filter} stop position	{filter}, stoppets position
 	{filter} strength	{filter}, styrka
 	{filter} type {kind}	{filter}, typ {kind}
+	{filter} {option}	{filter} {option}
+	{filter} {parameter}	{filter} {parameter}
+	{filter} {slot}	{filter} {slot}
 	{filter}: {colour}	{filter}: {colour}
 	{filter}: {colour} · {channel}	{filter}: {colour} · {channel}
 	{filter}: {property}	{filter}: {property}
@@ -2884,6 +2989,7 @@ right channel	R	R
 	{row}\nDouble-click to go there	{row}\nDubbelklicka för att gå dit
 	{seconds} s · {khz} kHz mono · {format}	{seconds} s · {khz} kHz mono · {format}
 	{seconds} s · {khz} kHz stereo · {format}	{seconds} s · {khz} kHz stereo · {format}
+	{seconds} seconds	{seconds} sekunder
 	{shared}; and on a device of its own: {e}	{shared}; och på en egen enhet: {e}
 	{shown} of {total}	{shown} av {total}
 	{sound} on {layer}, frame {frame}	{sound} på {layer}, bildruta {frame}
