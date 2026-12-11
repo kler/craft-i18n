@@ -52,26 +52,44 @@
 	a bookmark cannot be moved inside itself	ett bokmärke kan inte flyttas in i sig självt
 	A button	En knapp
 	A clean-room, open-source PDF application written in Rust. MIT OR Apache-2.0.	Ett PDF-program med öppen källkod, skrivet i Rust enligt renrumsmetodik. MIT OR Apache-2.0.
+	A CMap maps a character code to a CID above 65535	En CMap mappar en teckenkod till ett CID över 65535
+	a colour couldn't be computed, so part of the page is painted in a fallback colour	en färg kunde inte beräknas, så en del av sidan målas i en reservfärg
 	a column is too narrow: make the area wider, give the column more of it, or use fewer columns or less column spacing	en kolumn är för smal: gör området bredare, ge kolumnen mer av det eller använd färre kolumner eller mindre kolumnavstånd
 	A diagonal CONFIDENTIAL watermark on every page.	En diagonal CONFIDENTIAL-vattenstämpel på varje sida.
 	a document must keep at least one page	ett dokument måste behålla minst en sida
 	A document needs at least one page: copy instead	Ett dokument behöver minst en sida: kopiera i stället
+	A document script couldn't run: {detail}	Ett dokumentskript kunde inte köras: {detail}
 	a field named {name} already exists	det finns redan ett fält med namnet {name}
 	A folder is asked for when a multiple-file run starts	Du ombeds välja en mapp när en körning med flera filer startar
 	A font isn't embedded	Ett typsnitt är inte inbäddat
 	A form field has additional actions	Ett formulärfält har ytterligare åtgärder
 	A form field has text that can't be kept yet.	Ett formulärfält har text som inte kan behållas ännu.
+	A graphics state has a halftone phase (HTP)	Ett grafiktillstånd har en rasterfas (HTP)
+	A graphics state has a rendering intent that isn't a name	Ett grafiktillstånd har en återgivningsmetod som inte är ett namn
+	A graphics state has a transfer function (TR)	Ett grafiktillstånd har en överföringsfunktion (TR)
+	A graphics state has a transfer function (TR2) other than Default	Ett grafiktillstånd har en annan överföringsfunktion (TR2) än Default
+	A graphics state has the rendering intent {}, which isn't a standard one	Ett grafiktillstånd har återgivningsmetoden {}, som inte är en standardmetod
+	A graphics state uses the blend mode {}, which ISO 32000-1 doesn't define	Ett grafiktillstånd använder blandningsläget {}, som ISO 32000-1 inte definierar
+	A halftone has a HalftoneName	Ett raster har ett HalftoneName
+	A halftone has a transfer function, which only a non-primary colorant's halftone may have	Ett raster har en överföringsfunktion, vilket bara rastret för en icke-primär färgkomponent får ha
+	A halftone has type {}: only types 1 and 5 are allowed	Ett raster har typ {}: endast typ 1 och 5 är tillåtna
+	A halftone's HalftoneType is missing or isn't an integer	Ett rasters HalftoneType saknas eller är inte ett heltal
 	A link	En länk
+	A name is longer than 127 bytes	Ett namn är längre än 127 byte
 	A picture covers page {pages} (a scan?), so the background won't show there.	En bild täcker sida {pages} (en skanning?), så bakgrunden syns inte där.
 	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	En placerad signatur är en kommentar tills den låses: vem som helst med en PDF-redigerare kan flytta eller ta bort den. När du låser blir din text, dina märken och signaturer från Fyll i och signera en del av sidan.
+	A real number is outside ±3.403 × 10³⁸, or nonzero but within ±1.175 × 10⁻³⁸	Ett reellt tal ligger utanför ±3,403 × 10³⁸ eller är skilt från noll men inom ±1,175 × 10⁻³⁸
+	A run numbers at most {n} files.	En körning numrerar högst {n} filer.
 	A script	Ett skript
 	A script edited here can be at most 256 KiB long; that change wasn't made.	Ett skript som redigeras här får vara högst 256 KiB; ändringen gjordes inte.
 	A selected field has no widget on any page, so the fields can't be edited together.	Ett markerat fält har ingen widget på någon sida, så fälten kan inte redigeras tillsammans.
 	A stream refers to an external file	En ström refererar till en extern fil
 	A stream uses LZW compression	En ström använder LZW-komprimering
+	A string is longer than 32767 bytes	En sträng är längre än 32767 byte
 	A summary describes the table's purpose and layout. Add a Summary attribute to each table.	En sammanfattning beskriver tabellens syfte och layout. Lägg till attributet Summary i varje tabell.
 	a table has 1 to {max} columns	en tabell har 1 till {max} kolumner
 	a table has 1 to {max} rows	en tabell har 1 till {max} rader
+	a Type 3 font has no widths, so its glyphs are spaced by their procedures	ett Type 3-typsnitt saknar bredder, så dess glyfer placeras enligt sina procedurer
 	A {} action isn't allowed	En {}-åtgärd är inte tillåten
 	A {} annotation has additional actions	En {}-annotering har ytterligare åtgärder
 	A {} annotation has no appearance stream	En {}-annotering har ingen utseendeström
@@ -101,6 +119,7 @@
 	Actual Size	Faktisk storlek
 	Actual size	Verklig storlek
 	Actual text	Faktisk text
+	Add 3D model	Lägg till 3D-modell
 	Add a button	Lägg till en knapp
 	Add a callout	Lägg till en pratbubbla
 	Add a checkbox	Lägg till en kryssruta
@@ -127,6 +146,7 @@
 	Add at least two files	Lägg till minst två filer
 	Add background	Lägg till bakgrund
 	Add background…	Lägg till bakgrund…
+	Add Bates Numbering to Files	Lägg till Bates-numrering i filer
 	Add Bates numbering…	Lägg till Bates-numrering…
 	Add bookmark	Lägg till bokmärke
 	Add callout	Lägg till pratbubbla
@@ -175,11 +195,14 @@
 	Add Step	Lägg till steg
 	Add sticky note	Lägg till klisterlapp
 	Add strikethrough	Lägg till genomstrykning
+	Add tab to group	Lägg till flik i grupp
+	Add tab to new group	Lägg till flik i ny grupp
 	Add text	Lägg till text
 	Add text box	Lägg till textruta
 	Add text field table	Lägg till tabell med textfält
 	Add the choices people pick from.	Lägg till alternativen som användarna kan välja bland.
 	Add the files to combine	Lägg till de filer som ska kombineras
+	Add the files to number.	Lägg till filerna som ska numreras.
 	Add the PDFs to combine	Lägg till de PDF-filer som ska kombineras
 	Add the steps this action runs, in order.	Lägg till de steg som åtgärden kör, i ordning.
 	Add to Trusted Certificates	Lägg till i betrodda certifikat
@@ -202,6 +225,7 @@
 	Advanced options	Avancerade alternativ
 	Advanced Options {chevron}	Avancerade alternativ {chevron}
 	Advanced search…	Avancerad sökning…
+	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	Agenter når det öppna fönstret via pdfcraft-cli mcp, på kontrollporten (0: valfri ledig port).
 	AI assistant	AI-assistent
 	Algorithm	Algoritm
 	Align fields	Justera fält
@@ -244,6 +268,9 @@
 	An embedded file has no AFRelationship	En inbäddad fil saknar AFRelationship
 	An image asks to be interpolated	En bild begär att interpoleras
 	An image has alternates or OPI information	En bild har alternativa bilder eller OPI-information
+	an image's colour table is malformed, so it may be drawn wrongly or not at all	en bilds färgtabell är felaktig, så bilden kan ritas fel eller inte alls
+	An integer is outside the 32-bit range	Ett heltal ligger utanför 32-bitarsintervallet
+	an older header and footer (replaced with all others on those pages)	ett äldre sidhuvud och sidfot (ersätts tillsammans med alla andra på de sidorna)
 	An open-source PDF workbench — local, private, and scriptable.	En PDF-arbetsyta med öppen källkod — lokal, privat och skriptbar.
 	and {n} more	och {n} till
 	Animation effects	Animationseffekter
@@ -273,6 +300,8 @@
 calendar date	April	april
 	Arbitrary Mask	Godtycklig mask
 	Archive documents	Arkivera dokument
+	Are you Sure you want to delete these {n} pages?	Vill du verkligen ta bort de här {n} sidorna?
+	Are you Sure you want to delete this page?	Vill du verkligen ta bort den här sidan?
 	Area	Area
 	Arrange image	Ordna bild
 	Ask about this document	Fråga om det här dokumentet
@@ -317,6 +346,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Bates numbering	Bates-numrering
 	Before each selected page (select pages in Organize)	Före varje markerad sida (markera sidor i Organisera)
 	Before the number	Före talet
+	Beside each original	Bredvid varje original
 	Beveled	Avfasad
 	Bicubic downsampling to	Bikubisk nedsampling till
 	Binarize	Binarisera
@@ -330,6 +360,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Bleed marks	Utfallsmärken
 	Bold	Fetstil
 	bold	fetstil
+	Bold is determined by the selected document font	Fetstil bestäms av dokumentets valda typsnitt
 	Booklet	Häfte
 	Booklet subset:	Del av häfte:
 	Bookmark	Bokmärke
@@ -347,9 +378,12 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Both	Båda
 	Both engines, combined as the Strategy says	Båda motorerna, kombinerade enligt inställningen Strategi
 	Both sides	Båda sidorna
+	Bottom left	Nere till vänster
 	Bottom margin	Nedre marginal
+	Bottom right	Nere till höger
 	Bottom:	Under:
 	Box	Ruta
+	Box edge marks: bleed has one tick, trim has two, and art has three.	Kantmärken: utfallsrutan har ett streck, skärrutan två och illustrationsrutan tre.
 	Bring forward	Flytta framåt
 	Bring to front	Flytta längst fram
 	Bring your own model (off by default)	Ta med egen modell (av som standard)
@@ -456,6 +490,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Choose a file…	Välj en fil…
 	Choose a folder for the exported files	Välj en mapp för de exporterade filerna
 	Choose a folder for the extracted pages	Välj en mapp för de extraherade sidorna
+	Choose a folder for the numbered copies	Välj en mapp för de numrerade kopiorna
 	Choose a folder for the results	Välj en mapp för resultaten
 	Choose a folder for the searchable files	Välj en mapp för de sökbara filerna
 	Choose a folder for the split files	Välj en mapp för de uppdelade filerna
@@ -470,6 +505,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Choose image…	Välj bild…
 	Choose photo…	Välj foto…
 	Choose the digital ID that you want to use for signing:	Välj det digitala ID som du vill använda för signering:
+	Choose where the number goes.	Välj var numret ska stå.
 	Clean Up	Rensa upp
 	Clean-up	Rensning
 @plural	Cleaned up the scan on {n} page.|Cleaned up the scans on {n} pages.	Rensade skanningen på {n} sida.|Rensade skanningarna på {n} sidor.
@@ -494,9 +530,12 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Close all	Stäng alla
 	Close comment pop-up	Stäng kommentarens popupfönster
 	Close file	Stäng fil
+	Close group	Stäng grupp
 	Close menu	Stäng menyn
+	Close other tabs	Stäng andra flikar
 	Close panel	Stäng panel
 	Close Tab	Stäng flik
+	Close tabs to the right	Stäng flikar till höger
 	Closed arrow	Sluten pil
 	Cloud	Moln
 	CMYK	CMYK
@@ -577,17 +616,22 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Converted {c} colours and {i} pictures on {p} pages	Konverterade {c} färger och {i} bilder på {p} sidor
 	Copied to clipboard	Kopierat till urklipp
 	Copied {what}	Kopiera {what}
+	Copies beside the originals need a name ending, so they don't replace them.	Kopior bredvid originalen behöver en namnändelse så att de inte ersätter dem.
 	Copies, two-sided printing and colour are chosen in the browser's print dialog.	Antal kopior, dubbelsidig utskrift och färg väljs i webbläsarens utskriftsdialog.
 	Copy comment	Kopiera kommentar
 	Copy comments	Kopiera kommentarer
 	Copy comments first	Kopiera kommentarer först
 	Copy Image	Kopiera bild
 	Copy Image in Original Format	Kopiera bild i originalformat
+	Copy into Grid	Kopiera till rutnät
+	Copy into Grid…	Kopiera till rutnät…
+	Copy name ending	Namnändelse för kopior
 	Copy or cut pages first	Kopiera eller klipp ut sidor först
 	Copy pages	Kopiera sidor
 	Copy selected text	Kopiera markerad text
 	Copy text	Kopiera text
 	Copy to clipboard	Kopiera till urklipp
+	Copy version info	Kopiera versionsinformation
 	Correct recognized text	Korrigera igenkänd text
 	Correct recognized text…	Korrigera igenkänd text…
 	corrected	korrigerad
@@ -606,15 +650,18 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Couldn't fit the visible content: {e}	Kunde inte anpassa det synliga innehållet: {e}
 	Couldn't follow linked PDF: {reason}	Kunde inte följa länkad PDF: {reason}
 	Couldn't import the signature image: {e}	Kunde inte importera signaturbilden: {e}
+	couldn't number {name}: {e}	kunde inte numrera {name}: {e}
 	Couldn't open revision {n}: {e}	Det gick inte att öppna revision {n}: {e}
 	Couldn't open the printer's preferences: {e}	Kunde inte öppna skrivarens inställningar: {e}
 	Couldn't open the result: {e}	Kunde inte öppna resultatet: {e}
 	Couldn't open the signed version: {e}	Det gick inte att öppna den signerade versionen: {e}
 	Couldn't open {name}: {e}	Kunde inte öppna {name}: {e}
+	couldn't open {name}: {e}	kunde inte öppna {name}: {e}
 	Couldn't optimize the file	Kunde inte optimera filen
 	Couldn't optimize the file: {e}	Kunde inte optimera filen: {e}
 	Couldn't print from the browser ({e}); downloaded {name} to print instead	Kunde inte skriva ut från webbläsaren ({e}); hämtade {name} för utskrift i stället
 	Couldn't read {name}: {e}	Kunde inte läsa {name}: {e}
+	couldn't read {name}: {e}	kunde inte läsa {name}: {e}
 	Couldn't recover {name}: {e}	Kunde inte återskapa {name}: {e}
 	Couldn't reload {name}: {e}	Kunde inte läsas in igen {name}: {e}
 	Couldn't rename {name}: {e}	Det gick inte att byta namn på {name}: {e}
@@ -731,6 +778,7 @@ key	Delete	Delete
 	Delete link	Ta bort länk
 	Delete page	Ta bort sida
 	Delete page {label}	Ta bort sidan {label}
+	Delete page?	Ta bort sida?
 	Delete pages	Ta bort sidor
 	Delete pages (Delete)	Ta bort sidor (Delete)
 	Delete pages after extracting	Ta bort sidor efter extrahering
@@ -864,6 +912,7 @@ key	Delete	Delete
 	Duplicate field	Duplicera fält
 	Duplicate page	Duplicera sida
 	Duplicate pages	Duplicera sidor
+	Duplicate tab	Duplicera flik
 	Duplicate…	Duplicera…
 	Dynamic XFA form laid out from its template: {pages}, {fields}.	Dynamiskt XFA-formulär som lagts ut från sin mall: {pages}, {fields}.
 	E-Sign	E-signera
@@ -1039,6 +1088,7 @@ calendar date	February	februari
 	Files for {name}	Filer för {name}
 	Files you open in PdfCraft appear here	Filer du öppnar i PdfCraft visas här
 	Files you open in PdfCraft appear here. Drop a PDF anywhere to open it.	Filer du öppnar i PdfCraft visas här. Släpp en PDF var som helst för att öppna den.
+	Files, numbered in this order	Filer, numrerade i den här ordningen
 	Fill	Fyll i
 	Fill & Sign	Fyll i och signera
 	Fill & Sign dates	Datum i Fyll i och signera
@@ -1164,8 +1214,10 @@ calendar weekday	Fr	fr
 	Grab bag	Övrigt
 	Grayscale Images	Gråskalebilder
 	Green on black	Grönt på svart
+	Grey	Grå
 	Greyscale	Gråskala
 	Grid view	Rutnätsvy
+	Group name	Gruppnamn
 	H / Space (hold)	H / Space (håll ned)
 	Hand (H)	Hand (H)
 	Has JavaScript actions (run in M6)	Har JavaScript-åtgärder (körs i M6)
@@ -1219,15 +1271,19 @@ key	Home	Home
 	Image-only PDF	PDF med endast bilder
 	Images and text	Bilder och text
 	Images and text (converted to PDF)	Bilder och text (konverteras till PDF)
+	Import bookmarks	Importera bokmärken
 	Import comments…	Importera kommentarer…
 	Import data	Importera data
 	Import form data…	Importera formulärdata…
 	Import list…	Importera lista…
 	Import {name}	Importera {name}
 	Importing data arrives on the web with file pickers for data files	Att importera data kommer till webben med filväljare för datafiler
+	In a bar at the top	I ett fält upptill
+	In a folder I choose	I en mapp som jag väljer
 	In multiple files	I flera filer
 	In multiple files: a file with any text is its own skipped bucket, and nothing is written for it	I flera filer: en fil som innehåller text blir en egen överhoppad grupp, och inget skrivs för den
 	In streams that use LZW encoding, use Flate instead	Använd Flate i stället i strömmar som använder LZW-kodning
+	In the rail	I sidofältet
 	In this file	I den här filen
 	Includes unsaved changes	Innehåller osparade ändringar
 	Incorrect password. Try again.	Fel lösenord. Försök igen.
@@ -1279,6 +1335,7 @@ certificate	Issued to	Utfärdat till
 	Issuer	Utfärdare
 certificate	Issuer	Utfärdare
 	italic	kursiv
+	Italic is determined by the selected document font	Kursiv stil bestäms av dokumentets valda typsnitt
 	Item List	Objektlista
 	Item:	Objekt:
 	Items marked Ready work today.	Objekt markerade Klar fungerar i dag.
@@ -1340,6 +1397,7 @@ certificate	Key usage	Nyckelanvändning
 	Left Header Text	Vänster sidhuvudtext
 	Left margin	Vänstermarginal
 	Left out: {names}	Uteslöts: {names}
+	Let AI agents use this window	Låt AI-agenter använda det här fönstret
 	Level {n}	Nivå {n}
 	LI must be a child of L	LI måste vara underordnat L
 	Light blue	Ljusblå
@@ -1386,6 +1444,7 @@ certificate	Key usage	Nyckelanvändning
 	Lock into the page when saving	Lås fast i sidan när du sparar
 	Lock now	Lås nu
 	Lock your signature into the page?	Vill du låsa signaturen i sidan?
+	locked field	låst fält
 	Logical Reading Order	Logisk läsordning
 	Look	Look
 	Looking for PDFs…	Söker efter PDF-filer…
@@ -1416,6 +1475,7 @@ calendar date	March	mars
 	Mark for redaction	Markera för maskering
 	Mark Page Range	Markera sidintervall
 	Mark pages for redaction	Markera sidor för maskering
+	Mark the selected text instead	Märk den markerade texten i stället
 	Mark this page as reviewed (Ctrl+T)	Markera sidan som granskad (Ctrl+T)
 	Mark with checkmark	Markera med bock
 	Marked	Markerad
@@ -1439,6 +1499,7 @@ calendar date	May	maj
 	Measurement information	Mätinformation
 	Measurement snapping	Fästfunktion vid mätning
 	Measuring tool	Mätverktyg
+	Measuring…	Mäter…
 	MEDIUM (70-89%)	MEDEL (70–89 %)
 	Menu	Meny
 	Merge data files into spreadsheet…	Sammanfoga datafiler till kalkylblad…
@@ -1449,6 +1510,8 @@ calendar date	May	maj
 	Merging data files needs the desktop app	Att sammanfoga datafiler kräver skrivbordsappen
 	Metadata	Metadata
 	metadata	metadata
+	Metadata stream {object} writes the namespace {namespace} with the prefix {written}, not {prefix}	Metadataströmmen {object} skriver namnrymden {namespace} med prefixet {written}, inte {prefix}
+	Metadata stream {object} writes the namespace {namespace} without a prefix, not with {prefix}	Metadataströmmen {object} skriver namnrymden {namespace} utan prefix, inte med {prefix}
 	Microsoft Word (.docx)	Microsoft Word (.docx)
 	Midpoints	Mittpunkter
 	Minimum	Lägsta
@@ -1483,6 +1546,7 @@ calendar weekday	Mo	må
 	Move pages	Flytta sidor
 	Move tag earlier	Flytta taggen tidigare
 	Move tag later	Flytta taggen senare
+	Move to another group	Flytta till en annan grupp
 	Move to group	Flytta till grupp
 	Move up	Flytta upp
 	Moves each sheet's pages toward the fold by this much more than the sheet outside it, so the margins match once the booklet is folded and trimmed.	Flyttar varje arks sidor mot falsen så här mycket mer än arket utanför, så att marginalerna stämmer när häftet har vikts och skurits.
@@ -1518,6 +1582,8 @@ calendar weekday	Mo	må
 	New file only	Endast ny fil
 	New file:	Ny fil:
 	New file: {name}	Ny fil: {name}
+	New group	Ny grupp
+	New tab in group	Ny flik i gruppen
 	New width	Ny bredd
 	New {tool} comments will look like this one	Nya {tool}-kommentarer kommer att se ut som den här
 	Next ({key})	Nästa ({key})
@@ -1610,6 +1676,7 @@ scroll speed	Normal	Normal
 	nothing to redo	inget att göra om
 	Nothing to undo	Inget att ångra
 	nothing to undo	inget att ångra
+	Nothing was numbered: {reason}	Ingenting numrerades: {reason}
 	November	november
 calendar date	November	november
 	Number	Tal
@@ -1617,6 +1684,7 @@ calendar date	November	november
 	Number of pages	Antal sidor
 	Number pages	Numrera sidor
 	Number pages…	Numrera sidor…
+	Numbered copies are written; the original files are not changed.	Numrerade kopior skrivs; originalfilerna ändras inte.
 	Numbered list	Numrerad lista
 	OCR complete — no text recognized on this page.	Textigenkänningen är klar – ingen text kändes igen på den här sidan.
 	OCR options	Alternativ för textigenkänning
@@ -1646,6 +1714,7 @@ animation effects	On	På
 	Only change the colour of black text or line art	Ändra endast färgen på svart text eller linjegrafik
 	Only checked properties will change. Mixed means the selected fields have different values.	Endast ikryssade egenskaper ändras. Blandat betyder att de markerade fälten har olika värden.
 	Only continue if you trust this document. An address can carry information from the document, such as what you typed into its form.	Fortsätt bara om du litar på det här dokumentet. En adress kan innehålla information från dokumentet, till exempel det du skrev i dess formulär.
+	Only text fields and check boxes with one export value can be copied into a grid	Endast textfält och kryssrutor med ett exportvärde kan kopieras till ett rutnät
 	Only the document's owner can change its security (open it with the permissions password)	Endast dokumentets ägare kan ändra dess säkerhet (öppna det med behörighetslösenordet)
 	Only the page content changes: links, comments, form fields and bookmarks on the original pages stay.	Endast sidinnehållet ändras: länkar, kommentarer, formulärfält och bokmärken på de ursprungliga sidorna finns kvar.
 	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Endast webbadresser (http, https) och e-postadresser öppnas, och PdfCraft frågar först, som för andra länkar.
@@ -1676,6 +1745,7 @@ animation effects	On	På
 	Opened with	Öppnas med
 	Opened, but its security settings don't allow combining. Enter the permissions password.	Öppnades, men dess säkerhetsinställningar tillåter inte att den kombineras. Ange behörighetslösenordet.
 	Opening the browser's print dialog…	Öppnar webbläsarens utskriftsdialog…
+	Opening {name}…	Öppnar {name}…
 	Opens the printer driver's preferences. They are saved for every print from this computer; the copies, two-sided, grayscale and paper chosen here still apply.	Öppnar skrivardrivrutinens inställningar. De sparas för varje utskrift från den här datorn; antal kopior, dubbelsidig utskrift, gråskala och papper som väljs här gäller fortfarande.
 	Operation:	Åtgärd:
 	Optimization cancelled	Optimeringen avbröts
@@ -1735,6 +1805,9 @@ animation effects	On	På
 	Page layout	Sidlayout
 	Page length	Sidlängd
 	Page navigation	Sidnavigering
+	Page navigation controls	Kontroller för sidnavigering
+	Page navigation controls moved to the rail	Kontrollerna för sidnavigering har flyttats till sidofältet
+	Page navigation controls moved to the top bar	Kontrollerna för sidnavigering har flyttats till det övre fältet
 	Page number	Sidnummer
 	Page number format	Format för sidnummer
 	Page Only	Endast sida
@@ -1759,17 +1832,21 @@ animation effects	On	På
 	Page {n}	Sida {n}
 	page {n} is out of range (1–{count})	sidan {n} ligger utanför intervallet (1–{count})
 	Page {n} of {total}	Sida {n} av {total}
+	Page {pages}	Sida {pages}
 	Page {pages} changed after the background was added, so its own white backdrop stays off. It looks the same on white paper.	Sida {pages} ändrades efter att bakgrunden lades till, så dess egen vita fond förblir avstängd. Den ser likadan ut på vitt papper.
 	Page {pages} paints its own white backdrop, which would hide the background. Replace it	Sida {pages} målar sin egen vita fond, som skulle dölja bakgrunden. Ersätt den
 	Page {page} holds more content than PdfCraft can read: part of it isn't drawn, and only part of its text can be found or copied.	Sida {page} innehåller mer än PdfCraft kan läsa: en del av den ritas inte, och bara en del av texten kan hittas eller kopieras.
 	Page {page}: {reading} {label}	Sida {page}: {reading} {label}
 	Page {page}: {reason}	Sida {page}: {reason}
+	Page {page}: {what}.	Sida {page}: {what}.
 	Page {p}	Sida {p}
 	Page {p} doesn't tab in structure order	Sidan {p} tabbar inte i strukturordning
 	Page {p} of {n}	Sida {p} av {n}
 	Page {p}: {n} untagged content item	Sida {p}: {n} otaggat innehållsobjekt
 	Page {p}: {n} untagged content items	Sida {p}: {n} otaggade innehållsobjekt
+	Page {} has a boundary smaller than 3 or larger than 14400 units	Sida {} har en gräns som är mindre än 3 eller större än 14400 enheter
 	Page {} has additional actions	Sidan {} har ytterligare åtgärder
+	Page {} has transparency but no device-independent blending colour space or PDF/A output intent	Sida {} har genomskinlighet men ingen enhetsoberoende färgrymd för blandning eller utgångsavsikt för PDF/A
 	pages	sidor
 	pages added or removed	tillagda eller borttagna sidor
 	Pages counted	Sidor räknade
@@ -1784,6 +1861,7 @@ animation effects	On	På
 	Pages to read	Sidor att läsa
 	Pages with links, comments or fields should tab in structure order. The fix sets each page's tab order to Use Document Structure.	Sidor med länkar, kommentarer eller fält bör tabba i strukturordning. Korrigeringen ställer in varje sidas tabbordning på Använd dokumentstruktur.
 	Pages with renderable text are left alone and reported as skipped	Sidor med visningsbar text lämnas orörda och rapporteras som överhoppade
+	Pages {pages}	Sidor {pages}
 	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	Sidorna {pages} ändrades efter att bakgrunden lades till, så deras egna vita fonder förblir avstängda. De ser likadana ut på vitt papper.
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	Sidorna {pages} målar sin egen vita fond, som skulle dölja bakgrunden. Ersätt den
 	Pages:	Sidor:
@@ -1794,6 +1872,7 @@ animation effects	On	På
 	Paper:	Papper:
 	Paragraph spacing	Styckeavstånd
 	Part of	Del av
+	part of the content isn't drawn	en del av innehållet ritas inte
 	Passed	Godkänd
 	Password protection will be applied when you save	Lösenordsskyddet tillämpas när du sparar
 	Password required	Lösenord krävs
@@ -1802,6 +1881,8 @@ animation effects	On	På
 	Paste after	Klistra in efter
 	Paste bookmarks	Klistra in bokmärken
 	Paste comments	Klistra in kommentarer
+	Paste field	Klistra in fält
+	Paste fields	Klistra in fälten
 	Paste pages	Klistra in sidor
 	Pattern strokes	Linjer med mönster
 	Patterns	Mönster
@@ -1847,6 +1928,7 @@ animation effects	On	På
 	Pin a folder…	Fäst en mapp…
 	Pin a tool…	Fäst ett verktyg…
 	Pin folder to Home…	Fäst mapp på startsidan…
+	Pin tab	Fäst flik
 	Pin to Home	Fäst vid Home
 	Pin tools to Home	Fäst verktyg vid Home
 	Pin your favorite tools here for quick access.	Fäst dina favoritverktyg här för snabb åtkomst.
@@ -1877,6 +1959,7 @@ animation effects	On	På
 	Prepare for Distribution	Förbered för distribution
 	Prepare for distribution	Förbered för distribution
 	Prepare for distribution…	Förbered för distribution…
+	Prepare grouped text	Förbered grupperad text
 	Preparing sheet {done} of {total} for printing…	Förbereder ark {done} av {total} för utskrift…
 	Preparing {n} sheets for printing…	Förbereder {n} ark för utskrift…
 	Presentation (.pptx)	Presentation (.pptx)
@@ -2003,6 +2086,7 @@ certificate	Public key	Offentlig nyckel
 	Remove checkmark	Ta bort bock
 	Remove Crop	Ta bort beskärning
 	Remove crop	Ta bort beskärning
+	Remove from group	Ta bort från gruppen
 	Remove from hotbar	Ta bort från snabbfältet
 	Remove from Recent	Ta bort från Senaste
 	Remove header & footer	Ta bort sidhuvud och sidfot
@@ -2061,6 +2145,7 @@ certificate	Public key	Offentlig nyckel
 	Replacement text	Ersättningstext
 	Replacement: pages of {name}	Ersättning: sidor från {name}
 	Replaces the existing one on those pages.	Ersätter den befintliga på dessa sidor.
+	Replaces this header and footer, and no other.	Ersätter det här sidhuvudet och sidfoten, och inga andra.
 	Replace…	Ersätt…
 	Replacing images arrives on the web with image file pickers	Att ersätta bilder kommer till webben med filväljare för bildfiler
 	Replacing images on page {p} arrives on the web with image pickers ({i})	Att ersätta bilder på sida {p} kommer till webben med bildväljare ({i})
@@ -2170,6 +2255,7 @@ calendar weekday	Sa	lö
 	Save changes to “{name}” before closing?	Spara ändringar i ”{name}” innan du stänger?
 	Save changes to “{name}” before quitting?	Vill du spara ändringarna i ”{name}” innan du avslutar?
 	Save changes?	Spara ändringar?
+	Save copies	Spara kopior
 	Save file	Spara fil
 	Save image	Spara bild
 	Save Image As…	Spara bild som…
@@ -2241,9 +2327,11 @@ calendar weekday	Sa	lö
 	Select files to compare	Välj filer att jämföra
 	Select format category:	Välj formatkategori:
 	Select Icon	Välj ikon
+	Select one field to copy it into a grid	Markera ett fält för att kopiera det till ett rutnät
 	Select page {label}	Markera sidan {label}
 	Select pages	Markera sidor
 	Select the items to remove from this document.	Markera objekten som ska tas bort från det här dokumentet.
+	Select the text it should mark first	Markera först texten som den ska märka
 	Select Tool	Välj verktyg
 	Select tools to display on your Home page for quick access.	Välj verktyg att visa på din Home-sida för snabb åtkomst.
 	Select Trigger:	Välj utlösare:
@@ -2263,6 +2351,7 @@ certificate	Self-signed	Självsignerat
 	Sent to {printer}	Skickade till {printer}
 	Sent to {printer}: {msg}	Skickade till {printer}: {msg}
 	Separate PDFs	Separata PDF-filer
+	Separation colour spaces named {} differ in their alternate space or tint transform	Separationsfärgrymder med namnet {} skiljer sig åt i alternativ färgrymd eller färgtonstransform
 	Separator style:	Avgränsarstil:
 	September	september
 calendar date	September	september
@@ -2311,8 +2400,10 @@ key	Shift	Skift
 	Show a notice when a document is secured	Visa ett meddelande när ett dokument är skyddat
 	Show all	Visa alla
 	Show all comments	Visa alla kommentarer
+	Show art, trim and bleed boxes	Visa illustrations-, skär- och utfallsrutor
 	Show certificate…	Visa certifikat…
 	Show cover page in two-page view	Visa omslagssida i dubbelsidig vy
+	Show form field reminder	Visa påminnelse om formulärfält
 	Show gaps between pages	Visa mellanrum mellan sidor
 	Show layer	Visa lager
 	Show less	Visa mindre
@@ -2328,6 +2419,7 @@ key	Shift	Skift
 	Show the accessibility report	Visa tillgänglighetsrapporten
 	Show this dialog when the Checker starts	Visa den här dialogrutan när kontrollen startar
 	Show {n} more	Visa {n} till
+	Show/Hide	Visa/dölj
 	Shown while the pointer is over a mark.	Visas medan pekaren är över ett märke.
 	Shrink oversized pages	Krymp för stora sidor
 	Shrink the page content to make room for the header and footer	Krymp sidinnehållet för att ge plats åt sidhuvud och sidfot
@@ -2388,6 +2480,7 @@ scroll speed	Slow	Långsam
 	Solid	Heldragen
 	Some bookmarks are not shown here: the panel lists a limited number, nested a limited depth.	Vissa bokmärken visas inte här: panelen listar ett begränsat antal och ett begränsat nästlingsdjup.
 	Some content could not be classified safely and was kept in the count.	Viss innehåll kunde inte klassificeras säkert och har lämnats kvar i räkningen.
+	Some content could not be read for device colour	En del innehåll kunde inte läsas för enhetsfärg
 	Some names are built as it runs	Vissa namn byggs när skriptet körs
 	Some page content couldn't be read; snapping uses the rest.	Delar av sidinnehållet kunde inte läsas; fästfunktionen använder resten.
 	Some pages contain no countable text. Scanned images need OCR first.	Vissa sidor innehåller ingen räknebar text. Skannade bilder kräver OCR först.
@@ -2422,6 +2515,7 @@ key	Space	Space
 	Start	Start
 action wizard	Start	Starta
 	Start Checking	Starta kontrollen
+	Start number	Startnummer
 	Start page number	Startsidnummer
 	Step to add	Steg att lägga till
 	Steps	Steg
@@ -2442,6 +2536,7 @@ calendar weekday	Su	sö
 certificate	Subject	Ämne
 	Submit a form	Skicka ett formulär
 	Success	Klart
+	Suffix	Suffix
 	Suggestions	Förslag
 	sum (+)	summan (+)
 	Summarize	Sammanfatta
@@ -2453,6 +2548,7 @@ certificate	Subject	Ämne
 	Switch to List view to change the pages it takes.	Växla till listvy för att ändra vilka sidor som tas med.
 	Switch to two-page view first to show the cover page	Växla till tvåsidig vy först för att visa omslagssidan
 	System	System
+	Tab group	Flikgrupp
 	Tab order	Tabbordning
 	Tab Order	Tabbordning
 	Tab order by columns	Tabbordning efter kolumner
@@ -2527,6 +2623,7 @@ calendar weekday	Th	to
 	The clipboard has no image or text	Urklippet innehåller ingen bild eller text
 	The clipboard holds no comments	Urklipp innehåller inga kommentarer
 	The copied comments are larger than this page; they were placed as they are	De kopierade kommentarerna är större än den här sidan; de placerades som de är
+	the copy {name} would replace an original	kopian {name} skulle ersätta ett original
 	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Förskjutningen flyttar det innersta arkets sidor för långt för så här många sidor. Minska förskjutningen.
 	The date language can't be used.	Datumspråket kan inte användas.
 	The date pattern can't be used.	Datummönstret kan inte användas.
@@ -2570,14 +2667,21 @@ calendar weekday	Th	to
 	The field properties dialog is no longer open.	Dialogrutan för fältegenskaper är inte längre öppen.
 	The field table could not be added.	Fälttabellen kunde inte läggas till.
 	The field {name} no longer exists.	Fältet {name} finns inte längre.
+	The file doesn't start with a %PDF-1.0 to %PDF-1.7 header line	Filen börjar inte med en huvudrad från %PDF-1.0 till %PDF-1.7
 	the file has no content	filen har inget innehåll
+	The file header isn't followed by a comment of four bytes above 127	Filhuvudet följs inte av en kommentar med fyra byte över 127
+	The file identifier (ID) in the trailer isn't two non-empty strings	Filidentifieraren (ID) i trailern är inte två icke-tomma strängar
+	the file says {size}	filen anger {size}
+	the files come to more than {n} MB at {name}	filerna överstiger {n} MB vid {name}
 	the first heading is an H{n}; headings should not skip levels	den första rubriken är en H{n}; rubriker bör inte hoppa över nivåer
+	The first page is numbered {label}.	Första sidan numreras {label}.
 	the first row number can be at most {max}	det första radnumret får vara högst {max}
 	the font can't draw it	typsnittet kan inte rita det
 	The font {} isn't embedded	Typsnittet {} är inte inbäddat
 	The fonts PdfCraft writes with can't draw “{c}” ({code}), so it shows as ? in every PDF viewer. The text is saved.	Typsnitten som PdfCraft skriver med kan inte rita ”{c}” ({code}), så det visas som ? i alla PDF-läsare. Texten sparas.
 	The form asks to be submitted to {u}; PdfCraft doesn't send form data. Save the document to keep your entries.	Formuläret begär att skickas till {u}; PdfCraft skickar inte formulärdata. Spara dokumentet för att behålla det du fyllt i.
 	The form asks viewers to make appearances (NeedAppearances)	Formuläret begär att visningsprogram skapar utseenden (NeedAppearances)
+	The halftone for the colorant {} has no transfer function	Rastret för färgkomponenten {} saknar överföringsfunktion
 	The image has been copied ({w} × {h} pixels)	Bilden har kopierats ({w} × {h} pixlar)
 	The image has been copied as a {ext} file	Bilden har kopierats som en {ext}-fil
 	the image is empty	bilden är tom
@@ -2588,9 +2692,12 @@ calendar weekday	Th	to
 	The linked PDF opened, but its named destination was not applied.	Den länkade PDF:en öppnades, men dess namngivna mål tillämpades inte.
 	The linked PDF opened, but its page destination was out of range.	Den länkade PDF:en öppnades, men dess sidmål låg utanför intervallet.
 	The metadata doesn't identify the file as {}	Metadatan identifierar inte filen som {}
+	The name ending can't contain / \\ : * ? " < > |	Namnändelsen får inte innehålla / \\ : * ? " < > |
 	the name is not a plain file name	namnet är inte ett vanligt filnamn
 	the new document could not be opened	det nya dokumentet kunde inte öppnas
 	The newest {n} of {total} PDFs	De {n} nyaste av {total} PDF-filer
+	The number of digits must be from 1 to 12.	Antalet siffror måste vara mellan 1 och 12.
+	the numbers run out at {name}	numren tar slut vid {name}
 	The operation failed.	Åtgärden misslyckades.
 	The order saved in the PDF needs tidying	Ordningen som sparats i PDF:en behöver städas
 	The output folder already holds files of these names; nothing was written: {list}	Utdatamappen innehåller redan filer med de här namnen; ingenting skrevs: {list}
@@ -2610,8 +2717,10 @@ calendar weekday	Th	to
 	The passwords don't match.	Lösenorden matchar inte.
 	The PDF text fonts can't draw “{c}” ({code}). Choose supported text.	Typsnitten för PDF-texten kan inte rita ”{c}” ({code}). Välj text som stöds.
 	The photo could not be read.	Fotot kunde inte läsas.
+	The prefix and suffix can have at most 128 characters, and no # or >>.	Prefixet och suffixet får ha högst 128 tecken och inte innehålla # eller >>.
 	The printer driver's own settings for this print: paper tray, paper type, finishing and more.	Skrivardrivrutinens egna inställningar för den här utskriften: pappersfack, papperstyp, efterbehandling med mera.
 	The printer's paper sizes are still being read	Skrivarens pappersstorlekar läses fortfarande in
+	the range selects more than {limit} pages	omfånget omfattar fler än {limit} sidor
 	The re-read was cancelled; the words are unchanged	Omläsningen avbröts; orden är oförändrade
 	The region was read again; its words were replaced (undo in the panel)	Området lästes igen; dess ord ersattes (ångra i panelen)
 	The replacement file doesn't have that many pages.	Ersättningsfilen har inte så många sidor.
@@ -2654,7 +2763,9 @@ calendar weekday	Th	to
 	The signer's certificate was not valid at the time of signing.	Signerarens certifikat var inte giltigt vid signeringstillfället.
 	The signer's identity is unknown because it has not been included in your list of trusted certificates and none of its parent certificates are trusted certificates.	Signerarens identitet är okänd eftersom den inte finns med i din lista över betrodda certifikat och inget av dess överordnade certifikat är ett betrott certifikat.
 	The signer's identity is valid.	Signerarens identitet är giltig.
+	The spot colour {} of a DeviceN colour space isn't in its Colorants dictionary	Dekorfärgen {} i en DeviceN-färgrymd finns inte i dess Colorants-ordlista
 	The standard fonts can't draw “{c}” ({code}). Only Western European characters can be added as text for now.	Standardtypsnitten kan inte rita ”{c}” ({code}). Endast västeuropeiska tecken kan läggas till som text tills vidare.
+	The start number must be at least 1.	Startnumret måste vara minst 1.
 	the tesseract engine is not available in the web build	motorn tesseract är inte tillgänglig i webbversionen
 	the tesseract program was not found (install it, or add it to the PATH)	programmet tesseract hittades inte (installera det eller lägg till det i PATH)
 	The tesseract program, run as an external process	Programmet tesseract, kört som en extern process
@@ -2671,11 +2782,20 @@ calendar weekday	Th	to
 	The timestamp's byte range does not match the file.	Tidsstämpelns byteintervall stämmer inte med filen.
 	The title in the metadata and the document information differ	Titeln i metadata och dokumentinformationen skiljer sig åt
 	the title must not be empty	titeln får inte vara tom
+	The trailer has no file identifier (ID)	Trailern saknar filidentifierare (ID)
 	The trim box is kept where it is, so the printed page cuts the same.	Skärramen behålls där den är, så den utskrivna sidan skärs på samma sätt.
 	The value is shown as typed.	Värdet visas som det skrivs in.
 	The window should show a meaningful title rather than the file name. Set a title and Initial View > Show: Document Title.	Fönstret bör visa en meningsfull titel i stället för filnamnet. Ange en titel och Initial vy > Visa: Dokumenttitel.
 	The window shows the file name, not the title (Initial View > Show)	Fönstret visar filnamnet, inte titeln (Initial View > Show)
 	The Windows store's digital IDs couldn't be listed: {e}	Det gick inte att lista digitala ID:n i Windows certifikatarkiv: {e}
+	The XMP extension schema container in metadata stream {object} holds no rdf:Bag	Behållaren för XMP-tilläggsscheman i metadataströmmen {object} innehåller ingen rdf:Bag
+	The XMP extension schema container in metadata stream {object} holds {found}, not one rdf:Bag	Behållaren för XMP-tilläggsscheman i metadataströmmen {object} innehåller {found}, inte en rdf:Bag
+	The XMP extension schema {schema} in metadata stream {object} describes {item} with an empty {entry} entry	XMP-tilläggsschemat {schema} i metadataströmmen {object} beskriver {item} med en tom {entry}-post
+	The XMP extension schema {schema} in metadata stream {object} describes {item} without a {entry} entry	XMP-tilläggsschemat {schema} i metadataströmmen {object} beskriver {item} utan en {entry}-post
+	The XMP extension schema {schema} in metadata stream {object} has an empty {entry} entry	XMP-tilläggsschemat {schema} i metadataströmmen {object} har en tom {entry}-post
+	The XMP extension schema {schema} in metadata stream {object} has no {entry} entry	XMP-tilläggsschemat {schema} i metadataströmmen {object} saknar {entry}-post
+	The XMP property {property} in metadata stream {object} should have the value type {type}	XMP-egenskapen {property} i metadataströmmen {object} bör ha värdetypen {type}
+	The XMP property {property} in metadata stream {object}, written {written}, should have the value type {type}	XMP-egenskapen {property} i metadataströmmen {object}, skriven {written}, bör ha värdetypen {type}
 	their appearances as well as the page	deras utseenden liksom sidan
 	Theme	Tema
 	there are no pages to print	det finns inga sidor att skriva ut
@@ -2724,6 +2844,7 @@ calendar weekday	Th	to
 	This document lists no layers to show.	Det här dokumentet anger inga lager att visa.
 	This drawing exceeds the snapping limit; only the first paths are used.	Ritningen överskrider gränsen för fästfunktionen; endast de första banorna används.
 	This field is locked. Unlock it to change its properties.	Det här fältet är låst. Lås upp det för att ändra dess egenskaper.
+	This field is read-only, so it can't be signed.	Det här fältet är skrivskyddat och kan därför inte signeras.
 	This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Det här fältets typsnitt kan inte rita ”{c}” ({code}), så PdfCraft visar ? i stället. Värdet sparas, och andra PDF-läsare ritar om fältet från det.
 	This file changed on disk. Reload it to see the new version; your unsaved changes will be lost.	Den här filen har ändrats på disken. Läs in den igen för att se den nya versionen; dina osparade ändringar går förlorade.
 	This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version.	Den här filen har ändrats på disken. Läs om visar den nya versionen och slänger dina osparade ändringar; Spara ersätter den med den här versionen.
@@ -2742,6 +2863,7 @@ calendar weekday	Th	to
 	This printer offers no settings of its own.	Den här skrivaren har inga egna inställningar.
 	This printer's driver doesn't take two-sided settings from other programs, so its own setting applies. Change it in Properties…	Den här skrivarens drivrutin tar inte emot inställningar för dubbelsidig utskrift från andra program, så dess egen inställning gäller. Ändra den i Egenskaper…
 	This script is too long to edit here ({kib} KiB); its start is shown. It is kept as it is.	Skriptet är för långt för att redigeras här ({kib} KiB); början visas. Det behålls som det är.
+	This signature carries certification permissions, but the document does not name it as its certification, so it is checked as an approval signature.	Den här signaturen har certifieringsbehörigheter, men dokumentet anger den inte som sin certifiering, så den kontrolleras som en godkännandesignatur.
 	This signature uses an RSA key shorter than 2048 bits, which is no longer considered strong enough for signatures. It still validates, but it should not be relied on.	Signaturen använder en RSA-nyckel som är kortare än 2048 bitar, vilket inte längre anses tillräckligt starkt för signaturer. Den valideras fortfarande, men du bör inte förlita dig på den.
 	This signature uses RIPEMD-160, a legacy 160-bit hash algorithm that is no longer recommended for signatures. It still validates, but it should not be relied on.	Den här signaturen använder RIPEMD-160, en äldre 160-bitars hashalgoritm som inte längre rekommenderas för signaturer. Den valideras fortfarande, men den bör inte litas på.
 	This signature uses SHA-1, a weak hash algorithm: collisions in it have been demonstrated. It still validates because many documents signed years ago use it, but it should not be relied on.	Den här signaturen använder SHA-1, en svag hashalgoritm: kollisioner i den har påvisats. Den valideras fortfarande eftersom många dokument som signerades för flera år sedan använder den, men den bör inte litas på.
@@ -2767,7 +2889,9 @@ calendar weekday	Th	to
 	Tools panel side	Verktygspanelens sida
 	Tooltip	Verktygstips
 	Tooltip:	Verktygstips:
+	Top left	Uppe till vänster
 	Top margin	Övre marginal
+	Top right	Uppe till höger
 	Top-level bookmarks ({n})	Bokmärken på översta nivån ({n})
 	TR must be a child of Table, THead, TBody, or TFoot	TR måste vara underordnat Table, THead, TBody eller TFoot
 	Transform image	Transformera bild
@@ -2781,6 +2905,7 @@ calendar weekday	Tu	ti
 	Turn upside down (180°)	Vänd upp och ner (180°)
 	Turns pages scanned sideways or upside down upright before reading	Vänder sidor som skannats liggande eller upp och ned upprätt före läsning
 	two cells would both be named {name}	två celler skulle båda heta {name}
+	two copies would be named {name}	två kopior skulle få namnet {name}
 	Two-page view	Dubbelsidig vy
 	Two-sided:	Dubbelsidig:
 	Two-Up (Cover Page)	Dubbelsida (omslagssida)
@@ -2814,6 +2939,7 @@ signature pad	Type	Typ
 	Unlock…	Lås upp…
 	Unpin	Lossa
 	Unpin from Home	Lossa från Home
+	Unpin tab	Lossa flik
 	Unpin tool	Lossa verktyg
 	Unpin {folder}	Lossa {folder}
 	Unpinned {tool} from Home	Lossade {tool} från Home
@@ -2905,6 +3031,7 @@ calendar weekday	We	on
 	Welcome to PdfCraft	Välkommen till PdfCraft
 	What takes up the space in this file, by kind of content.	Vad som tar upp utrymmet i den här filen, efter innehållstyp.
 	What word or phrase would you like to search for?	Vilket ord eller vilken fras vill du söka efter?
+	Which header and footer:	Vilket sidhuvud och vilken sidfot:
 	White on black	Vitt på svart
 	Whole words only	Endast hela ord
 	Widen the page to make room	Bredda sidan för att få plats
@@ -2984,14 +3111,21 @@ calendar weekday	We	on
 	{msg} to {dir}	{msg} till {dir}
 	{names} and {last}	{names} och {last}
 	{name} (default)	{name} (standard)
+	{name} (pinned)	{name} (fäst)
+	{name} already exists	{name} finns redan
 	{name} can't be combined: {why}	{name} kan inte kombineras: {why}
 	{name} has no action	{name} har ingen åtgärd
+	{name} has no pages	{name} har inga sidor
+	{name} is password-protected	{name} är lösenordsskyddad
 	{name} is read-only	{name} är skrivskyddat
+	{name} is signed, and numbering it would break the signature	{name} är signerad, och numrering skulle bryta signaturen
 	{name} is too large for a word list (at most 1 MB).	{name} är för stor för en ordlista (högst 1 MB).
 	{name} submits the form to {url}; PdfCraft doesn't send form data. Save the document to keep your entries.	{name} skickar formuläret till {url}; PdfCraft skickar inte formulärdata. Spara dokumentet för att behålla det du fyllt i.
 	{name} — unsaved changes	{name} — osparade ändringar
 	{name}, {date} and {time} become your name, the date and the time.	{name}, {date} och {time} ersätts med ditt namn, datumet och tiden.
 	{name}: choosing images arrives on the web with file pickers for images	{name}: att välja bilder kommer till webben med filväljare för bilder
+	{name}: Click to collapse, right-click to edit	{name}: Klicka för att komprimera, högerklicka för att redigera
+	{name}: Click to expand	{name}: Klicka för att expandera
 	{name}: the {other} action isn't supported yet	{name}: åtgärden {other} stöds inte än
 	{name}: {n} low-confidence word(s) on pages {pages}	{name}: {n} ord med låg säkerhet på sidorna {pages}
 @plural	{n} byte|{n} bytes	{n} byte|{n} byte
@@ -3026,6 +3160,7 @@ calendar weekday	We	on
 @plural	{n} page is not a scan.|{n} pages are not scans.	{n} sida är inte skannad.|{n} sidor är inte skannade.
 	{n} pages	{n} sidor
 	{n} pages and no bookmarks	{n} sidor och inga bokmärken
+	{n} pages have render warnings, page {page} first: {what}.	{n} sidor har renderingsvarningar, först sida {page}: {what}.
 	{n} pages hold more content than PdfCraft can read, page {page} first: parts of them aren't drawn, and only part of their text can be found or copied.	{n} sidor har mer innehåll än PdfCraft kan läsa, först sida {page}: delar av dem ritas inte, och bara en del av texten kan hittas eller kopieras.
 	{n} pages selected	{n} sidor markerade
 	{n} pages selected.	{n} sidor markerade.
