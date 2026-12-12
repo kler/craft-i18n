@@ -11,6 +11,9 @@
 # computing vocabulary. No other product's localisation, string table or translated UI was
 # consulted or copied; add entries the same way.
 
+	%	%
+	% of height	% av höjden
+	% of width	% av bredden
 	(coming soon)	(kommer snart)
 	(No neutral color exists for {mode} mode.)	(Det finns ingen neutral färg för läget {mode}.)
 	(print to the printer)	(skriv ut på skrivaren)
@@ -30,6 +33,7 @@
 	15 fps	15 bild/s
 	150%	150 %
 	16 Bit	16 bitar
+	16 Bits	16 bitar
 	16 Bits/Channel	16 bitar/kanal
 	16bit	16 bitar
 	175%	175 %
@@ -52,12 +56,14 @@
 	31 by 31 Average	Medelvärde 31 x 31
 	32 Bit	32 bitar
 	32 bit (float)	32 bitar (flyttal)
+	32 Bits	32 bitar
 	32 Bits/Channel	32 bitar/kanal
 	32-bit Preview Options	Alternativ för 32-bitars förhandsgranskning
 	32-bit Preview Options…	Alternativ för 32-bitars förhandsgranskning…
 	32bit	32 bitar
 	3D	3D
 	3D LUT File	3D LUT-fil
+	3DLUT File	3DLUT-fil
 	3D…	3D…
 	4 x 4	4 x 4
 	4-up	4 fönster
@@ -65,11 +71,13 @@
 	5 Columns, 3 Rows	5 kolumner, 3 rader
 	5 x 5	5 x 5
 	50% Gray	50 % grått
+	50% gray	50 % grått
 	50% Threshold	50 % tröskelvärde
 	51 by 51 Average	Medelvärde 51 x 51
 	6-up	6 fönster
 	75%	75 %
 	8 Bit	8 bitar
+	8 Bits	8 bitar
 	8 Bits/Channel	8 bitar/kanal
 	8 Columns	8 kolumner
 	80%	80 %
@@ -79,6 +87,7 @@
 	90° Counter Clockwise	90° moturs
 	95%	95 %
 	@{login}: {prs} PRs, {commits} commits, +{added} / −{deleted} lines (Δ {delta}), +{binAdded} / −{binDeleted} binary assets, {first} – {last}	@{login}: {prs} PR:er, {commits} commits, +{added} / −{deleted} rader (Δ {delta}), +{binAdded} / −{binDeleted} binära resurser, {first} – {last}
+	[Select Image Folder]	[Välj bildmapp]
 	A brush preset with this name already exists	Det finns redan en penselförinställning med det här namnet
 	A command was canceled or stopped during batch processing. Continue with the next file or stop?	Ett kommando avbröts eller stoppades under batchbearbetningen. Vill du fortsätta med nästa fil eller stoppa?
 	A custom shape is placed from its preset	En anpassad form placeras från sin förinställning
@@ -86,10 +95,14 @@
 	A grey mix that spreads the image's tones	En grå blandning som sprider ut bildens toner
 	A picked document is no longer a grayscale document of the same size.	Ett av de valda dokumenten är inte längre ett gråskaledokument i samma storlek.
 	A picked document is no longer open.	Ett av de valda dokumenten är inte längre öppet.
+	A Save Images is still running	Spara bilder körs fortfarande
 	A save to {name} is still running; try again when it finishes	En sparning till {name} pågår fortfarande; försök igen när den är klar
+	a smart object's contents are open for editing; close the contents document (save it first to keep its edits) before converting it	innehållet i ett smart objekt är öppet för redigering; stäng innehållsdokumentet (spara det först för att behålla ändringarna) innan du konverterar det
 	A:	V:
 	About PhotoCraft	Om PhotoCraft
 	About {app}	Om {app}
+	Abstract	Abstrakt
+	Abstract Profile	Abstrakt profil
 	Accelerated	Accelererad
 	Accept and Go to Conflict	Acceptera och gå till konflikt
 	ACES	ACES
@@ -97,8 +110,11 @@
 	Action playback failed: {error}	Uppspelning av åtgärd misslyckades: {error}
 	Action playback stopped	Uppspelning av åtgärd stoppades
 	Active	Aktiv
+	Active Layers	Aktiva lager
 	Actual Color	Faktisk färg
 	Actual Pixels	Faktiska pixlar
+	Actual Size uses Screen Resolution because the display's physical size is unavailable	Verklig storlek använder skärmupplösningen eftersom bildskärmens fysiska storlek inte är tillgänglig
+	Actual Size uses the display's physical resolution	Verklig storlek använder bildskärmens fysiska upplösning
 	Adaptive Wide Angle	Adaptiv vidvinkel
 	Adaptive Wide Angle isn't open	Adaptiv vidvinkel är inte öppen
 	Adaptive Wide Angle…	Adaptiv vidvinkel…
@@ -112,6 +128,9 @@
 	Add artboard	Lägg till rityta
 	Add beauty precomp from the AOVs	Lägg till beauty-förkomposition från AOV:er
 	Add disk	Lägg till disk
+	Add Frame to Layer	Lägg till ram i lager
+	Add from device	Lägg till från enhet
+	Add image	Lägg till bild
 	Add Layer Above to Selection	Lägg till lagret ovanför i markeringen
 	Add Layer Below to Selection	Lägg till lagret nedanför i markeringen
 	Add Layer Mask	Lägg till lagermask
@@ -131,12 +150,14 @@
 	Add Stop	Lägg till färgstopp
 	Add the files to load	Lägg till filerna som ska läsas in
 	Add to	Lägg till i
+	Add to brushed area	Lägg till i penslat område
 	Add to Favorites	Lägg till i favoriter
 	Add to favorites	Lägg till i favoriter
 	Add to mask areas to apply adjustment to more of the image	Lägg till i maskområden för att tillämpa justeringen på mer av bilden
 	Add to Sample	Lägg till i prov
 	Add to selection  ({key})	Lägg till i markeringen  ({key})
 	Add to selection  (⇧)	Lägg till i markeringen  (⇧)
+	Add Transparency Mask	Lägg till genomskinlighetsmask
 	Add Variable	Lägg till variabel
 	Add Vector Mask	Lägg till vektormask
 	Add vector mask	Lägg till vektormask
@@ -147,6 +168,8 @@
 	Adds the current gradient to the Gradients panel	Lägger till den aktuella gradienten i panelen Gradienter
 	Adjust for Zoom	Anpassa efter zoom
 	Adjust Interval For Loops	Justera intervall för slingor
+	Adjust spacing to fit	Justera avståndet så att det passar
+	Adjust the degree of diffusion	Justera graden av diffusion
 	Adjustment	Justering
 	Adjustment Composite	Justeringskomposit
 	Adjustment Layer	Justeringslager
@@ -185,6 +208,7 @@
 	Align bottom edges	Justera underkanter
 	Align Edges	Justera kanter
 	Align horizontal centers	Justera vågräta mittpunkter
+	Align Layers to Selection	Justera lager mot markering
 	Align left edges	Justera vänsterkanter
 	Align right edges	Justera högerkanter
 	Align To:	Justera mot:
@@ -197,6 +221,7 @@
 	All Classes	Alla klasser
 	All Layers No Adjustments	Alla lager utan justeringar
 	All open documents	Alla öppna dokument
+	All Paths	Alla banor
 	All shortcuts reset to PhotoCraft defaults.	Alla kortkommandon har återställts till PhotoCrafts standardvärden.
 	All User Slices	Alla användarskivor
 	All Visible Layers	Alla synliga lager
@@ -210,6 +235,7 @@
 	Alt-click a plane to set the clone source	Alt-klicka på ett plan för att ange klonkällan
 	Alt-click to define a source point to clone from	Alt-klicka för att ange en källpunkt att klona från
 	Alt-click went to the desktop, which moves windows with Alt-drag. Set its window-move key to Super, or latch Alt in Window › Modifier Keys.	Alt-klicket gick till skrivbordsmiljön, som flyttar fönster med Alt-dra. Ställ in dess tangent för fönsterflytt på Super, eller lås Alt i Fönster › Modifieringstangenter.
+	Alternate patterns	Alternerande mönster
 	Alternates for Current Selection	Alternativ för aktuell markering
 	Alternative	Alternativ
 	Altitude	Höjd
@@ -220,6 +246,7 @@
 	Always use Pressure for Opacity. When off, Brush Preset controls pressure	Använd alltid tryck för opacitet. När det är av styr penselns förinställning trycket
 	Always use pressure for size	Använd alltid tryck för storlek
 	Always use Pressure for Size. When off, Brush Preset controls pressure	Använd alltid tryck för storlek. När det är av styr penselns förinställning trycket
+	Always use sidecar XMP files	Använd alltid XMP-sidofiler
 	Ambience	Atmosfär
 	Ambient	Omgivande
 	Amount	Mängd
@@ -232,13 +259,16 @@ cameraRaw	Amount	Mängd
 	Anchor:	Ankare:
 	Android 1080p	Android 1080p
 	Angle and roundness	Vinkel och rundhet
+	Angle from path	Vinkel från bana
 	Angle Gradient	Vinkelgradient
 	Angle Jitter	Vinkelvariation
 	Angled Strokes	Vinklade penseldrag
 	Animated zoom	Animerad zoom
 	Animation Options	Animeringsalternativ
 	Anisotropic	Anisotropisk
+	Answer the layer warning to continue	Besvara lagervarningen för att fortsätta
 	Answer the open import question first, then import this file again.	Besvara den öppna importfrågan först och importera sedan filen igen.
+	Answer the open question first, then delete the group again.	Besvara den öppna frågan först och radera sedan gruppen igen.
 	Answer the open question first.	Besvara den öppna frågan först.
 	Answer the unsaved-changes prompt first	Svara först på frågan om osparade ändringar
 	Anti-alias brush application	Kantutjämna penseldrag
@@ -273,10 +303,14 @@ shape	Appearance	Utseende
 	Apply the pen's tilt and rotation to the tip shape	Tillämpa pennans lutning och rotation på spetsformen
 	Apply the removal ({key})	Tillämpa borttagningen ({key})
 	Apply to All	Använd på alla
+	Apply to object	Använd på objekt
 	Apply Vanishing Point ({key})	Tillämpa fluktpunkt ({key})
 	Apply {option}: {state}	Tillämpa {option}: {state}
+	Applying abstract profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Det går inte att tillämpa abstrakta profiler än: {name} tillämpades inte, lagret behåller sin LUT.
+	Applying device link profiles is not supported yet: {name} was not applied, the layer keeps its LUT.	Det går inte att tillämpa enhetslänkprofiler än: {name} tillämpades inte, lagret behåller sin LUT.
 	Aqua	Akvamarin
 cameraRaw	Aqua	Akvamarin
+	Arabic	Arabiska
 	Arbitrary	Godtycklig
 	Arbitrary…	Godtyckligt…
 	Arc Lower	Nedre båge
@@ -310,6 +344,7 @@ cameraRaw	Aqua	Akvamarin
 	Artboard…	Rityta…
 	ArtCraft	ArtCraft
 	Artist	Konstnär
+	As Typed	Som inskrivet
 	As:	Som:
 	Ask	Fråga
 	Ask before saving layered tiff	Fråga innan TIFF med lager sparas
@@ -324,6 +359,7 @@ cameraRaw	Aqua	Akvamarin
 	Attempt to Automatically Align Source Images	Försök justera källbilderna automatiskt
 	Attribute	Attribut
 	Audio	Ljud
+	Audio Track	Ljudspår
 	Author Title	Författarens titel
 	auto	auto
 	Auto Add/Delete	Lägg till/ta bort automatiskt
@@ -388,6 +424,9 @@ cameraRaw	Balance	Balans
 	Baseline ("Standard")	Baslinje ("Standard")
 	Baseline Optimized	Baslinje optimerad
 	Baseline shift	Baslinjeförskjutning
+	Batch finished with errors.	Batchen slutfördes med fel.
+	Batch finished with errors. Check the error log.	Batchen slutfördes med fel. Läs felloggen.
+	Batch finished, but the error log could not be saved.	Batchen slutfördes, men felloggen kunde inte sparas.
 	Batch preview	Förhandsgranskning av batch
 	Beep when done	Pip när det är klart
 	Before	Före
@@ -396,11 +435,13 @@ cameraRaw	Before (Y)	Före (Y)
 	Begin recording	Börja spela in
 	Behind	Bakom
 	Bend	Böjning
+	Bengali	Bengali
 	Berries	Bär
 	Best	Bästa
 	Bevel	Fasat
 	Bevel & Emboss	Fasning och relief
 	Bevel & Emboss…	Fasning och relief…
+	BGR	BGR
 	Bicubic (smooth gradients)	Bikubisk (jämna övergångar)
 	Bicubic Automatic	Bikubisk automatisk
 	Bicubic automatic	Bikubisk automatisk
@@ -414,8 +455,10 @@ cameraRaw	Before (Y)	Före (Y)
 	Binary assets added	Binära resurser tillagda
 	Binary assets removed	Binära resurser borttagna
 	Bit depth	Bitdjup
+	Bit Depth	Bitdjup
 	Bitmap…	Bitmapp…
 fontWeight	Black	Svart
+	black	svart
 	Black & White…	Svartvitt…
 	Black Clip	Svartklippning
 	Black Color	Svart färg
@@ -435,6 +478,7 @@ cameraRaw	Blacks	Svarta
 	Blend If:	Blandningsvillkor:
 	Blend Images Together	Blanda ihop bilder
 	Blend Interior Effects as Group	Blanda inre effekter som grupp
+	Blend Method	Blandningsmetod
 	Blend Mode	Blandningsläge
 	Blend RGB Colors Using Gamma 1.0	Blanda RGB-färger med gamma 1,0
 	Blend Text Colors Using Gamma	Blanda textfärger med gamma
@@ -447,6 +491,7 @@ cameraRaw	Blending	Blandning
 	Bloat	Blås upp
 cameraRaw	Blue	Blå
 	blue	blå
+	Blue Filter	Blått filter
 	Blue Primary	Blå primärfärg
 	Blue Yellow	Blå/gul
 	Blue, Red, Yellow	Blå, röd, gul
@@ -480,8 +525,11 @@ fontWeight	Bold	Fet
 	Breeze Light	Breeze ljust
 	Breeze light	Breeze ljust
 	Breeze Light Theme	Ljust Breeze-tema
+	Brick Fill	Tegelfyllning
+	Bright Highlights	Ljusa högdagrar
 	Brightness Cube	Ljusstyrkekub
 	Brightness Jitter	Variation i ljusstyrka
+	Brightness randomness	Slumpmässig ljusstyrka
 	Brightness/Contrast	Ljusstyrka/kontrast
 	Brightness/Contrast…	Ljusstyrka/kontrast…
 	Bring the selected pin forward	Flytta fram den markerade nålen
@@ -490,6 +538,9 @@ fontWeight	Bold	Fet
 	Browser storage is unavailable; brushes are session-only. Keep this tab open to retain them.	Webbläsarens lagring är inte tillgänglig, så penslarna finns bara kvar under den här sessionen. Håll fliken öppen för att behålla dem.
 	Brush	Pensel
 	Brush Detail	Penseldetalj
+	Brush Leash	Penselns utjämningslinje
+	Brush Leash Color	Färg för penselns utjämningslinje
+	Brush Leash Color:	Färg för penselns utjämningslinje:
 	Brush Name	Penselnamn
 	Brush name	Penselnamn
 	Brush picker	Penselväljare
@@ -500,6 +551,7 @@ fontWeight	Bold	Fet
 	Brush Preset picker	Väljare för penselförinställningar
 	Brush Preview	Förhandsgranskning av pensel
 	Brush preview color	Färg för penselförhandsgranskning
+	Brush Preview Color	Färg för penselförhandsgranskning
 	Brush Projection	Penselprojektion
 	Brush Reconstruct Options	Alternativ för penselrekonstruktion
 	Brush Settings	Penselinställningar
@@ -507,14 +559,17 @@ fontWeight	Bold	Fet
 	Brush Size	Penselstorlek
 	Brush Stroke	Penseldrag
 	Brush Tip	Penselspets
+	Brush Tip Outline	Penselspetsens kontur
 	Brush Tip Shape	Penselspetsens form
 	Brush tips	Penselspetsar
 	Brush Tool	Penselverktyg
 	brush tool	penselverktyget
 	Brush Tool Options	Alternativ för penselverktyget
 	Brush Type	Penseltyp
+	Brushed area	Penslat område
 	brushes	penslar
 	Build-up	Uppbyggnad
+	Bulgarian	Bulgariska
 	Bulge	Utbuktning
 	Bundle Arrow-Key Nudges	Samla stegvisa flyttningar med piltangenterna
 	Burn	Efterbelys
@@ -526,6 +581,7 @@ fontWeight	Bold	Fet
 	By name	Efter namn
 	Byline	Upphovsperson
 	Byline Title	Upphovspersonens titel
+	Byte Order	Byteordning
 	Cache Level:	Cachenivå:
 	Cache levels	Cachenivåer
 	Cache tile size	Storlek på cacheblock
@@ -541,6 +597,7 @@ cameraRaw	Cancel	Avbryt
 	Cancel (Esc)	Avbryt (Esc)
 	Cancel any current edits	Avbryt aktuella ändringar
 	Cancel any current edits (Esc)	Avbryt alla pågående ändringar (Esc)
+	Cancel could not take back the replacements: other changes came after them.	Avbryt kunde inte ta tillbaka ersättningarna: andra ändringar gjordes efter dem.
 	Cancel current crop operation	Avbryt aktuell beskärning
 	Cancel current crop operation  (Esc)	Avbryt aktuell beskärning  (Esc)
 	Cancel opening	Avbryt öppning
@@ -553,6 +610,7 @@ cameraRaw	Canceled opening {name}	Öppningen av {name} avbröts
 cameraRaw	Canceled {label}	{label} avbröts
 	Cancelled placing {name}	Placeringen av {name} avbröts
 	Candle Light	Stearinljus
+	Cannot erase to history because the source history state has no matching layer.	Det går inte att radera till historik eftersom källtillståndet i historiken saknar ett motsvarande lager.
 	Canvas border	Arbetsytans kant
 	Canvas color	Arbetsytans färg
 	Canvas custom color	Anpassad färg för arbetsytan
@@ -571,9 +629,11 @@ cameraRaw	Canceled {label}	{label} avbröts
 	Capture Comp	Spara komposition
 	Capture the visibility, position and style of every layer with + below, then switch between versions.	Spara synlighet, position och stil för alla lager med + nedan och växla sedan mellan versionerna.
 	Case Sensitive	Skiftlägeskänslig
+	Catalan	Katalanska
 	Catch-up on Stroke End	Hinn ikapp vid penseldragets slut
 	Ccw	Moturs
 	Center Columns	Centrera kolumner
+	Center Content in Frame	Centrera innehåll i ram
 	Center Crop Marks	Centrerade beskärningsmärken
 	Center text	Centrera text
 	Center the gradient (offset 0, 0)	Centrera gradienten (förskjutning 0, 0)
@@ -583,10 +643,14 @@ cameraRaw	Canceled {label}	{label} avbröts
 	Change Panel Group	Ändra panelgrupp
 	Change Screen Mode  (F)	Ändra skärmläge  (F)
 	Change To:	Ändra till:
+	Change/Find	Ändra/Sök
+	Changes all layers below. Click to change only the layer below.	Ändrar alla lager nedanför. Klicka för att bara ändra lagret närmast nedanför.
 	Changes have not been saved.	Ändringarna har inte sparats.
+	Changes only the layer below. Click to change all layers below.	Ändrar bara lagret närmast nedanför. Klicka för att ändra alla lager nedanför.
 	Changes Saved	Ändringar sparade
 	Changes undone.	Ändringarna har ångrats.
 	Change…	Ändra…
+	Changing modes will discard an adjustment layer; change mode anyway?	Om du byter läge slängs ett justeringslager; byta läge ändå?
 	Channel Color	Kanalfärg
 	Channel Mixer	Kanalblandare
 	Channel Mixer…	Kanalblandare…
@@ -609,7 +673,10 @@ cameraRaw	Canceled {label}	{label} avbröts
 	Check for Updates	Sök efter uppdateringar
 	Check for Updates…	Sök efter uppdateringar…
 	Check Spelling	Kontrollera stavning
+	Check the error log for details.	Läs felloggen för mer information.
 	Checkerboard	Schackbräde
+	Chinese (Simplified)	Kinesiska (förenklad)
+	Chinese (Traditional)	Kinesiska (traditionell)
 	Chisel Hard	Mejsel, hård
 	Chisel Soft	Mejsel, mjuk
 	Choke	Krympning
@@ -620,11 +687,17 @@ cameraRaw	Canceled {label}	{label} avbröts
 	Choose a menu command. Playback asks for its settings when needed.	Välj ett menykommando. Vid uppspelning efterfrågas inställningarna när det behövs.
 	Choose a new shortcut for this command, or leave it without one.	Välj ett nytt kortkommando för det här kommandot, eller lämna det utan.
 	Choose a remix mode	Välj ett remixläge
+	Choose a Workspace	Välj en arbetslayout
 	Choose an object and have the adjustment applied to it	Välj ett objekt så tillämpas justeringen på det
+	Choose an object rectangle	Välj en objektrektangel
 	Choose Folder	Välj mapp
+	Choose how the Patch tool fills a selection	Välj hur lappverktyget fyller en markering
 	Choose Import as New Group or Replace.	Välj Importera som ny grupp eller Ersätt.
 	Choose one Actions file.	Välj en åtgärdsfil.
 	Choose Stack Mode:	Välj staplingsläge:
+	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Välj två eller fler filer från en exponeringsserie för att sammanfoga dem och skapa en HDR-bild (High Dynamic Range).
+	Choose two or more files to merge	Välj två eller fler filer att sammanfoga
+	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Välj om borttagningsverktyget får använda generativ AI. Auto avgör utifrån scenen
 	Choose which layers to sample	Välj vilka lager som ska samplas
 	Chromatic Aberration	Kromatisk aberration
 	Chrome	Krom
@@ -646,6 +719,7 @@ cameraRaw	Clarity	Klarhet
 	Clear Brush Strokes	Rensa penseldrag
 	Clear Canvas Guides	Rensa stödlinjer för arbetsytan
 	Clear Existing Guides	Rensa befintliga stödlinjer
+	Clear Formats	Rensa format
 	Clear Layer Style	Rensa lagerstil
 	Clear Override	Rensa åsidosättning
 	Clear Recent File List	Rensa senaste filer
@@ -655,6 +729,7 @@ cameraRaw	Clarity	Klarhet
 	Clear Selection	Rensa markering
 	Clear Slices	Rensa skivor
 	Clear Smart Filters	Rensa smarta filter
+	Clear Tools	Rensa verktyg
 	Click a note to view or edit	Klicka på en anteckning för att visa eller redigera den
 	Click a red pupil to neutralize it	Klicka på en röd pupill för att neutralisera den
 	Click a segment to add an anchor point · {alt}-click an anchor to delete it	Klicka på ett segment för att lägga till en ankarpunkt · {alt}-klicka på en ankarpunkt för att ta bort den
@@ -671,14 +746,21 @@ cameraRaw	Clarity	Klarhet
 	Click to add text	Klicka för att lägga till text
 	Click to apply, {key}-click to clear overrides, double-click for Style Options	Klicka för att tillämpa, {key}-klicka för att rensa åsidosättningar, dubbelklicka för stilalternativ
 	Click to apply, ⌥-click to clear overrides, double-click for Style Options	Klicka för att tillämpa, ⌥-klicka för att rensa åsidosättningar, dubbelklicka för stilalternativ
+	Click to choose a new background color.	Klicka för att välja en ny bakgrundsfärg.
+	Click to choose a new foreground color; Shift, Alt and Ctrl add options.	Klicka för att välja en ny förgrundsfärg; Shift, Alt och Ctrl ger fler alternativ.
+	Click to choose a new foreground color; Shift, Option and Command add options.	Klicka för att välja en ny förgrundsfärg; Shift, Option och Command ger fler alternativ.
+	Click to delete the color sampler.	Klicka för att ta bort färgprovpunkten.
 	Click to edit the gradient	Klicka för att redigera gradienten
 	Click to fill similar colors	Klicka för att fylla liknande färger
 	Click to pick · Esc to cancel	Klicka för att välja · Esc för att avbryta
+	Click to place a new color sampler.	Klicka för att placera en ny färgprovpunkt.
 	Click to place · Alt-click or drag off-canvas to remove	Klicka för att placera · Alt-klicka eller dra utanför arbetsytan för att ta bort
 	Click to refresh histogram with uncached data	Klicka för att uppdatera histogrammet med data som inte har cachelagrats
 	Click to refresh object finder.	Klicka för att uppdatera objektsökaren.
 	Click to restore the current color	Klicka för att återställa den aktuella färgen
 	Click to sample the foreground color  ·  {key}-click for background	Klicka för att ta prov på förgrundsfärgen  ·  {key}-klicka för bakgrundsfärgen
+	Click to set the first fastening point; Shift, Alt and Ctrl add options.	Klicka för att sätta den första fästpunkten; Shift, Alt och Ctrl ger fler alternativ.
+	Click to set the first fastening point; Shift, Option and Command add options.	Klicka för att sätta den första fästpunkten; Shift, Option och Command ger fler alternativ.
 	Click to zoom in  ·  {key}-click to zoom out  ·  drag right/left to zoom in/out	Klicka för att zooma in  ·  {key}-klicka för att zooma ut  ·  dra åt höger/vänster för att zooma in/ut
 	Click to zoom in  ·  ⌥-click to zoom out	Klicka för att zooma in  ·  ⌥-klicka för att zooma ut
 	Click with the Note tool to add a note.	Klicka med anteckningsverktyget för att lägga till en anteckning.
@@ -706,13 +788,19 @@ cameraRaw	Clarity	Klarhet
 	Clone source {n} ({key}-click with Clone Stamp to set)	Klonkälla {n} ({key}-klicka med klonstämpeln för att ange)
 	Clone Stamp	Klonstämpel
 	Clone Stamp Tool	Klonstämpelverktyg
+	clone stamp tool	klonstämpelverktyget
+	Close All Other Groups	Stäng alla andra grupper
 	Close Other Panels in Group	Stäng andra paneler i gruppen
 	Close Others	Stäng övriga
 	Close Style Options	Stäng stilalternativ
 	Close Tab Group	Stäng flikgrupp
 	Close the Color Picker first.	Stäng färgväljaren först.
+	Close the current confirmation before changing modes.	Stäng den aktuella bekräftelsen innan du byter läge.
+	Close the end-of-search message to continue	Stäng meddelandet om att sökningen är klar för att fortsätta
+	Close This Group	Stäng den här gruppen
 	Close Window	Stäng fönster
 	Closed document	Stängt dokument
+	Cloud	Moln
 	Clouds	Moln
 	Clumped	Klumpad
 	Cmyk	CMYK
@@ -745,6 +833,7 @@ cameraRaw	Color Detail	Färgdetalj
 cameraRaw	Color Grading	Färggradering
 	Color Halftone	Färgraster
 	Color Halftone…	Färgraster…
+	Color Handling	Färghantering
 	Color indicates	Färgen anger
 	Color Indicates Masked Areas	Färgen anger maskerade områden
 	Color Indicates Selected Areas	Färgen anger markerade områden
@@ -767,6 +856,7 @@ cameraRaw	Color Mixer	Färgmixer
 	Color Picker (Fill Color)	Färgväljare (fyllningsfärg)
 	Color Picker (Foreground Color)	Färgväljare (förgrundsfärg)
 	Color Picker (Layer Style Color)	Färgväljare (lagerstilsfärg)
+	Color Picker (Satin Color)	Färgväljare (satinfärg)
 	Color Picker (Solid Color)	Färgväljare (enfärgad)
 	Color Picker (Stroke Color)	Färgväljare (linjefärg)
 	Color Picker (Text Color)	Färgväljare (textfärg)
@@ -774,11 +864,13 @@ cameraRaw	Color Mixer	Färgmixer
 	Color Priority	Färgprioritet
 cameraRaw	Color Priority	Färgprioritet
 	Color Profile	Färgprofil
+	Color randomness	Slumpmässig färg
 	Color Range	Färgintervall
 	Color Range preview	Förhandsgranskning av färgintervall
 	Color Range…	Färgintervall…
 	Color Replacement	Färgersättning
 	Color Replacement Tool	Färgersättningsverktyg
+	Color Replacement tool	Färgersättningsverktyg
 	Color Sampler Tool	Färgprovsverktyg
 	Color samplers	Färgmätpunkter
 	Color space	Färgrymd
@@ -812,6 +904,7 @@ cameraRaw	Color Priority	Färgprioritet
 	Commit transform (↩)	Verkställ ombildning (↩)
 	Commit warp ({key})	Verkställ deformering ({key})
 	Commit warp (↩)	Verkställ deformering (↩)
+	Common	Vanliga
 	Compatibility	Kompatibilitet
 	Compose	Komponera
 	Concavity	Konkavitet
@@ -842,9 +935,11 @@ cameraRaw	Color Priority	Färgprioritet
 	Content-Aware Fill Transparent Areas	Innehållsbaserad fyllning av genomskinliga områden
 	Content-Aware Fill…	Innehållsmedveten fyllning…
 	Content-Aware Move	Innehållsmedveten flytt
+	Content-Aware Move Selection	Innehållsmedveten flytt av markering
 	Content-Aware Move Tool	Verktyget Innehållsmedveten flytt
 	Content-Aware Scale	Innehållsmedveten skalning
 	Contents:	Innehåll:
+	Contextual	Kontextuella
 	Contextual Alternates	Kontextuella alternativ
 	Contextual Task Bar	Kontextuellt aktivitetsfält
 	Contiguous	Sammanhängande
@@ -856,6 +951,8 @@ cameraRaw	Contrast	Kontrast
 	Contrasty	Kontrastrik
 	Contributors	Medverkande
 	Contributors: {contributors} · Commits: {commits}	Medverkande: {contributors} · Commits: {commits}
+	Control how closely the patch preserves edges and texture	Styr hur noggrant lappen bevarar kanter och struktur
+	Control how much the patch color adapts to its surroundings	Styr hur mycket lappens färg anpassas till omgivningen
 	Control port	Kontrollport
 	Control:	Kontroll:
 	Conté Crayon	Conté-krita
@@ -889,9 +986,11 @@ cameraRaw	Contrast	Kontrast
 	Copy Color as HTML	Kopiera färg som HTML
 	Copy Color's Hex Code	Kopiera färgens hexkod
 	Copy Complete Stroke	Kopiera fullständig linje
+	Copy CSS	Kopiera CSS
 	Copy Fill	Kopiera fyllning
 	Copy Layer Style	Kopiera lagerstil
 	Copy Merged	Kopiera sammanfogade
+	Copy Shape Attributes	Kopiera formattribut
 	Copy Texture to Other Tools	Kopiera struktur till andra verktyg
 	Copyright and Contact Info	Upphovsrätt och kontaktinformation
 	Copyright Info URL	URL för upphovsrättsinformation
@@ -906,6 +1005,7 @@ cameraRaw	Contrast	Kontrast
 	Correction	Korrigering
 	Correction Options	Korrigeringsalternativ
 	Could not complete the Free Transform command because the layer is locked.	Det gick inte att slutföra kommandot Ombilda fritt eftersom lagret är låst.
+	Could not complete your request because its group is locked	Det gick inte att slutföra begäran eftersom gruppen är låst
 	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Det gick inte att slutföra begäran eftersom verktyget inte fungerar med bilder i indexerad färg. Konvertera bilden till RGB eller ett annat läge som stöds innan du använder det.
 	Could not create a new sampler because the maximum number of samplers is {max}.	Det gick inte att skapa en ny provpunkt eftersom det maximala antalet provpunkter är {max}.
 	Could not open	Det gick inte att öppna
@@ -919,6 +1019,7 @@ cameraRaw	Contrast	Kontrast
 	Could not use Perspective Warp: the layer is empty	Det gick inte att använda Perspektivdeformering: lagret är tomt
 	Could not use Puppet Warp: no opaque pixels	Det gick inte att använda Marionettdeformering: inga ogenomskinliga pixlar
 	Could not use Puppet Warp: the layer is empty	Det gick inte att använda Marionettdeformering: lagret är tomt
+	Could not use the brush tool because the target channel is hidden.	Det gick inte att använda penselverktyget eftersom målkanalen är dold.
 	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	Det gick inte att använda klonstämpelverktyget eftersom området som ska klonas inte har definierats (Alt-klicka för att definiera en källpunkt).
 	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	Det gick inte att använda klonstämpelverktyget eftersom området som ska klonas inte har definierats (Option-klicka för att definiera en källpunkt).
 	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Det gick inte att använda det magiska suddgummit eftersom det inte fungerar med bitmappsbilder (konvertera bilden till färgläget Gråskala för att redigera).
@@ -1007,14 +1108,19 @@ cameraRaw	Contrast	Kontrast
 	Create…	Skapa…
 	Credit	Kreditering
 	Crisp	Krispig
+	Croatian	Kroatiska
 	Crop and Straighten Photos	Beskär och räta upp foton
 	Crop Factor	Beskärningsfaktor
 	Crop presets	Beskärningsförinställningar
+	Crop Preview	Förhandsgranskning av beskärning
 	Crop Shield color	Färg för beskärningsskydd
+	Crop the image before closing?	Vill du beskära bilden innan den stängs?
 	Crop Tool	Beskärningsverktyg
 	Cross	Kors
 	Cross Process	Korsframkallning
+	Cross Weave	Korsvävning
 	Crosswise	Tvärs
+	CSV (*.CSV)	CSV (*.CSV)
 	Currency	Valuta
 	current	aktuell
 	Current & Below	Aktuellt och underliggande
@@ -1052,6 +1158,8 @@ cameraRaw	Curve	Kurva
 	Custom Pixel Aspect Ratio…	Anpassat pixelförhållande…
 	Custom Shape Tool	Verktyget Anpassad form
 	Custom Shapes	Anpassade former
+	Customize Save Dialog File Formats	Anpassa filformat i dialogrutan Spara
+	Customize Toolbar	Anpassa verktygsfält
 	Custom…	Anpassad…
 	Cutout	Urklipp
 	Cw	Medurs
@@ -1062,6 +1170,7 @@ cameraRaw	Curve	Kurva
 	Cycle Screen Mode	Växla skärmläge
 	Cylindrical	Cylindrisk
 	Cyrillic	Cyrilliska
+	Czech	Tjeckiska
 	D1/DV NTSC (0.91)	D1/DV NTSC (0,91)
 	D1/DV NTSC Widescreen (1.21)	D1/DV NTSC bredbild (1,21)
 	D1/DV PAL (1.09)	D1/DV PAL (1,09)
@@ -1069,6 +1178,7 @@ cameraRaw	Curve	Kurva
 	Dab	Avtryck
 	Daisies	Prästkragar
 	Damaged Photoshop document	Skadat Photoshop-dokument
+	Danish	Danska
 	Dark	Mörk
 	Dark gray	Mörkgrå
 	Dark Intensity	Mörk intensitet
@@ -1077,6 +1187,7 @@ cameraRaw	Curve	Kurva
 	Darken Amount	Mörkningsgrad
 	Darken Interface	Mörkare gränssnitt
 	Darken Only	Endast mörkare
+	Darker	Mörkare
 	Darker Color	Mörkare färg
 	Darkness	Mörker
 	Darks	Mörka toner
@@ -1086,6 +1197,8 @@ cameraRaw	Darks	Mörka
 	Dash offset	Streckförskjutning
 	Dashed line	Streckad linje
 	Dashed lines	Streckade linjer
+	Dashed Lines	Streckade linjer
+	Data Order	Dataordning
 	Data Points	Datapunkter
 	Data Points:	Datapunkter:
 	Data Set:	Datauppsättning:
@@ -1101,6 +1214,7 @@ cameraData	Date Taken	Fotograferingsdatum
 	Day For Night	Dag till natt
 	DDS Options	DDS-alternativ
 	De-Interlace…	Avfläta…
+	Decide how the frame and its content fit in relation to each other	Bestäm hur ramen och dess innehåll passar i förhållande till varandra
 	Decontaminate	Sanera
 	Decontaminate Colors	Sanera färger
 	Decorative	Dekorativ
@@ -1112,6 +1226,7 @@ cameraData	Date Taken	Fotograferingsdatum
 	Deep Blue	Djupblå
 	Deep Emerald	Djup smaragd
 	Deep Red	Djupröd
+	Deep Shadows	Djupa skuggor
 	Deep Yellow	Djupgul
 	Default Features	Standardfunktioner
 	Default Foreground and Background Colors	Standardfärger för förgrund och bakgrund
@@ -1179,7 +1294,9 @@ cameraRaw	Dehaze	Ta bort dis
 	Delete Snapshot	Ta bort ögonblicksbild
 	Delete style	Ta bort stil
 	Delete the currently selected count group	Ta bort den markerade räknegruppen
+	Delete the group “{group}” and its contents or delete only the group?	Vill du radera gruppen ”{group}” och dess innehåll, eller bara gruppen?
 	Delete the vector mask?	Ta bort vektormasken?
+	Delete this adjustment layer.	Radera det här justeringslagret.
 	Delete this note?	Ta bort anteckningen?
 	Delete this set	Ta bort den här uppsättningen
 	Delete Timeline	Ta bort tidslinje
@@ -1199,6 +1316,7 @@ cameraRaw	Dehaze	Ta bort dis
 	Depth Mode	Djupläge
 	Desaturate	Avmätta
 	Desaturate Monitor Colors By	Avmätta bildskärmsfärger med
+	Describe "{name}": ({bytes} bytes)	Beskriv "{name}": ({bytes} byte)
 	Deselect All	Avmarkera alla
 	Deselect Layers	Avmarkera lager
 	Despeckle	Ta bort fläckar
@@ -1211,8 +1329,12 @@ cameraRaw	Detail	Detalj
 	Detect Faces	Identifiera ansikten
 	Determines if pixel data outside the crop box is retained or deleted	Avgör om bildpunkter utanför beskärningsramen behålls eller tas bort
 	Determines the spread of replaced color	Bestämmer spridningen för den ersatta färgen
+	Devanagari	Devanagari
 	Developing {name}	Framkallar {name}
 cameraRaw	Developing {name}	Framkallar {name}
+	Device	Enhet
+	Device Link	Enhetslänk
+	Device Link Profile	Enhetslänkprofil
 	Diagonal (Descending)	Diagonal (fallande)
 	Diamond Gradient	Rombgradient
 	Difference Clouds	Differensmoln
@@ -1227,11 +1349,15 @@ cameraRaw	Developing {name}	Framkallar {name}
 	DirectX 12	DirectX 12
 	Disable	Inaktivera
 	Disable Filter Mask	Inaktivera filtermask
+	Disable Format	Inaktivera format
+	Disable Layer Effects	Inaktivera lagereffekter
 	Disable Layer Mask	Inaktivera lagermask
 	Disable Mask	Inaktivera mask
 	Disable Smart Filters	Inaktivera smarta filter
 	Disable Symmetry Path	Inaktivera symmetribana
+	Disable Vector Mask	Inaktivera vektormask
 	Disabled	Inaktiverad
+	Disabled File Formats	Inaktiverade filformat
 	Discard Changes	Ignorera ändringar
 	Discard Layers and Save a Copy	Släng lager och spara en kopia
 	Discard the embedded profile (don't color manage)	Ignorera den inbäddade profilen (ingen färghantering)
@@ -1250,6 +1376,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Displays pop-up help for the fill methods	Visar popup-hjälp för fyllningsmetoderna
 	Dissolve	Upplös
 	Dissolve is approximated: it blends without Photoshop's dither.	Upplös är en approximation: den blandar utan Photoshops dithering.
+	Distance from path	Avstånd från banan
 	Distribute Heights	Fördela höjder
 	Distribute horizontally	Fördela horisontellt
 	Distribute Spacing:	Fördela avstånd:
@@ -1274,6 +1401,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Document Sizes	Dokumentstorlekar
 	Document Tab	Dokumentflik
 	Documentation	Dokumentation
+	Documents must be saved before they can be merged.	Dokumenten måste sparas innan de kan sammanfogas.
 	Dodge	Skuggning
 	Dodge Tool	Skuggningsverktyg
 	dodge tool	skuggningsverktyget
@@ -1281,7 +1409,9 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Domed	Välvd
 	Domed (Inverted)	Välvd (omvänd)
 	Don't also tick Mirror Image in Print Settings…: the two flips cancel out.	Markera inte också Spegelvänd bild i Utskriftsinställningar…: de två vändningarna tar ut varandra.
+	Don't Crop	Beskär inte
 	Don't Enlarge	Förstora inte
+	Don't Flatten	Platta inte till
 	Don't Import	Importera inte
 	Don't show again	Visa inte igen
 	Dont Enlarge	Förstora inte
@@ -1292,6 +1422,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} center) · Space moves while drawing · arrows nudge · X swaps orientation · {commit} commits · Esc cancels	Dra en beskärningsram · dra inuti för att flytta · kanterna ändrar storlek ({ratio} proportioner, {centre} centrerat) · Blanksteg flyttar medan du ritar · piltangenterna flyttar stegvis · X byter orientering · {commit} verkställer · Esc avbryter
 	Drag a crop box · drag inside to move · edges resize ({ratio} ratio, {centre} centre) · Space moves while drawing · {commit} commits · Esc cancels	Dra en beskärningsram · dra inuti för att flytta · kanterna ändrar storlek ({ratio} proportioner, {centre} centrerat) · Blanksteg flyttar medan du ritar · {commit} verkställer · Esc avbryter
 	Drag a rectangle around the object	Dra en rektangel runt objektet
+	Drag and drop file formats to customize the saved lists. Save As and Save a Copy still use their standard lists.	Dra och släpp filformat för att anpassa de sparade listorna. Spara som och Spara en kopia använder fortfarande sina standardlistor.
 	Drag around the center to rotate the view  ·  Shift constrains to 15°	Dra runt mitten för att rotera vyn  ·  Shift begränsar till 15°
 	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click a constraint to change or delete it.	Dra i bilden för att lägga till en begränsning; Shift för vågrätt/lodrätt; högerklicka på en begränsning för att ändra eller ta bort den.
 	Drag on the image to add a constraint; Shift for horizontal/vertical; right-click to delete.	Dra i bilden för att lägga till en begränsning; Shift för vågrätt/lodrätt; högerklicka för att ta bort.
@@ -1302,17 +1433,24 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Drag the pin to move the band, or its ring to change its blur. Drag the solid lines to widen the sharp band, the dashed lines to set the transition, and the dots to turn it.	Dra nålen för att flytta bandet, eller dess ring för att ändra oskärpan. Dra de heldragna linjerna för att bredda det skarpa bandet, de streckade linjerna för att ange övergången och punkterna för att vrida det.
 	Drag to draw a gradient	Dra för att rita en gradient
 	Drag to draw the curve · {key}-click draws a straight line	Dra för att rita kurvan · {key}-klick ritar en rak linje
+	Drag to fill with a gradient.	Dra för att fylla med en gradient.
 	Drag to move the active layer	Dra för att flytta det aktiva lagret
 	Drag to move the active shape's path or the Work Path	Dra för att flytta den aktiva formens bana eller arbetsbanan
+	Drag to move the color sampler.	Dra för att flytta färgprovpunkten.
+	Drag to move the color sampler; Alt deletes it.	Dra för att flytta färgprovpunkten; Alt raderar den.
+	Drag to move the color sampler; Option deletes it.	Dra för att flytta färgprovpunkten; Option raderar den.
 	Drag to move the layer	Dra för att flytta lagret
+	Drag to move the layer or selection.	Dra för att flytta lagret eller markeringen.
 	Drag to move the selected path	Dra för att flytta den markerade banan
 	Drag to pan  ·  hold Space with any tool	Dra för att panorera  ·  håll ned blanksteg med valfritt verktyg
 	Drag to pan · Scroll to zoom · Double-click to fit	Dra för att panorera · Rulla för att zooma · Dubbelklicka för att anpassa
 	Drag: draw freehand · Release on the start point: close	Dra: rita på frihand · Släpp på startpunkten: stäng
 	Drag: draw freehand · {alt}-click: straight segment · Release on the start point: close	Dra: rita på frihand · {alt}-klick: rakt segment · Släpp på startpunkten: stäng
+	Dragged tools	Dragna verktyg
 	Draw to modify the curve	Rita för att ändra kurvan
 	Draw with the Pen tool (P) or make a work path from a selection.	Rita med pennverktyget (P) eller skapa en arbetsbana från en markering.
 	Drawn on the CPU: {reason}. Click for System Info.	Ritas på CPU:n: {reason}. Klicka för systeminformation.
+	Draws a crosshair at the center of the brush outline.	Ritar ett hårkors i mitten av penselkonturen.
 	Draws background color over foreground colors	Ritar bakgrundsfärgen över förgrundsfärger
 	Driver: {driver}	Drivrutin: {driver}
 	Drop an image or PSD anywhere to open it.	Släpp en bild eller PSD var som helst för att öppna den.
@@ -1320,6 +1458,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Drop Shadow	Skugga
 	Drop shadow	Skugga
 	Drop Shadow…	Skugga…
+	Droplet	Droplet
 	Dropped files weren't placed: their document was closed.	Släppta filer placerades inte: deras dokument har stängts.
 	Dropped files weren't placed: too many are waiting for their document.	Släppta filer placerades inte: för många väntar på sitt dokument.
 	Dry Brush	Torr pensel
@@ -1330,12 +1469,15 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Duplicate Channel	Duplicera kanal
 	Duplicate Frame	Duplicera bildruta
 	Duplicate Group	Duplicera grupp
+	Duplicate Group…	Duplicera grupp…
+	Duplicate layer	Duplicera lager
 	Duplicate Layer Comp	Duplicera lagerkomposition
 	Duplicate Layers	Duplicera lager
 	Duplicate Layers…	Duplicera lager…
 	Duplicate Layer…	Duplicera lager…
 	Duplicate Path	Duplicera bana
 	Duplicate style	Duplicera stil
+	Duplicate:	Duplicera:
 	Duplicated selection name	Namn på duplicerad markering
 	Duplicate…	Duplicera…
 	Duration	Varaktighet
@@ -1352,6 +1494,7 @@ cameraRaw	Developing {name}	Framkallar {name}
 	Edge Fidelity	Kanttrohet
 	Edge Only	Endast kanter
 	Edge Simplicity	Kantenkelhet
+	Edit Adjustment…	Redigera justering…
 	Edit Brush…	Redigera pensel…
 	Edit in Quick Mask Mode	Redigera i snabbmaskläge
 	Edit in Quick Mask Mode  (Q)	Redigera i snabbmaskläge  (Q)
@@ -1383,6 +1526,7 @@ cameraRaw	Effects	Effekter
 	Embed Linked	Bädda in länkat
 	Embed profiles	Bädda in profiler
 	Embedded Profile Mismatch	Inbäddad profil stämmer inte
+	Embedded the linked Smart Object	Bäddade in det länkade smarta objektet
 	Emboss…	Relief…
 	Empty	Tom
 	Emulsion Down	Emulsion nedåt
@@ -1391,7 +1535,9 @@ cameraRaw	Effects	Effekter
 	Enable Crop Shield	Aktivera beskärningsskydd
 	Enable flick panning	Aktivera snärtpanorering
 	Enable floating document window docking	Aktivera dockning av flytande dokumentfönster
+	Enable Format	Aktivera format
 	Enable Generator	Aktivera Generator
+	Enable Layer Effects	Aktivera lagereffekter
 	Enable Layer Mask	Aktivera lagermask
 	Enable Mask	Aktivera mask
 	Enable narrow options bar	Aktivera smalt alternativfält
@@ -1402,16 +1548,22 @@ cameraRaw	Effects	Effekter
 	Enable {name}	Aktivera {name}
 	Enabled	Aktiverad
 	Encoding	Kodning
+	Encoding:	Kodning:
 	End	Slut
 	End X	Slut X
 	End Y	Slut Y
+	English (UK)	Engelska (Storbritannien)
+	English (US)	Engelska (USA)
 	Enhance Edge	Förbättra kant
+	Enhance edge	Förbättra kant
 	Enhanced Controls	Utökade kontroller
 	Enhanced Controls…	Utökade kontroller…
 	Enter a name for the brush preset	Ange ett namn på penselförinställningen
 	Enter a name for the crop preset	Ange ett namn på beskärningsförinställningen
 	Enter a name for the swatch.	Ange ett namn på färgrutan.
+	Enter a pixel value between {low} and {high}. The previous value was kept.	Ange ett pixelvärde mellan {low} och {high}. Det tidigare värdet behölls.
 	Enter description…	Ange beskrivning…
+	Enter text to find	Ange text att söka efter
 	Entire Document	Hela dokumentet
 	Entire Image	Hela bilden
 	Entropy	Entropi
@@ -1419,6 +1571,7 @@ cameraRaw	Effects	Effekter
 	Equalize Entire Image Based On Selected Area	Utjämna hela bilden baserat på markerat område
 	Equalize Histogram	Utjämna histogram
 	Equalize Selected Area Only	Utjämna endast markerat område
+	Erase only contiguous pixels	Radera endast sammanhängande pixlar
 	Erase range of similar colors	Radera ett intervall av liknande färger
 	Erase to History	Radera till historik
 	Erase with Brush or Pencil (hold)	Radera med pensel eller blyertspenna (håll ned)
@@ -1428,6 +1581,13 @@ cameraRaw	Effects	Effekter
 	Esc to cancel	Esc för att avbryta
 	Essentials	Grundläggande
 	Estimated file size	Uppskattad filstorlek
+	Estonian	Estniska
+	Europe General Purpose 3	Europa, allmänt bruk 3
+	Europe Prepress 3	Europa, prepress 3
+	Europe Web/Internet 2	Europa, webb/internet 2
+	EV	EV
+	EV:	EV:
+	Even Color Weights	Jämna färgvikter
 	Event	Händelse
 	Exclude Overlapping Shapes	Uteslut överlappande former
 	Excluded Area	Uteslutet område
@@ -1448,6 +1608,7 @@ cameraRaw	Effects	Effekter
 	Export clipboard	Exportera urklipp
 	Export Contents	Exportera innehåll
 	Export Contents…	Exportera innehåll…
+	Export Data Sets as Files	Exportera datauppsättningar som filer
 	Export Image	Exportera bild
 	Export Options	Exportalternativ
 	Export Paths to File	Exportera banor till fil
@@ -1477,6 +1638,8 @@ cameraData	Exposure	Exponering
 cameraRaw	Exposure	Exponering
 	Exposure and Gamma	Exponering och gamma
 	Exposure Program	Exponeringsprogram
+	Exposure Time, f-Stop and ISO	Exponeringstid, bländartal och ISO
+	Exposure Time:	Exponeringstid:
 	Exposure:	Exponering:
 	Exposure…	Exponering…
 	EXR	EXR
@@ -1498,6 +1661,7 @@ fontWeight	ExtraLight	Extra mager
 	F	F
 	F cycles the views; hold X to see the image	F växlar mellan vyerna; håll ned X för att se bilden
 cameraData	F-Stop	Bländartal
+	f-Stop:	Bländartal:
 	Facet	Fasett
 	Factor:	Faktor:
 	Fade	Tona ut
@@ -1523,23 +1687,29 @@ cameraRaw	Feather	Fjädring
 	Fibers…	Fibrer…
 	Field Blur	Fältoskärpa
 	Field Blur…	Fältoskärpa…
+	File Extension	Filändelse
 	File Format	Filformat
 	File Handling…	Filhantering…
 	File Info	Filinformation
+	File Info Categories	Kategorier för filinformation
+	File Info Page	Filinformationssida
 	File Name	Filnamn
 	File Name Prefix	Prefix för filnamn
+	File Name Prefix:	Prefix för filnamn:
 	File Naming	Filnamngivning
 	File not found	Filen hittades inte
 	File path	Filsökväg
 	File Settings	Filinställningar
 	File Size	Filstorlek
 	File Type	Filtyp
+	File Type:	Filtyp:
 	Filename	Filnamn
 layers	Fill	Fyllning
 	Fill Color	Fyllningsfärg
 	Fill color	Fyllningsfärg
 	Fill composite image	Fyll kompositbilden
 	Fill Content	Fyllningsinnehåll
+	Fill Frame Proportionally	Fyll ram proportionerligt
 	Fill from History	Fyll från historik
 	Fill Layer	Fyllningslager
 	Fill Light	Upplättningsljus
@@ -1560,6 +1730,7 @@ layers	Fill	Fyllning
 	Fill with Background Color, Preserve Transparency	Fyll med bakgrundsfärg, bevara genomskinlighet
 	Fill with Foreground Color	Fyll med förgrundsfärg
 	Fill with Foreground Color, Preserve Transparency	Fyll med förgrundsfärg, bevara genomskinlighet
+	Fill with neutral color	Fyll med neutral färg
 	Fill with {mode}-neutral color (50% gray)	Fyll med {mode}-neutral färg (50 % grå)
 	Fill with {mode}-neutral color (black)	Fyll med {mode}-neutral färg (svart)
 	Fill with {mode}-neutral color (white)	Fyll med {mode}-neutral färg (vit)
@@ -1580,12 +1751,16 @@ layers	Fill:	Fyllning:
 	Filter Options	Filteralternativ
 @id	filter.sharpen.sharpen	Skärpa
 	Filter:	Filter:
+	Find a match before changing it	Hitta en träff innan du ändrar den
 	Find and Replace Text	Sök och ersätt text
+	Find and Replace Text is not available right now	Sök och ersätt text är inte tillgängligt just nu
 	Find and Replace Text…	Sök och ersätt text…
 	Find Edges	Hitta kanter
 	Find Layers	Sök efter lager
+	Find What:	Sök efter:
 	Fine	Fin
 	Finger Painting	Fingermålning
+	Finnish	Finska
 	First Brush	Första penseln
 	First Color Readout	Första färgavläsning
 	First Line Indent	Indrag första raden
@@ -1609,6 +1784,7 @@ layers	Fill:	Fyllning:
 	Flag	Flagga
 	Flame	Flamma
 	Flame Bottom Alignment	Justering av flammans nederkant
+	Flame can't draw on this layer because the layer is locked.	Flamma kan inte rita på det här lagret eftersom lagret är låst.
 	Flame Lines	Flamlinjer
 	Flame Shape	Flamform
 	Flame Style	Flamstil
@@ -1618,6 +1794,7 @@ layers	Fill:	Fyllning:
 	Flat	Platt
 	Flat Shading	Platt skuggning
 	Flatten All Layer Effects	Sammanfoga alla lagereffekter
+	Flatten All Layers	Platta till alla lager
 	Flatten All Masks	Sammanfoga alla masker
 	Flatten Frames Into Clips	Sammanfoga bildrutor till klipp
 	Flatten Frames Into Layers	Sammanfoga bildrutor till lager
@@ -1671,12 +1848,14 @@ cameraData	Focal Length (35 mm)	Brännvidd (35 mm)
 	Free Transform	Ombilda fritt
 	Free Transform a Copy	Ombilda en kopia fritt
 	Free Transform is still being applied; try again when it has finished.	Ombilda fritt håller fortfarande på att tillämpas. Försök igen när den är klar.
+	Free Transform is unavailable for an artboard. Select a layer inside it to transform its contents.	Ombilda fritt är inte tillgängligt för en rityta. Markera ett lager i den för att ombilda innehållet.
 	Free Transform Path	Ombilda bana fritt
 	Free Transform Points	Fri transformering av punkter
 	Freeform Pen Tool	Verktyget Frihandspenna
 	Freeze Lasso	Frys-lasso
 	Freeze Lasso: drag to freeze an area, Alt-drag to thaw it (L)	Frys-lasso: dra för att frysa ett område, Alt-dra för att tina det (L)
 	Freeze Mask	Frysmask
+	French (Canada)	Franska (Kanada)
 	Frequency:	Frekvens:
 	Fresco	Fresk
 	From Center	Från mitten
@@ -1690,6 +1869,7 @@ cameraData	Focal Length (35 mm)	Brännvidd (35 mm)
 	Full	Full
 	Full Document	Hela dokumentet
 	Full Screen Mode With Menu Bar	Helskärmsläge med menyrad
+	Full Size Brush Tip	Penselspets i full storlek
 	Full size tip	Spets i full storlek
 	Full Spherical	Helt sfärisk
 	Full-resolution preview unavailable	Förhandsgranskning i full upplösning är inte tillgänglig
@@ -1709,10 +1889,16 @@ cameraRaw	Full-resolution preview unavailable	Förhandsgranskning i full upplös
 	General…	Allmänt…
 	Generate	Generera
 	Generate Mipmaps	Generera mipmappar
+	Generative AI mode	Generativt AI-läge
+	Generative AI off	Generativ AI av
+	Generative AI on	Generativ AI på
+	Generative AI processing	Generativ AI bearbetar
 	Generators	Generatorer
 	Generic	Allmän
 	Geometric Distortion	Geometrisk distorsion
 	Geometric Distortion Correction	Korrigering av geometrisk distorsion
+	Georgian	Georgiska
+	German (Switzerland)	Tyska (Schweiz)
 	Gif	GIF
 	GitHub	GitHub
 cameraRaw	Global	Global
@@ -1722,6 +1908,7 @@ cameraRaw	Global	Global
 	Gloss	Glans
 	Gloss Contour	Glanskontur
 	Glossy	Glansig
+	Glossy Paper	Glansigt papper
 	Glow Amount	Glödmängd
 	Glow Brightness	Glödens ljusstyrka
 	Glow Color	Glödfärg
@@ -1791,6 +1978,7 @@ cameraRaw	Grain	Korn
 	Greek	Grekiska
 cameraRaw	Green	Grön
 	green	grön
+	Green Filter	Grönfilter
 	Green Primary	Grön primärfärg
 	Greens	Gröna
 	Grid  (⌘')	Rutnät  (⌘')
@@ -1804,12 +1992,14 @@ cameraRaw	Green	Grön
 	Grid:	Rutnät:
 	Gridline every	Rutnätslinje var
 	Group	Grupp
+	Group and Contents	Grupp och innehåll
 	Group from Layers	Grupp från lager
 	Group from Layers…	Grupp från lager…
 	Group Images by Folder	Gruppera bilder efter mapp
 	Group Layer	Grupplager
 	Group Layers	Gruppera lager
 	Group name	Gruppnamn
+	Group Only	Endast grupp
 	Group · {n} layer	Grupp · {n} lager
 @plural	Group · {n} layer|Group · {n} layers	Grupp · {n} lager|Grupp · {n} lager
 	Group…	Grupp…
@@ -1819,6 +2009,8 @@ cameraRaw	Green	Grön
 	Guide style	Stödlinjestil
 	Guides, Grid & Slices	Stödlinjer, rutnät och skivor
 	Guides, Grid & Slices…	Stödlinjer, rutnät och skivor…
+	Gujarati	Gujarati
+	Gurmukhi	Gurmukhi
 	Gutter	Spaltmellanrum
 	H	H
 	H:	H:
@@ -1836,6 +2028,7 @@ cameraRaw	Green	Grön
 	HDR Toning…	HDR-toning…
 	HDTV (Rec. 709)	HDTV (Rec. 709)
 	HDV 1080/DVCPRO HD 720 (1.33)	HDV 1080/DVCPRO HD 720 (1,33)
+	Header	Sidhuvud
 	Heal	Laga
 	Heal Auto	Automatisk lagning
 	Heal Color	Lagningsfärg
@@ -1846,13 +2039,17 @@ cameraRaw	Green	Grön
 	healing brush	retuscheringspensel
 	Healing Brush Tool	Lagningspenselverktyg
 	Hearts	Hjärtan
+	Hebrew	Hebreiska
+	Height (pixels)	Höjd (pixlar)
 	Heptagon	Heptagon
 	Hidden Layers	Dolda lager
 	Hide All Effects	Dölj alla effekter
 	Hide Auto Slices	Dölj automatiska skivor
 	Hide bar	Dölj fältet
 	Hide Contextual Task Bar	Dölj kontextuellt aktivitetsfält
+	Hide count group	Dölj räknegrupp
 	Hide Font Classes	Dölj typsnittsklasser
+	Hide Group	Dölj grupp
 	Hide Layers	Dölj lager
 	Hide Mesh	Dölj nät
 	Hide Properties	Dölj egenskaper
@@ -1862,6 +2059,7 @@ cameraRaw	Green	Grön
 	Hide the layer's effects  (⌥-click: all layers)	Dölj lagrets effekter  (⌥-klicka: alla lager)
 	Hide the layer's effects and Smart Filters  ({key}-click: all layers)	Dölj lagrets effekter och smarta filter  ({key}-klicka: alla lager)
 	Hide {app}	Göm {app}
+	Hides the cursor during a stroke, which keeps large brushes responsive.	Döljer markören under ett penseldrag, vilket håller stora penslar responsiva.
 	High Memory Photoshop Document	Photoshop-dokument med hög minnesanvändning
 	High Pass	Högpass
 	High Pass…	Högpass…
@@ -1894,6 +2092,7 @@ cameraRaw	Highlights	Högdagrar
 	History Options…	Historikalternativ…
 	History states	Historiktillstånd
 	Hold Alt while drawing for straight segments	Håll ned Alt medan du ritar för raka segment
+	Hold to see the image without this layer's latest changes.	Håll ned för att se bilden utan lagrets senaste ändringar.
 	Horizontal Centers	Vågräta mittpunkter
 	Horizontal Distortion	Vågrät distorsion
 	Horizontal Only	Endast vågrätt
@@ -1907,6 +2106,7 @@ cameraRaw	Highlights	Högdagrar
 	How far to let the erasing spread	Hur långt raderingen ska spridas
 	How often fastening points are placed by themselves	Hur ofta fästpunkter placeras automatiskt
 	How the camera's color filter mosaic is filled in. It is applied when the file opens; the preview shows the method it was opened with.	Hur kamerans färgfiltermosaik fylls i. Den tillämpas när filen öppnas; förhandsgranskningen visar metoden som den öppnades med.
+	How thick the brush outline is drawn on the canvas.	Hur tjock penselkonturen ritas på arbetsytan.
 	Hsb	HSB
 	HSB Color	HSB-färg
 	HSB Sliders	HSB-skjutreglage
@@ -1922,10 +2122,15 @@ cameraRaw	Hue	Nyans
 	Hue/Saturation	Nyans/mättnad
 	Huge	Enorm
 	Humidity	Fuktighet
+	Hungarian	Ungerska
 	Hyphenate	Avstava
+	IBM PC	IBM PC
+	ICC Profile	ICC-profil
 	ICO is limited to 256 × 256 pixels	ICO är begränsat till 256 × 256 pixlar
 	If you continue, saving over the original may permanently discard unreadable data. Save a copy to keep the original.	Om du fortsätter och sparar över originalet kan oläsbara data gå förlorade permanent. Spara en kopia om du vill behålla originalet.
+	Ignore Accents	Ignorera accenter
 	Ignore exif profile tag	Ignorera EXIF-profiltagg
+	Ignore sidecar XMP files	Ignorera XMP-sidofiler
 	Image Assets	Bildresurser
 	Image Balance	Bildbalans
 	Image compositor: {processor}	Bildkompositör: {processor}
@@ -1942,7 +2147,10 @@ cameraRaw	Hue	Nyans
 	Image Size:	Bildstorlek:
 	Image Size…	Bildstorlek…
 	Image Statistics	Bildstatistik
+	Image {n} of {m}	Bild {n} av {m}
 	Images in subfolders will start on a new Contact Sheet	Bilder i undermappar börjar på ett nytt kontaktark
+	Images saved: {written}	Sparade bilder: {written}
+	Images saved: {written} of {count}. Could not be saved: {failed}	Sparade bilder: {written} av {count}. Kunde inte sparas: {failed}
 	Import .GRD	Importera .GRD
 	Import as New Group	Importera som ny grupp
 	Import as New Group keeps “{group}” and adds the file as a new group beside it.	Importera som ny grupp behåller ”{group}” och lägger till filen som en ny grupp bredvid den.
@@ -1952,6 +2160,8 @@ cameraRaw	Hue	Nyans
 	Import Brushes…	Importera penslar…
 	Import Brushes… (.abr or image)	Importera penslar… (.abr eller bild)
 	Import Brushes… (.abr)	Importera penslar… (.abr)
+	Import Data Set	Importera datauppsättning
+	Import Data Set is not open.	Importera datauppsättning är inte öppet.
 	Import Gradients	Importera gradienter
 	Import Image	Importera bild
 	Import Image…	Importera bild…
@@ -1971,6 +2181,7 @@ cameraRaw	Hue	Nyans
 	Imported {n} shortcuts from {file}. Click OK to keep them.	{n} kortkommandon har importerats från {file}. Klicka på OK för att behålla dem.
 @plural	Imported {n} style from {file}|Imported {n} styles from {file}	Importerade {n} stil från {file}|Importerade {n} stilar från {file}
 @plural	Imported {n} swatch from {file}|Imported {n} swatches from {file}	Importerade {n} färgruta från {file}|Importerade {n} färgrutor från {file}
+	Imported {profile}. It cannot be selected as a working space in Color Settings.	Importerade {profile}. Den kan inte väljas som arbetsfärgrymd i Färginställningar.
 	Importing {what} from {file}…	Importerar {what} från {file}…
 	Importing…	Importerar…
 	Impressionist	Impressionistisk
@@ -2003,11 +2214,13 @@ cameraRaw	Hue	Nyans
 	Indexed Color…	Indexerad färg…
 	Indicates	Anger
 	Indigo	Indigo
+	Indonesian	Indonesiska
 	Industry Standard	Branschstandard
 	Infinite	Oändlig
 	Inflate	Blås upp
 	Info Options…	Infoalternativ…
 	Information	Information
+	Infrared Foliage	Infraröd vegetation
 	Initial Direction	Startriktning
 	Initial Direction of Stroke	Penseldragets startriktning
 	Ink Characteristics	Tryckfärgsegenskaper
@@ -2033,12 +2246,14 @@ cameraRaw	Hue	Nyans
 	Integrations…	Integrationer…
 	Intent	Återgivningsmetod
 	Interface…	Gränssnitt…
+	Interleaved	Sammanflätad
 	Internet Standard RGB (sRGB)	Internetstandard-RGB (sRGB)
 	Interpolation:	Interpolering:
 	Interpret Footage	Tolka material
 	Interpret Footage…	Tolka material…
 	Intersect Mask with Selection	Skär mask med markering
 	Intersect Shape Areas	Skär formområden
+	Intersect Transparency Mask	Skärning med genomskinlighetsmask
 	Intersect with	Skär med
 	Intersect with selection  ({key})	Skär med markering  ({key})
 	Intersect with selection  (⇧⌥)	Skär med markering  (⇧⌥)
@@ -2047,6 +2262,7 @@ cameraRaw	Hue	Nyans
 	Invalid guide layout	Ogiltig stödlinjelayout
 	Invalid Image Processor setting: {setting}	Ogiltig inställning för Bildprocessor: {setting}
 	Invalid nested file drop	Ogiltigt släpp av nästlade filer
+	Invalid numeric entry. An integer between {low} and {high} is required. Restored last valid value.	Ogiltigt numeriskt värde. Ett heltal mellan {low} och {high} krävs. Det senaste giltiga värdet återställdes.
 	Invalid numeric entry. An integer between {min}% and {max}% is required. Previous value was inserted.	Ogiltigt numeriskt värde. Ett heltal mellan {min} % och {max} % krävs. Föregående värde infogades.
 	Invalid panel layout	Ogiltig panellayout
 	Invalid panel layout; restored the default dock	Ogiltig panellayout; standarddockningen har återställts
@@ -2065,12 +2281,19 @@ colorRange	Invert	Omvänd
 	ISO	ISO
 	ISO Speed	ISO-känslighet
 cameraData	ISO Speed	ISO-tal
+	ISO:	ISO:
 	Isolate Layers	Isolera lager
 	it is a folder, not a file; drop the files inside it instead	det är en mapp, inte en fil; släpp filerna i den i stället
+	it was not opened from a file	den öppnades inte från en fil
 fontWeight	Italic	Kursiv
 	Its layers need {needed} of GPU memory; the budget leaves them {budget}.	Dess lager behöver {needed} GPU-minne; budgeten ger dem {budget}.
 	Ivy	Murgröna
 	Jag	Taggig
+	Japan Color for Newspaper	Japan Color för tidningspapper
+	Japan General Purpose 2	Japan, allmänt bruk 2
+	Japan Magazine Advertisement Color	Japan, färg för tidskriftsannonser
+	Japan Prepress 2	Japan, prepress 2
+	Japan Web/Internet	Japan, webb/internet
 	Join the ArtCraft Discord	Gå med i ArtCraft på Discord
 	Join the ArtCraft Discord ({url})	Gå med i ArtCraft på Discord ({url})
 	Join the ArtCraft Discord…	Gå med i ArtCraft på Discord…
@@ -2084,18 +2307,23 @@ fontWeight	Italic	Kursiv
 	Justify last centered	Marginaljustera med sista raden centrerad
 	Justify last left	Marginaljustera med sista raden till vänster
 	Justify last right	Marginaljustera med sista raden till höger
+	Kannada	Kannada
+	Keep pattern upright	Håll mönstret upprätt
 	Keep proportions	Behåll proportioner
 	Keep Relative Position During Layer Reordering	Behåll relativ position vid ändring av lagerordning
 	Keep the same source offset between strokes	Behåll samma källförskjutning mellan penseldrag
 	Keep this tab open to retain your brushes.	Håll den här fliken öppen för att behålla dina penslar.
 	Keep Using CPU	Fortsätt använda CPU
 	Keep view in sync	Håll vyn synkroniserad
+	Keeping existing data sets during import is not supported yet.	Att behålla befintliga datauppsättningar vid import stöds inte ännu.
 	Keeps the current texture when switching presets.	Behåller den aktuella texturen när du byter förinställning.
+	Kept {name}: it could not be moved to the trash ({error})	Behöll {name}: den kunde inte flyttas till papperskorgen ({error})
 	Kept {name}: written by another application	Behöll {name}: skrivet av ett annat program
 	Kernel	Kärna
 	Kerning	Kerning
 	Kerning: Metrics, Optical or a value in 1/1000 em (Alt+←/→ at the caret)	Kerning: Metrik, Optisk eller ett värde i 1/1000 em (Alt+←/→ vid markören)
 	Keyboard	Tangentbord
+	Keyboard Shortcut	Kortkommando
 	Keyboard Shortcuts and Menus	Kortkommandon och menyer
 	Keyboard shortcuts imported	Kortkommandon har importerats
 	Knockout	Utsparning
@@ -2113,16 +2341,20 @@ fontWeight	Italic	Kursiv
 	Large Thumbnails	Stora miniatyrer
 	Lasso around an area, then drag the selection	Rita lasso runt ett område och dra sedan markeringen
 	Last Brush	Sista penseln
+	Last Channel is Transparency	Sista kanalen är genomskinlighet
 	Last Document State	Senaste dokumenttillstånd
 	Last Filter	Senaste filter
 	Last Modified	Senast ändrad
 	Latin 1	Latin 1
 	Latin Extended-A	Latin Extended-A
 	Latin Extended-B	Latin Extended-B
+	Latvian	Lettiska
 	Layer Bounds	Lagergränser
+	Layer Cleanup	Lagerrensning
 	Layer Comp	Lagerkomposition
 	Layer Comps	Lagerkompositioner
 	Layer Comps to Files	Lagerkompositioner till filer
+	Layer Comps To Files was successful.	Lagerkompositioner till filer slutfördes.
 	Layer Comps to Files…	Lagerkompositioner till filer…
 	Layer Content Options	Alternativ för lagerinnehåll
 	Layer Content Options…	Alternativ för lagerinnehåll…
@@ -2132,6 +2364,7 @@ fontWeight	Italic	Kursiv
 	Layer Effects	Lagereffekter
 	Layer From Background	Lager från bakgrund
 	Layer from Background	Lager från bakgrund
+	Layer from Background was cancelled	Lager från bakgrund avbröts
 	Layer From Background…	Lager från bakgrund…
 	Layer from Background…	Lager från bakgrund…
 	Layer Knocks Out Drop Shadow	Lagret sparar ut skuggan
@@ -2147,6 +2380,7 @@ fontWeight	Italic	Kursiv
 	Layer Styles	Lagerstilar
 	Layer Via Copy	Lager via kopiering
 	Layer Via Cut	Lager via urklippning
+	Layer visibility	Lagersynlighet
 @id	layer.layerMask.apply	Tillämpa
 	Layers Panel Options	Alternativ för panelen Lager
 	Layers to Files	Lager till filer
@@ -2203,6 +2437,7 @@ fontWeight	Light	Mager
 	Lighten Grout	Gör fogar ljusare
 	Lighten Interface	Ljusare gränssnitt
 	Lighten Only	Endast ljusare
+	Lighter	Ljusare
 	Lighter Color	Ljusare färg
 	Lighting Effects	Ljuseffekter
 	Lighting Effects…	Ljuseffekter…
@@ -2237,8 +2472,10 @@ cameraRaw	Lights	Ljusa
 	Linux display server	Linux-visningsserver
 	Liquify	Gör flytande
 	Liquify is not open	Gör flytande är inte öppet
+	Liquify was canceled before it was applied.	Gör flytande avbröts innan det tillämpades.
 	Liquify…	Gör flytande…
 	List view	Listvy
+	Lithuanian	Litauiska
 	Little memory would be left after opening this file. Close other apps first, or PhotoCraft may run out of memory.	Det skulle finnas lite minne kvar efter att den här filen har öppnats. Stäng andra appar först, annars kan PhotoCraft få slut på minne.
 	Live Preview	Live-förhandsgranskning
 	Load	Läs in
@@ -2246,11 +2483,13 @@ cameraRaw	Lights	Ljusa
 	Load 3D LUT…	Läs in 3D-LUT…
 	Load a keyboard shortcut set saved as .kys	Läs in en uppsättning kortkommandon som sparats som .kys
 	Load a settings file from disk	Läs in en inställningsfil från disken
+	Load Abstract Profile…	Läs in abstrakt profil…
 	Load Actions…	Läs in åtgärder…
 	Load Brush	Ladda pensel
 	Load channel as selection	Läs in kanal som markering
 	Load Contours…	Läs in konturer…
 	Load Default Type Styles	Läs in standardtextformat
+	Load DeviceLink Profile…	Läs in enhetslänkprofil…
 	Load Files into Stack	Läs in filer i stapel
 	Load Files into Stack…	Läs in filer i stapel…
 	Load path as a selection	Läs in bana som markering
@@ -2275,6 +2514,7 @@ cameraRaw	Loaded RAW Develop settings from {file}	Läste in RAW-framkallning-ins
 	Location	Plats
 	Lock All	Lås alla
 	Lock all	Lås alla
+	Lock Group	Lås grupp
 	Lock Image Pixels	Lås bildpixlar
 	Lock image pixels	Lås bildpixlar
 	Lock layer	Lås lager
@@ -2287,10 +2527,13 @@ cameraRaw	Loaded RAW Develop settings from {file}	Läste in RAW-framkallning-ins
 	Lock Workspace	Lås arbetslayout
 	Lock:	Lås:
 	Lock: keep these settings when picking another preset	Lås: behåll de här inställningarna när du väljer en annan förinställning
+	Log (*.TXT)	Logg (*.TXT)
 	Log Errors To File	Logga fel till fil
+	Log Errors to File	Logga fel till fil
 	Logical Length:	Logisk längd:
 	Logical Units:	Logiska enheter:
 	Long Strokes	Långa penseldrag
+	Lookup	Uppslag
 	Loop	Slinga
 	Loose Curl	Löst lockigt
 	Loose Long	Löst långt
@@ -2311,6 +2554,7 @@ cameraRaw	Luminance Detail	Luminansdetalj
 	LUT folder	LUT-mapp
 	LZW	LZW
 	LZW Compression	LZW-komprimering
+	Mac	Mac
 	Mac Crisp	Mac krispig
 	Mac LCD	Mac LCD
 	Mac OS	Mac OS
@@ -2343,15 +2587,19 @@ cameraData	Make	Tillverkare
 	Make work path from selection	Skapa arbetsbana från markeringen
 	Make Work Path…	Skapa arbetsbana…
 	Make:	Tillverkare:
+	Malayalam	Malayalam
 	Malvar–He–Cutler	Malvar–He–Cutler
 	Manage submitted jobs in the system print queue	Hantera skickade jobb i systemets utskriftskö
 	Managed by the launch options (--control).	Hanteras av startalternativen (--control).
+	Mandala Symmetry	Mandalasymmetri
 	Manual	Manuell
 	manual	manuell
 	Manual Refresh	Manuell uppdatering
+	Manually Set EV	Ställ in EV manuellt
 	Map Document	Mappa dokument
 	Map Layer	Mappa lager
 	Map Path	Mappa bana
+	Marathi	Marathi
 	Marching Ants	Marscherande myror
 	Margin	Marginal
 	Marker Size	Markörstorlek
@@ -2360,6 +2608,7 @@ cameraData	Make	Tillverkare
 	Mask All	Maskera allt
 	Mask All Objects	Maskera alla objekt
 	Mask Channel	Maskkanal
+	Mask Color	Maskfärg
 	Mask Incomplete Blocks	Maskera ofullständiga block
 	Mask mode	Maskläge
 	Mask None	Maskera inget
@@ -2372,6 +2621,7 @@ cameraRaw	Masking	Maskering
 	Mask…	Mask…
 	Master	Huvud
 	Match All	Matcha alla
+	Match Best Profile	Matcha bästa profil
 	Match Canvas	Anpassa till arbetsytan
 	Match Color	Matcha färg
 	Match Color…	Matcha färg…
@@ -2381,12 +2631,16 @@ cameraRaw	Masking	Maskering
 	Math Symbols	Matematiska symboler
 	Matte	Kantfärg
 	Matte Color	Kantfärg
+	Matte Paper	Matt papper
 	Matting	Kantbehandling
+	Max distance from path	Max. avstånd från banan
 	Max Offset	Max. förskjutning
 	Max Radius	Max. radie
 	Maximize Compatibility	Maximera kompatibilitet
 	Maximize psd compatibility	Maximera PSD-kompatibilitet
+	Maximum scale factor	Maximal skalfaktor
 	Maximum…	Maximum…
+	May use generative AI	Kan använda generativ AI
 	Mean	Medelvärde
 	Mean:	Medelvärde:
 	Measure	Mät
@@ -2408,11 +2662,13 @@ fontWeight	Medium	Medium
 	Menus…	Menyer…
 	Merge Channels	Sammanfoga kanaler
 	Merge Channels…	Sammanfoga kanaler…
+	Merge Clipping Mask	Sammanfoga klippmask
 	Merge Down	Sammanfoga nedåt
 	Merge Group	Sammanfoga grupp
 	Merge Shape Components	Sammanfoga formkomponenter
 	Merge Spot Channel	Sammanfoga dekorfärgskanal
 	Merge to HDR Pro	Sammanfoga till HDR Pro
+	Merge to HDR Pro is unavailable	Sammanfoga till HDR Pro är inte tillgängligt
 	Merge to HDR Pro…	Sammanfoga till HDR Pro…
 	Merge Visible	Sammanfoga synliga
 	Merged	Sammanfogad
@@ -2441,6 +2697,7 @@ cameraRaw	Midtones	Mellantoner
 	Minimum Depth	Minsta djup
 	Minimum Diameter	Minsta diameter
 	Minimum Roundness	Minsta rundhet
+	Minimum scale factor	Minimal skalfaktor
 	Minimum…	Minimum…
 	Mirror	Spegla
 	Missing delete command	Borttagningskommando saknas
@@ -2452,11 +2709,13 @@ cameraRaw	Midtones	Mellantoner
 	Mix Jitter	Blandningsvariation
 	Mixer Brush	Blandningspensel
 	Mixer Brush Tool	Blandningspenselverktyg
+	Mixer Brush tool	Blandningspenselverktyg
 	Mode	Läge
 cameraData	Model	Modell
 	modified	ändrad
 	Modifier Keys	Modifieringstangenter
 	Modify Date	Ändringsdatum
+	Monitor Color	Bildskärmsfärg
 	Monitor Profile	Bildskärmsprofil
 	Monitor profile in use on {display}: {profile}	Bildskärmsprofil som används på {display}: {profile}
 	Monitor profile in use: {profile}	Bildskärmsprofil som används: {profile}
@@ -2470,6 +2729,7 @@ cameraData	Model	Modell
 	More options	Fler alternativ
 	More panels	Fler paneler
 	More Points	Fler punkter
+	More properties	Fler egenskaper
 	Mosaic	Mosaik
 	Mosaic…	Mosaik…
 	Motion	Rörelse
@@ -2493,6 +2753,7 @@ cameraData	Model	Modell
 	Move Toolbar to the Left	Flytta verktygsfältet till vänster
 	Move Toolbar to the Right	Flytta verktygsfältet till höger
 	Move Up	Flytta uppåt
+	Moved {files} to the trash	Flyttade {files} till papperskorgen
 	Movie Prime	Film med fast brännvidd
 	Multi-Page Document	Flersidigt dokument
 	Multichannel	Flerkanal
@@ -2513,6 +2774,8 @@ cameraData	Model	Modell
 	Negation	Negation
 	Neon Glow	Neonglöd
 	Netscape Gray	Netscape-grå
+	Neutral color	Neutral färg
+	Neutral color: {color}	Neutral färg: {color}
 	Neutralize	Neutralisera
 	Neutrals	Neutrala toner
 	Never	Aldrig
@@ -2522,6 +2785,7 @@ cameraData	Model	Modell
 	New Action…	Ny åtgärd…
 	New Adjustment Layer	Nytt justeringslager
 	New Artboard	Ny rityta
+	New Artboard from Layers	Ny rityta från lager
 	New Artboard…	Ny rityta…
 	New Blank Video Layer	Nytt tomt videolager
 	New Brush	Ny pensel
@@ -2571,6 +2835,8 @@ cameraData	Model	Modell
 	New Video Layer	Nytt videolager
 	New Video Layer from File	Nytt videolager från fil
 	New Video Layer from File…	Nytt videolager från fil…
+	New Workflow Preset	Ny arbetsflödesförinställning
+	New Workflow Preset…	Ny arbetsflödesförinställning…
 	Newspaper	Tidningspapper
 	New…	Nytt…
 	Next Appearance Mode	Nästa utseendeläge
@@ -2581,23 +2847,29 @@ cameraData	Model	Modell
 	Next note	Nästa anteckning
 	Next Theme	Nästa tema
 	No Actions library change belongs to this dialog.	Ingen ändring av åtgärdsbiblioteket hör till den här dialogrutan.
+	No active type edit	Ingen aktiv textredigering
 	No Adv. Blending	Ingen avanc. blandning
 	No anchor to delete	Inget ankare att radera
 	No author	Ingen författare
 	No brush presets	Inga penselförinställningar
+	No brushed area to subtract from. Turn off Remove after each stroke to brush one first.	Det finns inget penslat område att subtrahera från. Stäng av Ta bort efter varje penseldrag för att pensla ett först.
 	No character style	Inget teckenformat
+	No characters are selected	Inga tecken är markerade
 layerLabel	No Color	Ingen färg
 	No Color Management	Ingen färghantering
 	No contributor data was built into this copy.	Ingen information om medverkande är inbyggd i den här kopian.
+	No Cursor While Painting	Ingen markör vid målning
 	No custom shape "{name}": pick one in the options bar or Window › Shapes	Ingen egen form ”{name}”: välj en i alternativfältet eller Fönster › Former
 	no destination document	inget måldokument
 	No Dither	Ingen dithering
 	No document is open.	Inget dokument är öppet.
 	No document.	Inget dokument.
 	No favorite fonts yet: click the star beside a font to add it.	Inga favorittypsnitt än: klicka på stjärnan bredvid ett typsnitt för att lägga till det.
+	No file has been selected	Ingen fil har valts
 	No fonts match these filters.	Inga typsnitt matchar de här filtren.
 	No Image	Ingen bild
 	No import is waiting. Import the file again.	Ingen import väntar. Importera filen igen.
+	No layer comp is selected or applied, so nothing was exported.	Ingen lagerkomposition är markerad eller använd, så inget exporterades.
 	No Layer Comps	Inga lagerkompositioner
 	No Layer Effects	Inga lagereffekter
 	No Layer Mask	Ingen lagermask
@@ -2609,14 +2881,18 @@ layerLabel	No Color	Ingen färg
 	No menu item belongs to this chooser.	Inget menyalternativ hör till den här väljaren.
 	No menu item is waiting.	Inget menyalternativ väntar.
 	No model credits were built into this copy.	Inga modellkrediteringar finns inbyggda i den här kopian.
+	No more found, one replacement made.	Inga fler hittades, en ersättning gjordes.
+	No more found, {count} replacements made.	Inga fler hittades, {count} ersättningar gjordes.
 	No object found there — drag a rectangle around it	Inget objekt hittades där – dra en rektangel runt det
 	No options for the Add Anchor Point Tool.	Inga alternativ för verktyget Lägg till ankarpunkt.
 	No options for the Delete Anchor Point Tool.	Inga alternativ för verktyget Ta bort ankarpunkt.
 	No path to make a mask from: draw one with the Pen tool or select one in the Paths panel.	Det finns ingen bana att skapa en mask från: rita en med pennverktyget eller markera en i panelen Banor.
 	No path to make a selection from: draw one with the Pen tool or select one in the Paths panel.	Det finns ingen bana att skapa en markering från: rita en med pennverktyget eller markera en i panelen Banor.
 	No path to make a shape from: draw one with the Pen tool or select one in the Paths panel.	Det finns ingen bana att skapa en form av: rita en med pennverktyget eller markera en i panelen Banor.
+	No pattern to preview	Inget mönster att förhandsgranska
 	No patterns	Inga mönster
 	No pin selected	Ingen nål markerad
+	No pixels are more than 50% selected. The selection edges will not be visible.	Inga pixlar är mer än 50 % markerade. Markeringskanterna kommer inte att synas.
 	No pixels are selected.	Inga pixlar är markerade.
 	No presets for the current tool.	Inga förinställningar för det aktuella verktyget.
 	No presets of this type.	Inga förinställningar av den här typen.
@@ -2633,7 +2909,9 @@ layerLabel	No Color	Ingen färg
 	No step is waiting.	Inget steg väntar.
 	No subject found — try a rectangle around the object	Inget motiv hittades — prova en rektangel runt objektet
 	No subject found — try Object Selection or the Lasso	Inget motiv hittades — prova objektmarkering eller lasso
+	No text is being edited	Ingen text redigeras
 	No Thumbnails	Inga miniatyrer
+	No Tool Presets Defined for Current Tool.	Inga verktygsförinställningar har definierats för aktuellt verktyg.
 	No tool presets.	Inga verktygsförinställningar.
 	No Vector Mask	Ingen vektormask
 	Noise Color	Färgbrus
@@ -2643,8 +2921,17 @@ layerLabel	No Color	Ingen färg
 	Noise Reduction	Brusreducering
 cameraRaw	Noise Reduction	Brusreducering
 	none	ingen
+	None found, no replacements made.	Inget hittades, inga ersättningar gjordes.
 	Nonlinear History	Icke-linjär historik
+	Normal Brush Tip	Normal penselspets
 	Normal tip	Normal spets
+	North America General Purpose 2	Nordamerika, allmänt 2
+	North America Newspaper	Nordamerika, tidningspapper
+	North America Prepress 2	Nordamerika, prepress 2
+	North America Web/Internet	Nordamerika, webb/internet
+	Norwegian (Bokmål)	Norska (bokmål)
+	Norwegian (Nynorsk)	Norska (nynorska)
+	not a Contact Sheet II settings file	inte en inställningsfil för Kontaktkarta II
 	Not a web color: click for the nearest web color	Inte en webbfärg: klicka för närmaste webbfärg
 	Not available yet	Inte tillgängligt än
 	Not Clipped	Inte urklippt
@@ -2685,9 +2972,11 @@ cameraRaw	Noise Reduction	Brusreducering
 	Occurrence	Förekomst
 	Ocean Ripple	Havskrusning
 	Octagon	Oktagon
+	Odia	Oriya
 	off	av
 	Off: the speed of the pointer sets the spacing	Av: pekarens hastighet styr avståndet
 	Off: turn on AI agents in ArtCraft Launcher › Settings › AI agents.	Av: slå på AI-agenter i ArtCraft Launcher › Inställningar › AI-agenter.
+	Offset between rows	Förskjutning mellan rader
 	Offset…	Förskjutning…
 	Oil Paint	Oljemålning
 	Oil Paint…	Oljemålning…
@@ -2700,6 +2989,7 @@ cameraRaw	OK	OK
 	On your computer	På din dator
 	One Flame Along Path	En låga längs banan
 	Onion Skin	Lökskal
+	Only 8 bits can be read so far	Än så länge kan bara 8 bitar läsas
 	Opacity Jitter	Opacitetsvariation
 	Opacity Mask	Opacitetsmask
 	Opacity must be between 0% and 100%.	Opaciteten måste vara mellan 0 % och 100 %.
@@ -2719,6 +3009,7 @@ cameraRaw	Open	Öppna
 	Open File	Öppna fil
 	Open Folder	Öppna mapp
 	Open Image	Öppna bild
+	Open Other Groups	Öppna andra grupper
 	Open Panel in Own Window	Öppna panel i eget fönster
 	Open paths use centered strokes	Öppna banor använder centrerade linjer
 	Open Recent	Öppna senaste
@@ -2726,6 +3017,7 @@ cameraRaw	Open	Öppna
 	open source	öppen källkod
 	Open the Brush Preset picker	Öppna väljaren för penselförinställningar
 	Open the release page to choose an installer for your system.	Öppna versionssidan för att välja ett installationsprogram för ditt system.
+	Open This Group	Öppna den här gruppen
 	Opened Files	Öppnade filer
 	Opened {name}	Öppnade {name}
 cameraRaw	Opened {name}	Öppnade {name}
@@ -2754,6 +3046,10 @@ cameraRaw	Orange	Orange
 document	Orientation	Orientering
 	Original Ratio	Ursprungliga proportioner
 	Ornaments	Ornament
+	Other Cursor	Övrig markör
+	Other Cursors	Övriga markörer
+	Other tools show a crosshair as the pointer.	Övriga verktyg visar ett hårkors som pekare.
+	Other tools show their tool icon as the pointer.	Övriga verktyg visar sin verktygsikon som pekare.
 	Other...	Annat...
 	Other…	Annat…
 	Out	Ut
@@ -2770,12 +3066,15 @@ document	Orientation	Orientering
 	Output Folder	Utdatamapp
 	Output Levels	Utgångsnivåer
 	Output Levels:	Utdatanivåer:
+	Output Medium	Utdatamedium
 	Output Settings	Utdatainställningar
 	Output To	Utdata till
 	Output:	Utdata:
 	Overlay Color	Överläggsfärg
 	Overlay Edge	Överläggskant
 	Overlay Opacity	Överläggsopacitet
+	Overlay options	Överläggsalternativ
+	Overlay Options	Överläggsalternativ
 	Overlay: Rule of Thirds	Överlägg: tredjedelsregeln
 	Overprint	Övertryck
 	Override Action "Open" Commands	Ändra åtgärdens "Öppna"-kommandon lokalt
@@ -2797,11 +3096,16 @@ document	Orientation	Orientering
 cameraRaw	Paint Overlay	Målningsöverlägg
 	Painting	Målning
 	Painting area diameter	Målningsytans diameter
+	Painting Cursor	Målningsmarkör
+	Painting Cursors	Målningsmarkörer
 	Painting Mode	Målningsläge
 	Painting tolerance	Målningstolerans
+	Painting tools show a crosshair as the pointer.	Målningsverktyg visar ett hårkors som pekare.
+	Painting tools show their tool icon as the pointer.	Målningsverktyg visar sin verktygsikon som pekare.
 	Paints from the document's opening state	Målar från dokumentets tillstånd när det öppnades
 	Paints from the History panel's source state	Målar från källtillståndet i panelen Historik
 	PAL/SECAM	PAL/SECAM
+	Palette	Palett
 	Palette Knife	Palettkniv
 	Panel	Panel
 	Panel locations are saved in the workspace. Keyboard shortcuts, menus and toolbar are optional.	Panelernas placering sparas i arbetslayouten. Kortkommandon, menyer och verktygsfält är valfria.
@@ -2821,8 +3125,11 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Paste Layer Style	Klistra in lagerstil
 	Paste Lorem Ipsum	Klistra in Lorem Ipsum
 	Paste Outside	Klistra in utanför
+	Paste Shape Attributes	Klistra in formattribut
 	Pasting from other apps is unavailable	Det går inte att klistra in från andra appar
 	Patch	Lapp
+	Patch destination from source	Lappa målet från källan
+	Patch source from destination	Lappa källan från målet
 	Patch Tool	Lappverktyg
 	Patch:	Lapp:
 	Path alignment	Justering av banor
@@ -2834,14 +3141,22 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Path to Illustrator…	Bana till Illustrator…
 	Paths to Illustrator	Banor till Illustrator
 	Paths to Illustrator…	Banor till Illustrator…
+	Pattern Angle	Mönstervinkel
 	Pattern Dither	Mönsterdithering
 	Pattern Fill…	Mönsterfyllning…
+	Pattern Name	Mönsternamn
 	Pattern Overlay	Mönsteröverlägg
 	Pattern Overlay…	Mönsteröverlägg…
 	Pattern Preview	Förhandsgranskning av mönster
+	Pattern preview	Förhandsgranskning av mönster
+	Pattern rotate angle	Rotationsvinkel för mönster
+	Pattern Scale	Mönsterskala
 	Pattern Size	Mönsterstorlek
+	Pattern spacing	Mönsteravstånd
 	Pattern Stamp	Mönsterstämpel
 	Pattern Stamp Tool	Mönsterstämpelverktyg
+	Pattern translation along height	Mönsterförskjutning i höjdled
+	Pattern translation along width	Mönsterförskjutning i breddled
 	Patterns	Mönster
 	Pattern…	Mönster…
 	Pause For	Paus i
@@ -2861,6 +3176,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Performance…	Prestanda…
 	Perimeter	Omkrets
 	Permission denied	Åtkomst nekad
+	Persian	Persiska
 	Perspective Crop	Perspektivbeskärning
 	Perspective Crop Tool	Perspektivbeskärningsverktyg
 	Perspective Warp	Perspektivdeformering
@@ -2877,6 +3193,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Photocopy	Fotokopia
 	PhotoCraft	PhotoCraft
 	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	PhotoCraft kommer inte åt systemets urklipp i den här sessionen. Under Wayland döljer en Flatpak-sandlåda protokollet som bilder från andra appar läses via.
+	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	PhotoCraft kunde inte spara ditt osparade arbete för återställning efter ett grafikfel. Spara det själv.
 	PhotoCraft Defaults	PhotoCraft-standard
 	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	PhotoCraft hittade din uppsättning kortkommandon {set} från en annan bildredigerare på den här datorn: {n} av dess kortkommandon skiljer sig från PhotoCrafts. Vill du importera den?
 	PhotoCraft is using the CPU image compositor. The window may still use your graphics adapter.	PhotoCraft använder CPU-bildkompositören. Fönstret kan fortfarande använda ditt grafikkort.
@@ -2897,6 +3214,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Pick Color From Image	Hämta färg från bilden
 	Pick screen color	Hämta färg från skärmen
 	Picture Frame	Bildram
+	Picture Frame can't draw on this layer because the layer is locked.	Bildram kan inte rita på det här lagret eftersom lagret är låst.
 	Picture Frame…	Bildram…
 	Picture Package…	Bildpaket…
 	Pillow Emboss	Kuddrelief
@@ -2915,17 +3233,21 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Pixel Layer	Pixellager
 	Pixel Length:	Pixellängd:
 	Pixel Replacement	Pixelersättning
-	pixels	pixlar
 	Pixels/Centimeter	Pixlar/centimeter
+	pixels/cm	pixlar/cm
 	Pixels/Inch	Pixlar/tum
+	pixels/inch	pixlar/tum
 	Pixels:	Pixlar:
+	Place	Placera
 	Place across first	Placera vågrätt först
+	Place Along Path	Placera längs banan
 	Place Embedded	Placera inbäddad
 	Place Embedded…	Placera inbäddad…
 	Place Linked	Placera länkad
 	Place Linked…	Placera länkad…
 	Place Scale Marker	Placera skalmarkör
 	Place Scale Marker…	Placera skalmarkör…
+	Placing is not available for Indexed Color documents.	Placering är inte tillgänglig för dokument med indexerad färg.
 	Plane	Plan
 	Planes	Plan
 	Plaster	Gips
@@ -2959,10 +3281,13 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Policy Cmyk	Princip för CMYK
 	Policy Gray	Princip för grå
 	Policy Rgb	Princip för RGB
+	Polish	Polska
 	Polygonal Lasso Tool	Verktyget Polygonlasso
 	Pond Ripples	Vattenringar
 	Portrait, 4 x 6	Stående, 4 x 6
 	Portrait, 5 x 7	Stående, 5 x 7
+	Portuguese (Brazil)	Portugisiska (Brasilien)
+	Portuguese (Portugal)	Portugisiska (Portugal)
 	Position and Size	Position och storlek
 	Poster	Affisch
 	Posterize	Posterisera
@@ -2994,7 +3319,10 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Prevent Auto-Nesting	Förhindra automatisk kapsling
 	Prevent auto-nesting in and out of Artboards and Frames	Förhindra automatisk kapsling i och ut ur ritytor och ramar
 	Preview	Förhandsgranskning
+	Preview (Alt+P)	Förhandsgranskning (Alt+P)
 	Preview Image	Förhandsgranskningsbild
+	Preview off	Förhandsgranskning av
+	Preview on	Förhandsgranskning på
 	Preview on canvas when reordering layers	Förhandsgranska på arbetsytan när lager ordnas om
 	Preview size	Storlek på förhandsgranskning
 	Previous Brush	Föregående pensel
@@ -3013,6 +3341,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Print Size	Utskriftsstorlek
 	Printed to {path}	Skrevs ut till {path}
 	Printer Manages Colors	Skrivaren hanterar färger
+	Printer Profile	Skrivarprofil
 	Printer Setup	Skrivarinställningar
 	Printing Marks	Tryckmärken
 	Pro	Pro
@@ -3059,6 +3388,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	PSD	PSD
 	Pucker	Skrynkla ihop
 	Pulled String Mode	Läge med dragen tråd
+	Punjabi	Punjabi
 	Pupil Size	Pupillstorlek
 	Puppet Warp	Marionettdeformering
 	Puppet Warp is not active	Marionettdeformering är inte aktiv
@@ -3083,10 +3413,12 @@ cameraRaw	Purple	Lila
 	Quit {app}	Avsluta {app}
 	R G B	RGB
 	R g b	RGB
+	Radial Symmetry	Radiell symmetri
 cameraRaw	Radius	Radie
 	Radius X	Radie X
 	Radius Y	Radie Y
 	Ran script {name}	Körde skriptet {name}
+	Random Fill	Slumpmässig fyllning
 	Randomize Length	Slumpmässig längd
 	Randomize Shapes	Slumpmässiga former
 	Range	Intervall
@@ -3105,6 +3437,7 @@ cameraRaw	Radius	Radie
 	Rasterize Vector Mask	Rasterisera vektormask
 	Rate	Hastighet
 	Ratio	Förhållande
+	RAW color profile unavailable	RAW-färgprofil inte tillgänglig
 	Raw Data	Rådata
 	RAW Defaults	Standardinställningar för RAW
 	Raw Defaults	Raw-standardvärden
@@ -3120,9 +3453,12 @@ cameraRaw	RAW Develop Filter ({layer})	RAW-framkallning-filter ({layer})
 	RAW Develop is already open	RAW-framkallning är redan öppen
 	RAW Develop isn't open	RAW-framkallning är inte öppet
 cameraRaw	RAW Develop isn't open	RAW-framkallning är inte öppet
+	Raw Options	Raw-alternativ
+	Raw Options is already open	Raw-alternativ är redan öppet
 	Reading	Läsning
 	Reading…	Läser…
 	Real-Time Refinement	Förfining i realtid
+	Rec. 2020	Rec. 2020
 	Rec2020	Rec2020
 	Recent file count	Antal senaste filer
 	Recent files	Senaste filer
@@ -3147,6 +3483,7 @@ layerLabel	Red	Röd
 	Red Cyan	Röd/cyan
 	Red Eye	Röda ögon
 	Red Eye Tool	Verktyget Röda ögon
+	Red Filter	Rödfilter
 	Red Primary	Röd primärfärg
 	Redefine style by current selection	Omdefiniera format efter aktuell markering
 	Redrawing	Ritar om
@@ -3176,12 +3513,15 @@ fontWeight	Regular	Normal
 	Reload Frame	Läs in bildruta igen
 	Remember Settings	Kom ihåg inställningar
 	Remember this choice for future images	Kom ihåg det här valet för framtida bilder
+	Remember to disable the printer's color management in the print settings dialog box.	Kom ihåg att inaktivera skrivarens färghantering i dialogrutan för utskriftsinställningar.
+	Remember to enable the printer's color management in the print settings dialog box.	Kom ihåg att aktivera skrivarens färghantering i dialogrutan för utskriftsinställningar.
 	Remember to turn off the printer's own color management in Print Settings…	Kom ihåg att stänga av skrivarens egen färghantering i Utskriftsinställningar…
 	Remember workspace changes	Kom ihåg ändringar i arbetslayouten
 	Remove after each stroke	Ta bort efter varje penseldrag
 	Remove All	Ta bort alla
 	Remove All Pins	Ta bort alla nålar
 	Remove area after a single stroke	Ta bort ytan efter ett enda drag
+	Remove background	Ta bort bakgrund
 	Remove Black Matte	Ta bort svart kantfärg
 	Remove from Favorites	Ta bort från favoriter
 	Remove from favorites	Ta bort från favoriter
@@ -3212,11 +3552,13 @@ fontWeight	Regular	Normal
 	Render Video	Rendera video
 	Render Video…	Rendera video…
 	Rendering	Rendering
+	Rendering Intent	Återgivningsmetod
 	Rendering Mode	Renderingsläge
 	Rendering mode	Renderingsläge
 	Rendering…	Renderar…
 	Reorder Layer	Ändra lagerordning
 	Replace Actions…	Ersätt åtgärder…
+	Replace Adjustment	Ersätt justering
 	Replace all actions with {count} actions from {file}?	Vill du ersätta alla åtgärder med {count} åtgärder från {file}?
 	Replace All Missing Fonts	Ersätt alla saknade typsnitt
 	Replace Color	Ersätt färg
@@ -3225,12 +3567,16 @@ fontWeight	Regular	Normal
 	Replace Contents…	Ersätt innehåll…
 	Replace Contours…	Ersätt konturer…
 	Replace deletes everything in “{group}” first, including presets you edited or moved there. This can't be undone.	Ersätt raderar först allt i ”{group}”, även förinställningar som du har redigerat eller flyttat dit. Det går inte att ångra.
+	Replace Existing Data Sets	Ersätt befintliga datauppsättningar
 	Replace Footage	Ersätt material
 	Replace Footage…	Ersätt material…
 	Replace Image…	Ersätt bild…
 	Replace it with this document, or cancel and use File › Save As to keep both.	Ersätt den med det här dokumentet, eller avbryt och använd Arkiv › Spara som för att behålla båda.
+	Replace Layer Mask?	Ersätta lagermask?
 	Replace Swatches…	Ersätt färgrutor…
 	Replace the current actions?	Vill du ersätta de aktuella åtgärderna?
+	Replace the Shape's Path?	Ersätta formens bana?
+	Replace Vector Mask?	Ersätta vektormask?
 	Report a Bug	Rapportera en bugg
 	Report a problem	Rapportera ett problem
 	Report an Issue	Rapportera ett problem
@@ -3244,6 +3590,7 @@ fontWeight	Regular	Normal
 	Reset All to Defaults	Återställ alla till standardvärden
 	Reset All Tools	Återställ alla verktyg
 	Reset all tools to their default settings?	Vill du återställa alla verktyg till standardinställningarna?
+	Reset All Warning Dialogs	Återställ alla varningsdialogrutor
 	Reset bar position	Återställ fältets position
 	Reset Depth	Återställ djup
 	Reset Essentials	Återställ Grundläggande
@@ -3259,6 +3606,7 @@ fontWeight	Regular	Normal
 	Reset Transform	Återställ ombildning
 	Reset View	Återställ vy
 	Reset Workspace	Återställ arbetslayout
+	Reset {}	Återställ {}
 	Resize image during place	Ändra bildstorlek vid placering
 	Resize to Fit	Anpassa storlek
 	Resize Windows to Fit	Anpassa fönstrens storlek
@@ -3272,19 +3620,23 @@ fontWeight	Regular	Normal
 	Restart Required	Omstart krävs
 	Restore All	Återställ alla
 	Restore All Frames	Återställ alla bildrutor
+	Restore default settings?	Återställa standardinställningarna?
 	Restore Defaults	Återställ standardvärden
 	Restore Frame	Återställ bildruta
 	Restore last viewed comp	Återställ senast visade komposition
 	Restore Original Edge	Återställ ursprunglig kant
 	Restore original size	Återställ ursprunglig storlek
+	Restore the defaults for every tool?	Återställa standardvärdena för alla verktyg?
 	Restrictive (Web)	Begränsad (webb)
 	Resume	Återuppta
+	Retain When Saving	Behåll vid sparande
 	Reticulation	Retikulering
 	Retry	Försök igen
 	Retry GPU	Försök med GPU igen
 	Retry GPU requires a restart. Save your work first.	Att försöka med GPU igen kräver en omstart. Spara ditt arbete först.
 	Retry GPU tries the graphics processor again now.	”Försök med GPU igen” provar grafikprocessorn på nytt nu.
 	Retry saving presets	Försök spara förinställningar igen
+	Return this adjustment to its default settings.	Återställ den här justeringen till standardinställningarna.
 	Reveal All	Visa allt
 	Reveal in Explorer	Visa i Utforskaren
 	Reveal in Finder	Visa i Finder
@@ -3303,6 +3655,7 @@ fontWeight	Regular	Normal
 	Rigid	Styv
 	Ring	Ring
 	Ring - Double	Ring - dubbel
+	Ring spacing	Ringavstånd
 	Ripple	Krusning
 	Ripple Magnitude	Krusningsstyrka
 	Ripple Size	Krusningsstorlek
@@ -3311,6 +3664,7 @@ fontWeight	Regular	Normal
 	Rolling Slope - Descending	Rullande lutning - fallande
 	Roman	Roman
 	Roman Hanging Punctuation	Hängande interpunktion (roman)
+	Romanian	Rumänska
 	Rope	Rep
 	Roses	Rosor
 	Rotate 180°	Rotera 180°
@@ -3319,7 +3673,8 @@ fontWeight	Regular	Normal
 	Rotate Auto	Rotera automatiskt
 	Rotate Canvas	Rotera arbetsyta
 	Rotate Fixed	Fast rotation
-	Rotate for best fit	Rotera för bästa anpassning
+	Rotate For Best Fit	Rotera för bästa anpassning
+	Rotate pattern	Rotera mönster
 	Rotate View	Rotera vy
 	Rotate View Left	Rotera vy åt vänster
 	Rotate View Right	Rotera vy åt höger
@@ -3386,6 +3741,7 @@ cameraRaw	Saturation	Mättnad
 	Save Changes	Spara ändringar
 	Save Contours…	Spara konturer…
 	Save Default Type Styles	Spara standardtextformat
+	Save Dialog File Format Options	Filformatalternativ i dialogrutan Spara
 	SAVE DOCUMENT PRESET	SPARA DOKUMENTFÖRINSTÄLLNING
 	Save failed: {error}	Det gick inte att spara: {error}
 	Save File	Spara fil
@@ -3395,6 +3751,9 @@ cameraRaw	Saturation	Mättnad
 	Save HTML and Images	Spara HTML och bilder
 	Save Image	Spara bild
 	Save Image Pyramid	Spara bildpyramid
+	Save Images failed: {error}	Spara bilder misslyckades: {error}
+	Save Images stopped. Images saved: {written} of {count}	Spara bilder stoppades. Sparade bilder: {written} av {count}
+	Save Images stopped; the images saved before are kept	Spara bilder stoppades; de bilder som redan sparats behålls
 	Save in background	Spara i bakgrunden
 	Save Path	Spara bana
 	Save Pixel Aspect Ratio	Spara pixelbildförhållande
@@ -3410,6 +3769,7 @@ cameraRaw	Save Settings…	Spara inställningar…
 cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställningarna som en .xmp-fil för Camera Raw
 	Save these shortcuts as a .kys file	Spara dessa kortkommandon som en .kys-fil
 	Save these shortcuts as a new set	Spara dessa kortkommandon som en ny uppsättning
+	Save this document to apply your changes to the smart object in "{name}".	Spara det här dokumentet för att tillämpa ändringarna på det smarta objektet i "{name}".
 	Save Transparency	Spara genomskinlighet
 	Save your work and restart PhotoCraft to retry GPU acceleration. CPU rendering remains active for this session.	Spara ditt arbete och starta om PhotoCraft för att försöka med GPU-acceleration igen. CPU-rendering används under resten av sessionen.
 	Saved a copy as {path}	Sparade en kopia som {path}
@@ -3417,6 +3777,8 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 @plural	Saved for Web: {n} file|Saved for Web: {n} files	Sparat för webben: {n} fil|Sparat för webben: {n} filer
 	Saved Multichannel	Sparad flerkanal
 	Saved RAW Develop settings to {file}	RAW-framkallningsinställningar sparade i {file}
+	Saved RGB profile unavailable	Den sparade RGB-profilen är inte tillgänglig
+	Saved with notes	Sparad med anteckningar
 	Saved {name}	Sparade {name}
 @plural	Saved {n} action to {file}|Saved {n} actions to {file}	Sparade {n} åtgärd i {file}|Sparade {n} åtgärder i {file}
 @plural	Saved {n} color to {file}|Saved {n} colors to {file}	Sparade {n} färg i {file}|Sparade {n} färger i {file}
@@ -3424,6 +3786,7 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Saving	Sparar
 	Saving brush presets… Keep this tab open until saving finishes.	Sparar penselförinställningar… Håll fliken öppen tills sparandet är klart.
 	Saving Image Processor settings is unavailable.	Det går inte att spara inställningar för Bildprocessor.
+	Saving {count} images	Sparar {count} bilder
 	Saving {name}	Sparar {name}
 	Saving {percent}	Sparar {percent}
 	Saving…	Sparar…
@@ -3436,6 +3799,7 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Scale Horizontally	Skala vågrätt
 	Scale Layer Effects	Skala lagereffekter
 	Scale or rotate the moved area, then press {key}	Skala eller rotera det flyttade området och tryck sedan på {key}
+	Scale progression	Skalprogression
 	Scale to Fit Media	Skala för att passa mediet
 	Scale Units	Skalenheter
 	Scale Vertically	Skala lodrätt
@@ -3450,8 +3814,10 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Scratch: {size}	Arbetsdisk: {size}
 	Screen resolution	Skärmupplösning
 	Script	Skrivstil
+	Script Alert	Skriptmeddelande
 	Script Events Manager	Skripthändelsehanterare
 	Script Events Manager…	Skripthändelsehanterare…
+	Script Files	Skriptfiler
 	Scroll all open document windows when using the hand tool	Rulla alla öppna dokumentfönster när handverktyget används
 	Scroll All Windows	Rulla alla fönster
 	Scroll menu down	Rulla menyn nedåt
@@ -3460,6 +3826,9 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Scrubby slider acceleration	Acceleration för dragreglage
 	Scrubby Zoom	Dragzoom
 	Seafoam	Havsskum
+	Seamless Tones and Colors	Sömlösa toner och färger
+	Search All Layers	Sök i alla lager
+	Search All Layers is not available while editing type	Sök i alla lager är inte tillgängligt när du redigerar text
 	Search and select fonts	Sök och välj typsnitt
 	Search Brushes	Sök penslar
 	Search commands	Sök kommandon
@@ -3467,12 +3836,14 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Search commands, tools and panels	Sök efter kommandon, verktyg och paneler
 	Search commands, tools and panels…	Sök kommandon, verktyg och paneler…
 	Search fonts	Sök typsnitt
+	Search for tools, help, and more	Sök efter verktyg, hjälp med mera
 	Search menus	Sök i menyer
 	Search settings…	Sök inställningar…
 	Search…	Sök…
 	Second Color Readout	Andra färgavläsning
 	seconds	sekunder
 	Seed	Startvärde
+	Segment Count:	Antal segment:
 	Select a data set to apply.	Markera en datauppsättning att tillämpa.
 	Select a preset aspect ratio or crop size	Välj ett förinställt bildförhållande eller beskärningsstorlek
 	Select a type layer or click into text to insert glyphs	Markera ett textlager eller klicka i texten för att infoga glyfer
@@ -3490,6 +3861,8 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Select Custom Color…	Välj anpassad färg…
 	Select Data Points	Markera datapunkter
 	Select Data Points…	Välj datapunkter…
+	Select File…	Välj fil…
+	Select folder	Välj mapp
 	Select Folder…	Välj mapp…
 	Select Inverse	Omvänd markering
 	Select Layer	Markera lager
@@ -3516,6 +3889,7 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Selected Layer Comp Only	Endast markerad lagerkomposition
 	Selected Slices	Markerade skivor
 	Selection Edges	Markeringskanter
+	Selection mode	Markeringsläge
 	Selection Preview:	Förhandsgranskning av markering:
 	Selections	Markeringar
 	Selection…	Markering…
@@ -3528,7 +3902,9 @@ fontWeight	SemiBold	Halvfet
 	Sensitivity	Känslighet
 	Sent to the printer ({spooler})	Skickat till skrivaren ({spooler})
 	Sent to {printer}	Skickat till {printer}
+	Separations	Separationer
 	Sepia	Sepia
+	Serbian	Serbiska
 	Serif	Serif
 	Sessions only	Endast sessioner
 	Set 	Uppsättning 
@@ -3557,6 +3933,8 @@ fontWeight	SemiBold	Halvfet
 	Set additional pen and path options	Ange fler alternativ för penna och bana
 	Set additional shape and path options	Ange fler alternativ för former och banor
 	Set additional smoothing options	Ange fler utjämningsalternativ
+	Set align type for stroke	Ange linjens justering
+	Set an exposure for every image	Ange en exponering för varje bild
 	Set as default	Ange som standard
 	Set Auto Rotation	Ställ in automatisk rotation
 	Set background color	Ange bakgrundsfärg
@@ -3567,6 +3945,8 @@ fontWeight	SemiBold	Halvfet
 	Set flow rate for stroke	Ange flödeshastighet för penseldrag
 	Set font size	Ange teckenstorlek
 	Set foreground color	Ange förgrundsfärg
+	Set Frame stroke type	Ange linjetyp för ram
+	Set Frame stroke width	Ange linjebredd för ram
 	Set GPU Memory in Preferences › Performance to what your graphics card can hold, at most 3/8 of its memory. Automatic follows Memory Usage, within a quarter of this computer's memory and 3/8 of the card's, and doesn't count the document against a card whose memory is known. The status bar shows GPU Memory Full while they don't fit.	Ställ in GPU-minne i Inställningar › Prestanda på vad ditt grafikkort rymmer, som mest 3/8 av dess minne. Automatiskt följer Minnesanvändning, inom en fjärdedel av den här datorns minne och 3/8 av kortets, och räknar inte dokumentet mot ett kort vars minne är känt. Statusfältet visar GPU-minne fullt så länge de inte ryms.
 	Set horizontal skew	Ange vågrät snedställning
 	set in Print Settings…	anges i Utskriftsinställningar…
@@ -3579,6 +3959,7 @@ fontWeight	SemiBold	Halvfet
 	Set opacity for stroke	Ange opacitet för penseldrag
 	Set painting symmetry options	Ange alternativ för målningssymmetri
 	Set saved.	Uppsättningen har sparats.
+	Set selection preview overlay opacity.	Ange överläggsopacitet för förhandsgranskning av markering.
 	Set shape fill type	Ange formens fyllningstyp
 	Set shape stroke type	Ange formens linjetyp
 	Set smoothing for stroke\nUse higher values to reduce the shakiness of brush strokes	Ange utjämning för penseldrag\nAnvänd högre värden för att minska skakigheten i penseldragen
@@ -3619,6 +4000,7 @@ cameraRaw	Shadows	Skuggor
 	Shape Blur…	Formoskärpa…
 	Shape Dynamics	Formdynamik
 	Shape Layer	Formlager
+	Shape preview	Förhandsgranskning av form
 	Shape properties	Formegenskaper
 	Shapes can't use patterns yet	Former kan inte använda mönster än
 	Sharp	Skarp
@@ -3627,6 +4009,7 @@ cameraRaw	Shadows	Skuggor
 	Sharpen Details	Skärpa detaljer
 	Sharpen Edges	Skärpa kanter
 	Sharpen for	Skärpa för
+	Sharpen For	Skärpa för
 	Sharpen Masking	Skärpemaskering
 	Sharpen More	Skärpa mer
 	Sharpen Radius	Skärperadie
@@ -3638,21 +4021,29 @@ cameraRaw	Sharpening	Skärpning
 	Shear…	Skjuva…
 	Shell Lower	Nedre skal
 	Shell Upper	Övre skal
+	Shift adds to the selection; with the button up it constrains a straight segment.	Shift lägger till i markeringen; när knappen är uppsläppt begränsar den ett rakt segment.
+	Shift and Alt change the move options.	Shift och Alt ändrar flyttalternativen.
+	Shift and Option change the move options.	Shift och Option ändrar flyttalternativen.
 	Shift Edge	Flytta kant
 	Shine	Glans
 	shortcut	kortkommando
 	Shortcut removed.	Kortkommandot har tagits bort.
 	Show All Fonts	Visa alla typsnitt
 	Show All Menu Items	Visa alla menyalternativ
+	Show all objects	Visa alla objekt
+	Show all objects (hold N to toggle preview mode)	Visa alla objekt (håll ned N för att växla förhandsgranskningsläge)
 	Show Altered Video	Visa ändrad video
 	Show Backdrop	Visa bakgrund
 	Show bounding box when dragging layer	Visa begränsningsram när lager dras
+	Show Brush Leash While Smoothing	Visa penselns styrlinje vid utjämning
 	Show canvas dots	Visa punkter på arbetsytan
 	Show Channels in Color	Visa kanaler i färg
 	Show channels in color	Visa kanaler i färg
 	Show Contextual Task Bar	Visa kontextuellt aktivitetsfält
+	Show count group	Visa räknegrupp
 	Show Cropped Area	Visa beskuret område
 	Show crosshair in brush tip	Visa hårkors i penselspetsen
+	Show Crosshair in Brush Tip	Visa hårkors i penselspetsen
 	Show dialog during playback	Visa dialogruta under uppspelning
 	Show Edge	Visa kant
 	Show extension panels	Visa tilläggspaneler
@@ -3662,11 +4053,13 @@ cameraRaw	Sharpening	Skärpning
 	Show file name in title	Visa filnamn i titeln
 	Show Font Classes	Visa typsnittsklasser
 	Show font names in english	Visa typsnittsnamn på engelska
+	Show Group	Visa grupp
 	Show Guides  (⌘;)	Visa stödlinjer  (⌘;)
 	Show highlight on rollover	Visa framhävning när pekaren förs över
 	Show home recent files	Visa senaste filer på startsidan
 	Show hover bounds from Layers	Visa hovringsgränser från Lager
 	Show in Explorer	Visa i Utforskaren
+	Show Inactive Artboard Guides	Visa stödlinjer för inaktiva ritytor
 	Show Lab Color Readouts	Visa Lab-färgvärden
 cameraRaw	Show Lab Color Readouts	Visa Lab-färgvärden
 	Show layer bounds on hover	Visa lagrets gränser vid hovring
@@ -3676,10 +4069,13 @@ cameraRaw	Show Lab Color Readouts	Visa Lab-färgvärden
 	Show menu colors	Visa menyfärger
 	Show New Snapshot Dialog by Default	Visa dialogrutan Ny ögonblicksbild som standard
 	Show only crosshair while painting	Visa bara hårkors vid målning
+	Show Only Crosshair While Painting	Visa bara hårkors vid målning
 	Show or hide the Notes panel	Visa eller dölj panelen Anteckningar
 	Show or hide the painted mask areas	Visa eller dölj de målade maskområdena
+	Show or hide this adjustment layer.	Visa eller dölj det här justeringslagret.
 	Show Original	Visa original
 	Show Overlay	Visa överlägg
+	Show previously dismissed warning dialogs again?	Vill du visa tidigare stängda varningsdialogrutor igen?
 	Show Red at 3 o'clock	Visa rött vid klockan 3
 cameraRaw	Show Red at 3 o'clock	Visa rött vid klockan 3
 	Show Sampling Area	Visa provtagningsområde
@@ -3704,8 +4100,10 @@ cameraRaw	Show Skin Tone Indicator	Visa hudtonsindikator
 cameraRaw	Show Vectorscope	Visa vektorskop
 	Show/Hide All Panels	Visa/dölj alla paneler
 	Show/Hide Panels	Visa/dölj paneler
+	Shows just a crosshair during a stroke, which keeps large brushes responsive.	Visar bara ett hårkors under ett penseldrag, så att stora penslar förblir responsiva.
 	Shrinkwrap Canvas on Save	Krymp arbetsytan till innehållet vid sparning
 	Shutter Speed	Slutartid
+	Sidecars	Sidecar-filer
 	Sides	Sidor
 	Similar	Liknande
 	Simple	Enkel
@@ -3716,12 +4114,15 @@ cameraRaw	Show Vectorscope	Visa vektorskop
 	Single Row Marquee Tool	Verktyget Enradsmarkeringsram
 	Single Word Justification	Justering av enstaka ord
 cameraRaw	Size	Storlek
+	Size (bytes)	Storlek (byte)
 	Size (pt)	Storlek (pt)
 	Size Jitter	Storleksvariation
 	Size {n}	Storlek {n}
 	Skew	Snedställ
 	Skewness	Skevhet
 	Skip	Hoppa över
+	Skip All	Hoppa över alla
+	Skip symbol rotation	Hoppa över symbolrotation
 	Sky	Himmel
 	Slab Serif	Slab serif
 	Slant	Lutning
@@ -3730,6 +4131,8 @@ cameraRaw	Size	Storlek
 	Slice Select Tool	Skivmarkeringsverktyg
 	Slices are locked (View › Lock Slices)	Skivorna är låsta (Visa › Lås skivor)
 	Slices From Guides	Skivor från stödlinjer
+	Slovak	Slovakiska
+	Slovenian	Slovenska
 	Small Thumbnails	Små miniatyrer
 	Smart Filter	Smart filter
 	Smart Filters	Smarta filter
@@ -3782,6 +4185,7 @@ curves	Smooth	Jämna ut
 	Solid Front Faces	Enfärgade framsidor
 	Solidity:	Täckning:
 	Some brush presets could not be loaded	Vissa penselförinställningar kunde inte läsas in
+	Some file formats cannot be disabled	Vissa filformat kan inte inaktiveras
 	Some layers, pixels or masks could not be read. Do you want to continue opening it?	Vissa lager, pixlar eller masker kunde inte läsas. Vill du fortsätta att öppna det?
 	Some settings could not be saved; the raws stay open	Vissa inställningar kunde inte sparas; raw-filerna förblir öppna
 	Sort By Name	Sortera efter namn
@@ -3791,6 +4195,7 @@ curves	Smooth	Jämna ut
 	Source Channel	Källkanal
 	Source Files	Källfiler
 	Source Folder	Källmapp
+	Source Images	Källbilder
 	Source Invert	Invertera källa
 	Source Layer	Källager
 	Source Mode	Källäge
@@ -3815,6 +4220,7 @@ curves	Smooth	Jämna ut
 	Spin	Snurra
 	Spin Blur	Snurroskärpa
 	Spin Blur…	Snurroskärpa…
+	Spiral	Spiral
 	Split at Playhead	Dela vid spelmarkören
 	Split Channels	Dela upp kanaler
 	Split Toning	Delad toning
@@ -3869,6 +4275,7 @@ curves	Smooth	Jämna ut
 	Step {step} is waiting for its dialog	Steg {step} väntar på sin dialogruta
 	Stop Color	Stoppfärg
 	Stop For Errors	Stoppa vid fel
+	Stop for Errors	Stoppa vid fel
 	Stop playing/recording	Stoppa uppspelning/inspelning
 	Stop Recording	Stoppa inspelning
 	Stop recording or playback before changing the Actions library.	Stoppa inspelningen eller uppspelningen innan du ändrar åtgärdsbiblioteket.
@@ -3900,6 +4307,8 @@ curves	Smooth	Jämna ut
 	Strokes to remove: {n} (Enter applies, Esc cancels)	Penseldrag att ta bort: {n} (Enter tillämpar, Esc avbryter)
 	Stroke…	Linje…
 	Strong	Stark
+	Strong Blue Filter	Starkt blått filter
+	Strong Red Filter	Starkt rött filter
 	Structure	Struktur
 	Structure:	Struktur:
 	Studio (Dark)	Studio (mörk)
@@ -3921,6 +4330,7 @@ curves	Smooth	Jämna ut
 	Subject	Motiv
 	Subject Distance	Motivavstånd
 	Subtract from	Subtrahera från
+	Subtract from brushed area	Subtrahera från penslat område
 	Subtract from mask areas to remove adjustment from areas of the image	Subtrahera från maskområden för att ta bort justeringen från delar av bilden
 	Subtract from Sample	Subtrahera från prov
 	Subtract from selection  ({key})	Subtrahera från markering  ({key})
@@ -3929,6 +4339,7 @@ curves	Smooth	Jämna ut
 	Subtract Mask from Selection	Subtrahera mask från markering
 	Subtract Path from Selection	Subtrahera bana från markering
 	Subtract Shapes at Overlap	Subtrahera former vid överlappning
+	Subtract Transparency Mask	Subtrahera genomskinlighetsmask
 	Suffix	Suffix
 	Suffix {n}	Suffix {n}
 	Suggestions:	Förslag:
@@ -3942,23 +4353,30 @@ curves	Smooth	Jämna ut
 	Swaps height and width	Byter plats på höjd och bredd
 	Swash	Swash
 	Swatch color	Färgrutans färg
+	Swedish	Svenska
 	Switch between free transform and warp modes	Växla mellan fri ombildning och deformering
 	Switch Foreground and Background Colors	Växla förgrunds- och bakgrundsfärg
 	Switch Foreground and Background Colors (X)	Växla förgrunds- och bakgrundsfärg (X)
 	Switch theme	Byt tema
 	Switched to CPU rendering	Bytte till CPU-rendering
+	Symmetry Fill	Symmetrifyllning
 	Symmetry Off	Symmetri av
+	Symmetry type	Symmetrityp
 	Sync with system	Synkronisera med systemet
 	System	System
 	System Info	Systeminformation
 	System Info…	Systeminformation…
+	System temp folder: {path}	Systemets temporära mapp: {path}
 	System title bar	Systemets namnlist
+	Tab Group	Flikgrupp
+	Table Order	Tabellordning
 	Tablet	Ritplatta
 	Tablet Input	Indata från ritplatta
 	Tabular	Tabellbredd
 	Tabular Lining	Tabellsiffror, versala
 	Tabular Oldstyle	Medievalsiffror i tabellbredd
 	Take the shortcut from the other command and select it	Ta kortkommandot från det andra kommandot och markera det
+	Tamil	Tamil
 	Targa Options	Targa-alternativ
 	Target Channel 3	Välj kanal 3
 	Target Channel 4	Välj kanal 4
@@ -3976,15 +4394,20 @@ curves	Smooth	Jämna ut
 	Technique	Teknik
 	Technology Previews	Teknikförhandsgranskningar
 	Technology Previews…	Teknikförhandsgranskningar…
+	Telugu	Telugu
 cameraRaw	Temperature	Temperatur
+	Template Folder	Mallmapp
 	Temporary	Tillfällig
 	Tetrahedral	Tetraedrisk
+	Text Anti-aliasing	Kantutjämning för text
 	Text color	Textfärg
 	Text engine	Textmotor
 	Text file	Textfil
+	Text File (*.TXT)	Textfil (*.TXT)
 	Text frame	Textram
 	Text Layer	Textlager
 	Text on path	Text på bana
+	Text Orientation	Textorientering
 	Text outline	Textkontur
 	Text Position:	Textposition:
 	Text Replacement	Textersättning
@@ -3993,40 +4416,55 @@ cameraRaw	Texture	Struktur
 	Texture Coverage	Strukturtäckning
 	Texture Each Tip	Strukturera varje spets
 	Texturizer	Strukturskapare
+	Thai	Thailändska
 	Thaw Mask	Tina mask
 	The action or insertion command changed. Request Insert Menu Item again.	Åtgärden eller infogningskommandot har ändrats. Begär Infoga menyalternativ igen.
 	The actions changed. Request Record Again again.	Åtgärderna har ändrats. Begär Spela in igen på nytt.
 	The actions changed. Request Replace Actions again.	Åtgärderna har ändrats. Välj Ersätt åtgärder igen.
 	The Actions file is too large.	Åtgärdsfilen är för stor.
 	The Actions library changed. Choose the command again.	Åtgärdsbiblioteket har ändrats. Välj kommandot igen.
+	The active document changed while Check Spelling was open	Det aktiva dokumentet ändrades medan Kontrollera stavning var öppen
+	The active document changed. Return to the original document or reopen the dialog.	Det aktiva dokumentet har ändrats. Gå tillbaka till originaldokumentet eller öppna dialogrutan igen.
 	The active layer has no pixels here — turn on Sample All Layers or select a layer with pixels	Det aktiva lagret har inga pixlar här – aktivera Ta prov på alla lager eller markera ett lager med pixlar
 	The adjustment target is missing or unavailable.	Justeringsmålet saknas eller är inte tillgängligt.
 @plural	The brush group “{group}” already has {n} brush of yours.|The brush group “{group}” already has {n} brushes of yours.	Penselgruppen ”{group}” har redan {n} egen pensel.|Penselgruppen ”{group}” har redan {n} egna penslar.
+	The brush outline marks the whole area the brush covers.	Penselkonturen visar hela området som penseln täcker.
+	The brush outline marks where the brush paints at half strength.	Penselkonturen visar var penseln målar med halv styrka.
 	The canvas is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	Arbetsytan visas som sRGB. Välj en bildskärmsprofil i Redigera › Färginställningar.
 	The canvas on {display} is shown as sRGB. Choose a monitor profile in Edit › Color Settings.	Arbetsytan på {display} visas som sRGB. Välj en bildskärmsprofil i Redigera › Färginställningar.
+	The color of the line that joins a smoothed stroke to the pointer.	Färgen på linjen som förbinder ett utjämnat penseldrag med pekaren.
+	The color of the preview shown while you edit a brush.	Färgen på förhandsgranskningen som visas medan du redigerar en pensel.
+	The command "Color Balance" is not currently available.	Kommandot "Färgbalans" är inte tillgängligt just nu.
 	The command 'Select' is not currently available	Kommandot 'Markera' är inte tillgängligt just nu
 	The command permissions changed. Choose the command again.	Kommandots behörigheter har ändrats. Välj kommandot igen.
 	The command permissions changed. Request Insert Menu Item again.	Kommandobehörigheterna har ändrats. Begär Infoga menyalternativ igen.
 	The command permissions changed. Request Record Again again.	Kommandobehörigheterna har ändrats. Begär Spela in igen på nytt.
 	The current gradient (pick one in Window › Gradients)	Den aktuella gradienten (välj en i Fönster › Gradienter)
 	The current scratch directory ({path}) doesn't report its free space, so PhotoCraft can't stop before it fills up, and large files get no extra room from it without a Scratch Size Limit. This warning applies to the current configuration; changes above take effect on Apply or OK. Set a limit or use a local disk.	Den aktuella arbetsdiskkatalogen ({path}) rapporterar inte sitt lediga utrymme, så PhotoCraft kan inte stoppa innan den blir full, och stora filer får inget extra utrymme från den utan en storleksgräns för arbetsdisk. Den här varningen gäller den aktuella konfigurationen; ändringar ovan börjar gälla när du klickar på Använd eller OK. Ange en gräns eller använd en lokal disk.
+	The data set file is not valid UTF-8	Datauppsättningsfilen är inte giltig UTF-8
 	The destination document is no longer open. Choose another one.	Måldokumentet är inte längre öppet. Välj ett annat.
 	The dialog names no action	Dialogrutan anger ingen åtgärd
+	The document changed. Choose the image mode again.	Dokumentet har ändrats. Välj bildläget igen.
+	The document changed. Drag the mask again to replace it.	Dokumentet har ändrats. Dra masken igen för att ersätta den.
 	The document changed. Open Count Group Name again.	Dokumentet har ändrats. Öppna Räknegruppsnamn igen.
 	The document changed. Please choose Clear All again.	Dokumentet har ändrats. Välj Rensa alla igen.
 	The document changed. Request Record Again again.	Dokumentet har ändrats. Begär Spela in igen på nytt.
 	The document does not have an embedded colour profile. Working space: {working}.	Dokumentet har ingen inbäddad färgprofil. Arbetsfärgrymd: {working}.
 	The document has an embedded colour profile that does not match the working space.\nEmbedded: {embedded}\nWorking: {working}	Dokumentet har en inbäddad färgprofil som inte matchar arbetsfärgrymden.\nInbäddad: {embedded}\nArbetsfärgrymd: {working}
+	the document has only the Background layer	dokumentet har bara bakgrundslagret
 	The document is closed	Dokumentet är stängt
+	The document name must be text.	Dokumentnamnet måste vara text.
 	The document or active layer changed. Open Fill again.	Dokumentet eller det aktiva lagret har ändrats. Öppna Fyllning igen.
 	The document or active layer changed. Open Stroke again.	Dokumentet eller det aktiva lagret har ändrats. Öppna Linje igen.
 	The document or its notes changed. Please delete the note again.	Dokumentet eller dess anteckningar har ändrats. Radera anteckningen igen.
 	The document or selected layers changed. Choose Duplicate Layer again.	Dokumentet eller de markerade lagren har ändrats. Välj Duplicera lager igen.
 	The document or selected layers changed. Please request deletion again.	Dokumentet eller de markerade lagren har ändrats. Begär borttagningen igen.
 	The document or Smart Filter changed. Reopen its dialog.	Dokumentet eller det smarta filtret har ändrats. Öppna dialogrutan igen.
+	The document this question was about is no longer the active document, so nothing was cropped.	Dokumentet som frågan gällde är inte längre det aktiva dokumentet, så ingenting beskars.
 	The document “{name}” does not have an embedded {mode} profile.	Dokumentet ”{name}” har ingen inbäddad {mode}-profil.
 	The document “{name}” has an embedded color profile that does not match the current {mode} working space.	Dokumentet ”{name}” har en inbäddad färgprofil som inte matchar den aktuella arbetsfärgrymden för {mode}.
 	The document “{name}” may be damaged.	Dokumentet ”{name}” kan vara skadat.
+	The Eraser cannot edit this adjustment layer's content directly.	Suddgummit kan inte redigera innehållet i det här justeringslagret direkt.
 	The estimate is above 8 GiB and the available memory is unknown, so this process or browser tab may run out of memory. You can still try to open it.	Uppskattningen överstiger 8 GiB och det tillgängliga minnet är okänt, så den här processen eller webbläsarfliken kan få slut på minne. Du kan ändå försöka öppna det.
 	The fastest and the softest, with color fringing on fine detail.	Snabbast och mjukast, med färgfransar vid fina detaljer.
 	The file could not be opened.	Det gick inte att öppna filen.
@@ -4041,40 +4479,66 @@ cameraRaw	Texture	Struktur
 	The Image Processor settings file is too large.	Inställningsfilen för Bildprocessor är för stor.
 	The keyboard shortcut set was not imported: {error}	Kortkommandouppsättningen importerades inte: {error}
 	The keyboard shortcuts were not saved: {error}	Kortkommandona sparades inte: {error}
+	the layer is locked	lagret är låst
+	the layer is locked, so Content-Aware Fill cannot fill it	lagret är låst, så Innehållsbaserad fyllning kan inte fylla det
 	The layer or its mask changed. Drag the mask onto the Trash again.	Lagret eller dess mask har ändrats. Dra masken till papperskorgen igen.
+	the layer's group is locked, so Content-Aware Fill cannot add a layer to it	lagrets grupp är låst, så Innehållsbaserad fyllning kan inte lägga till ett lager i den
 	The layers need {needed} of GPU memory and may hold {budget}, so edits that redraw the whole document do it on the CPU. Click to set GPU Memory.	Lagren behöver {needed} GPU-minne men får använda {budget}, så redigeringar som ritar om hela dokumentet görs på CPU:n. Klicka för att ställa in GPU-minne.
 	The name in the save dialog was “{name}”.	Namnet i dialogrutan Spara var ”{name}”.
 	The object 'Layer "{name}"' is not currently available	Objektet 'Lager "{name}"' är inte tillgängligt just nu
 	The path was discarded	Banan kasserades
 	The path was kept as the Work Path	Banan behölls som arbetsbana
+	The picker did not return a data file.	Väljaren returnerade ingen datafil.
 	The preference could not be saved: {error}	Inställningen kunde inte sparas: {error}
 	The Record Again command changed.	Kommandot Spela in igen har ändrats.
+	The Ruler tool has been activated while this dialog is open. You may use it to measure the pixel length for use in your scale.	Linjalverktyget har aktiverats medan den här dialogrutan är öppen. Du kan använda det för att mäta pixellängden som ska användas i skalan.
+	The saved RAW color profile is unavailable. The image opened in Display P3.	Den sparade RAW-färgprofilen är inte tillgänglig. Bilden öppnades i Display P3.
+	The selected components have no width or height to resize	De markerade komponenterna har ingen bredd eller höjd att ändra storlek på
+	The selected file must be a path or file name.	Den valda filen måste vara en sökväg eller ett filnamn.
+	The selected path is not valid Unicode.	Den valda sökvägen är inte giltig Unicode.
 	The settings file name is not valid text.	Inställningsfilens namn är inte giltig text.
+	The shortcut '{letter}' is already in use by {command}.	Kortkommandot '{letter}' används redan av {command}.
+	The Spot Healing Brush Tool automatically samples pixels to correct a spot with one step. To manually set the source, use the Healing Brush Tool.	Verktyget Punktretuscheringspensel samplar automatiskt pixlar för att korrigera en fläck i ett enda steg. Om du vill ange källan manuellt använder du verktyget Retuscheringspensel.
 	The step editor could not be opened.	Stegredigeraren kunde inte öppnas.
 	The step has no command editor.	Steget har ingen kommandoredigerare.
+	The system color picker could not open, so the built-in Color Picker is shown.	Systemets färgväljare kunde inte öppnas, så den inbyggda färgväljaren visas.
+	The text layer “{name}” is hidden and cannot be searched.  Skip hidden layer and continue searching?	Textlagret ”{name}” är dolt och kan inte genomsökas.  Vill du hoppa över det dolda lagret och fortsätta söka?
+	The text layer “{name}” is locked and cannot be searched.  Skip locked layer and continue searching?	Textlagret ”{name}” är låst och kan inte genomsökas.  Vill du hoppa över det låsta lagret och fortsätta söka?
 	The transform couldn't be applied.	Ombildningen kunde inte tillämpas.
+	The Type editor could not paste	Textredigeraren kunde inte klistra in
+	The value entered is not a valid number.	Det angivna värdet är inte ett giltigt tal.
+	The video layer changed before it could be converted.	Videolagret ändrades innan det kunde konverteras.
 	Theme	Tema
+	There are no options for this HDR Toning method	Det finns inga alternativ för den här HDR-toningsmetoden
 	There are too many sets: delete one first.	Det finns för många uppsättningar: ta bort en först.
 	There is no color table to save.	Det finns ingen färgtabell att spara.
+	There is no color to sample at this point in this tile.	Det finns ingen färg att sampla vid den här punkten i den här rutan.
 	There is no crop size or ratio to save	Det finns ingen beskärningsstorlek eller proportion att spara
 	These settings aren't available in PhotoCraft yet.	De här inställningarna finns inte i PhotoCraft ännu.
 	Thin	Tunn
 fontWeight	Thin	Tunn
 	This adjustment ({key}) is kept as imported and can't be edited yet.	Den här justeringen ({key}) behålls som den importerades och kan inte redigeras ännu.
+	This command is unavailable while a Perspective Crop is pending.	Det här kommandot är inte tillgängligt medan en perspektivbeskärning pågår.
 	This custom shape can't be added to a shape layer with a path operation: choose New Layer	Den här anpassade formen kan inte läggas till i ett formlager med en banåtgärd: välj Nytt lager
+	This data set encoding is not supported yet.	Den här kodningen för datauppsättningar stöds inte än.
 	This document's layers need {needed} but may hold {budget}: whole-document redraws use the CPU	Lagren i det här dokumentet behöver {needed} men får använda {budget}: omritningar av hela dokumentet använder CPU:n
 	This document's layers: {needed} of {budget} for layers	Lagren i det här dokumentet: {needed} av {budget} för lager
 	This file does not contain Image Processor settings.	Den här filen innehåller inga inställningar för Bildprocessor.
+	This key is free, but an action can be given it too, and then the action runs instead of this command.	Den här tangenten är ledig, men den kan också tilldelas en åtgärd, och då körs åtgärden i stället för det här kommandot.
 	This layer must be rasterized before proceeding.	Det här lagret måste rasteriseras innan du fortsätter.
+	This layer uses a font that is not installed.	Det här lagret använder ett typsnitt som inte är installerat.
 	This Layer:	Det här lagret:
 	This operation will turn a live shape into a regular path. Continue?	Den här åtgärden gör om en direktform till en vanlig bana. Vill du fortsätta?
 	This redraw took {seconds} s on the CPU.	Den här omritningen tog {seconds} s på CPU:n.
 	This Reset Actions choice is unavailable.	Det här valet för Återställ åtgärder är inte tillgängligt.
+	This selection isn't available in Quick Mask mode. Leave Quick Mask first.	Den här markeringen är inte tillgänglig i snabbmaskläget. Lämna snabbmaskläget först.
 	This session: {reason}	Den här sessionen: {reason}
 	This shape can't be created	Den här formen kan inte skapas
 	This shape layer must be rasterized before proceeding. It will no longer be editable as a shape. Rasterize the shape?	Det här formlagret måste rasteriseras innan du fortsätter. Det går inte längre att redigera som form. Vill du rasterisera formen?
 	This smart object must be rasterized before proceeding. Edit Contents will no longer be available. Rasterize the smart object?	Det här smarta objektet måste rasteriseras innan du fortsätter. Innehållet går inte längre att redigera. Vill du rasterisera det smarta objektet?
 	This step plays with the remembered Content-Aware Fill settings, and their Custom sampling area isn't remembered. Fill once with Auto or Rectangular sampling in Content-Aware Fill, then play it again.	Det här steget spelas upp med de sparade inställningarna för Innehållsbaserad fyllning, och deras anpassade provtagningsområde sparas inte. Fyll en gång med provtagningen Auto eller Rektangulär i Innehållsbaserad fyllning och spela sedan upp steget igen.
+	this system has no trash	systemet har ingen papperskorg
+	This tool has no options.	Det här verktyget har inga alternativ.
 	This type layer must be rasterized before proceeding. Its text will no longer be editable. Rasterize the type?	Det här textlagret måste rasteriseras innan du fortsätter. Texten går inte längre att redigera. Vill du rasterisera texten?
 	Threshold	Tröskelvärde
 	Threshold Level	Tröskelvärdesnivå
@@ -4082,6 +4546,7 @@ fontWeight	Thin	Tunn
 	Thumbnail Contents	Miniatyrinnehåll
 	Thumbnail Size	Miniatyrstorlek
 	Thumbnail size (smallest: list)	Miniatyrstorlek (minsta: lista)
+	Thumbnails	Miniatyrer
 	TIFF	TIFF
 	TIFF Options	TIFF-alternativ
 	Tight Curl	Tät, lockig
@@ -4108,8 +4573,10 @@ cameraRaw	Tint	Färgton
 	Tiny	Mycket liten
 	Tiny Lens	Liten lins
 	Tip	Tips
+	Tip cell	Spetscell
 	Titling Alternates	Rubrikalternativ
 	To Center	Mot mitten
+	To change a shortcut: choose the set to change, or make a copy with New Set. Click the command's shortcut, press the keys, then press Accept or Enter. OK saves the set.	Så här ändrar du ett kortkommando: välj den uppsättning som ska ändras eller gör en kopia med Ny uppsättning. Klicka på kommandots kortkommando, tryck på tangenterna och tryck sedan på Acceptera eller Enter. OK sparar uppsättningen.
 	To drop files, start PhotoCraft under XWayland: `{command}`	Starta PhotoCraft under XWayland för att kunna släppa filer: `{command}`
 	To paste from other apps, start PhotoCraft under XWayland: `{command}`	Starta PhotoCraft under XWayland för att klistra in från andra appar: `{command}`
 	Toggle Character and Paragraph panels	Visa/dölj panelerna Tecken och Stycke
@@ -4120,6 +4587,7 @@ cameraRaw	Tint	Färgton
 	Toggle text orientation	Växla textorientering
 	Toggle the Brush Settings panel	Visa/dölj panelen Penselinställningar
 	Toggle the Brush Settings panel  (F5)	Visa/dölj panelen Penselinställningar  (F5)
+	Toggle the Clone Source panel	Visa/dölj panelen Klonkälla
 	Toggle visibility	Visa/dölj
 	Toggle visibility of count group	Visa/dölj räknegrupp
 	Tolerance for choosing related colors	Tolerans för val av närliggande färger
@@ -4127,8 +4595,10 @@ cameraRaw	Tint	Färgton
 	Tone Histogram	Tonhistogram
 cameraRaw	Tone Histogram	Tonhistogram
 	Tone:	Ton:
+	too large	för stor
 	Too many clone strokes: apply Vanishing Point first	För många klonpenseldrag: tillämpa Fluktpunkt först
 	Tool Options	Verktygsalternativ
+	Tool Preset Picker	Väljare för verktygsförinställningar
 	Tool Presets	Verktygsförinställningar
 	Toolbar	Verktygsfält
 	Toolbar…	Verktygsfält…
@@ -4151,6 +4621,7 @@ cameraRaw	Tone Histogram	Tonhistogram
 	Transform Selection	Ombilda markering
 	Transform Symmetry	Ombilda symmetri
 	Transformation	Ombildning
+	Transforming a video layer requires converting it to a smart object layer.	För att transformera ett videolager måste det konverteras till ett lager med smart objekt.
 	Transition	Övergång
 	Transmission Reference	Överföringsreferens
 	Transparency & Gamut	Genomskinlighet och färgomfång
@@ -4162,6 +4633,7 @@ cameraRaw	Tone Histogram	Tonhistogram
 	Transport	Transport
 	Trap	Överfyllning
 	Tree	Träd
+	Tree can't draw on this layer because the layer is locked.	Träd kan inte rita på det här lagret eftersom lagret är låst.
 	Tree…	Träd…
 	Triangle Tool	Triangelverktyg
 	Trilinear	Trilinjär
@@ -4170,6 +4642,7 @@ cameraRaw	Tone Histogram	Tonhistogram
 	Trim…	Trimma…
 	TrueType font	TrueType-typsnitt
 	Turbulent	Turbulent
+	Turkish	Turkiska
 	Turn the prompt back on with Ask On Mismatch in Edit › Color Settings.	Slå på frågan igen med Fråga vid avvikelse i Redigera › Färginställningar.
 	Twirl Clockwise	Virvel medurs
 	Twirl Counterclockwise	Virvel moturs
@@ -4184,6 +4657,7 @@ cameraRaw	Tone Histogram	Tonhistogram
 	Type units	Textenheter
 	UI font size	Teckenstorlek i gränssnittet
 	UI scale	Gränssnittsskala
+	Ukrainian	Ukrainska
 	Ultra Bold	Ultrafet
 	Ultra Light	Ultratunn
 	Unaltered	Oförändrad
@@ -4228,35 +4702,46 @@ cameraRaw	Tone Histogram	Tonhistogram
 @plural	Updated {n} linked smart object changed on disk|Updated {n} linked smart objects changed on disk	Uppdaterade {n} länkat smart objekt som ändrats på disken|Uppdaterade {n} länkade smarta objekt som ändrats på disken
 	Updates	Uppdateringar
 	Upper	Övre
+	Urdu	Urdu
 	Urgency	Prioritet
 	URLs	URL:er
 	Use	Använd
 	Use additional plugins folder	Använd ytterligare plugin-mapp
+	Use Auto-Spacing	Använd automatiskt avstånd
 	Use Classic Mode	Använd klassiskt läge
 	Use Custom Color	Använd anpassad färg
 	Use Default Masks on Fill Layers	Använd standardmasker på fyllningslager
 	Use esc to commit	Använd Esc för att verkställa
 	Use File › Open to open an image.	Öppna en bild med Arkiv › Öppna.
 	Use File › Open, or paste a copied image with {paste}.	Använd Arkiv › Öppna, eller klistra in en kopierad bild med {paste}.
+	Use Filename as Caption	Använd filnamn som bildtext
 	Use finite lengths and a positive pattern total	Använd ändliga längder och en positiv mönstersumma
+	Use First Column For Data Set Names	Använd första kolumnen för datauppsättningarnas namn
 	Use Global Light	Använd globalt ljus
 	Use gpu	Använd GPU
 	Use Legacy	Använd äldre
+	Use Legacy Channel Shortcuts	Använd äldre kanalkortkommandon
 	Use legacy free transform	Använd äldre fri ombildning
+	Use Legacy Undo Shortcuts	Använd äldre kortkommandon för Ångra
 	Use Measurement Scale	Använd måttskala
+	Use merged data to determine areas to erase	Använd sammanfogade data för att avgöra vilka områden som ska raderas
 	Use Open Documents	Använd öppna dokument
 	Use Previous Layer to Create Clipping Mask	Använd föregående lager för att skapa klippmask
+	Use previous layer to create clipping mask	Använd föregående lager för att skapa klippmask
 	Use relative positioning for reference point	Använd relativ positionering för referenspunkten
 	Use Selection In Source	Använd markering i källan
 	Use Selection In Target	Använd markering i målet
 	Use shift key for tool switch	Använd Shift för att byta verktyg
+	Use sidecars, write only on Done	Använd sidecar-filer, skriv endast vid Klart
 	Use tablet pressure	Använd tryckkänslighet på ritplattan
 	Use tablet pressure to change pen width	Använd tryckkänslighet på ritplattan för att ändra pennans bredd
 	Use the embedded profile ({profile})	Använd den inbäddade profilen ({profile})
 	Use these settings for new arrows	Använd de här inställningarna för nya pilar
+	Use transparency when blending patch	Använd genomskinlighet när lappen blandas
 	Use:	Använd:
 	Useful mixer brush combinations	Användbara kombinationer för blandningspenseln
 	Uses the foreground and background colors.	Använder förgrunds- och bakgrundsfärgerna.
+	Using the first column for data set names is not supported yet.	Det går ännu inte att använda första kolumnen för datauppsättningarnas namn.
 	Vanishing Point	Fluktpunkt
 	Vanishing Point is not active	Fluktpunkt är inte aktivt
 	Vanishing Point: click four corners to create a plane	Fluktpunkt: klicka på fyra hörn för att skapa ett plan
@@ -4286,9 +4771,11 @@ cameraRaw	Vibrance	Lyster
 	Video Frames to Layers	Videobildrutor till lager
 	Video Frames to Layers…	Videobildrutor till lager…
 	Video Layers	Videolager
+	Vietnamese	vietnamesiska
 	View menu	Menyn Visa
 	View Mode	Visningsläge
 	View Options	Visningsalternativ
+	View previous state	Visa föregående tillstånd
 	Vignette	Vinjett
 	Vignette Amount	Vinjettmängd
 	Vignette Feather	Vinjettfjädring
@@ -4347,10 +4834,14 @@ cameraRaw	Vignetting	Vinjettering
 	WebP	WebP
 	WebP (lossless)	WebP (förlustfri)
 	Weight:	Tjocklek:
+	Western	Västerländsk
 	Wet	Våt
 	Wet Edges	Våta kanter
 	Wetness	Väta
 	Wetness Jitter	Våthetsvariation
+	Whether to show inactive Artboard guides	Om inaktiva stödlinjer för ritytor ska visas
+	While smoothing makes the stroke trail behind the pointer, a line joins the stroke to the pointer.	Medan utjämningen får penseldraget att släpa efter visaren förbinder en linje penseldraget med visaren.
+	white	vit
 	White Balance: As Shot	Vitbalans: som tagen
 cameraRaw	White Balance: As Shot	Vitbalans: som tagen
 	White Clip	Vitklippning
@@ -4360,11 +4851,13 @@ cameraRaw	White Balance: As Shot	Vitbalans: som tagen
 	Whites	Vita
 cameraRaw	Whites	Vita
 	Whole Word	Hela ord
+	Whole Word Only	Endast hela ord
 	WIA Support	WIA-stöd
 	WIA Support…	WIA-stöd…
 	Wide Blurry	Bred oskarp
 	Wide Gamut RGB	Wide Gamut RGB
 	Wide Sharp	Bred skarp
+	Width (pixels)	Bredd (pixlar)
 	Wind	Vind
 	Window renderer: {renderer}	Fönsterrenderare: {renderer}
 	Windows LCD	Windows LCD
@@ -4399,6 +4892,7 @@ cameraRaw	Whites	Vita
 cameraRaw	Yellow	Gul
 	yellow	gul
 	Yellow  ·  Blue	Gul  ·  Blå
+	Yellow Filter	Gult filter
 	Yellows	Gula
 	You must save to at least one file type.	Du måste spara i minst en filtyp.
 	Your keyboard shortcut set {set} is in use here: {n} shortcuts differ from the defaults. Edit › Keyboard Shortcuts shows them; Reset All to Defaults undoes this.	Din kortkommandouppsättning {set} används här: {n} kortkommandon skiljer sig från standardvärdena. Redigera › Kortkommandon visar dem; Återställ alla till standardvärden ångrar detta.
@@ -4419,10 +4913,12 @@ navigator	Zoom	Zoom
 	Zoom with scroll wheel	Zooma med rullhjulet
 	Zoom with trackpad pinch	Zooma genom att nypa på styrplattan
 	{added}, {removed} subtracted	{added}, {removed} subtraherade
+	{char} is an invalid shortcut.  You can only use A-Z for tool shortcuts.	{char} är ett ogiltigt kortkommando.  Du kan bara använda A–Z som kortkommandon för verktyg.
 	{count} stored slices past the first {max} were ignored	{count} lagrade skivor efter de första {max} ignorerades
 	{dpi} pixels/inch	{dpi} pixlar/tum
 	{file} is not a style library (.asl)	{file} är inte ett stilbibliotek (.asl)
 	{index} of {total}	{index} av {total}
+	{key} is an invalid shortcut.  Menu commands must include Ctrl and/or an F-key in their shortcuts.	{key} är ett ogiltigt kortkommando.  Kortkommandon för menykommandon måste innehålla Ctrl och/eller en F-tangent.
 	{key} to subtract	{key} för att subtrahera
 	{key}-click to set the source	{key}-klicka för att ange källan
 	{label} is not available: {reason}	{label} är inte tillgängligt: {reason}
@@ -4432,7 +4928,14 @@ navigator	Zoom	Zoom
 	{message} into “{group}”	{message} i ”{group}”
 	{mode} Color · {bits} bit	{mode}-färg · {bits} bitar
 	{name} (Photoshop)	{name} (Photoshop)
+	{name} ({w} by {h} pixels)	{name} ({w} × {h} pixlar)
+	{name} ({w} by {h} pixels, {mode} mode)	{name} ({w} × {h} pixlar, läget {mode})
 	{name} can't keep everything in this document	{name} kan inte behålla allt i det här dokumentet
+	{name} could not be read as an ICC profile: {error}	{name} kunde inte läsas som en ICC-profil: {error}
+	{name} is not a device link profile.	{name} är inte en enhetslänkprofil.
+	{name} is not an abstract profile.	{name} är inte en abstrakt profil.
+	{name} moved to {group}, position {position}.	{name} flyttat till {group}, position {position}.
+	{name} moved to {list}, position {position}.	{name} flyttat till {list}, position {position}.
 	{name} options	Alternativ för {name}
 	{name} Properties	Egenskaper för {name}
 	{name} was changed by another app after it was opened or saved here.	{name} har ändrats av en annan app efter att den öppnades eller sparades här.
@@ -4469,6 +4972,7 @@ navigator	Zoom	Zoom
 	{w} px x {h} px ({ppi} ppi)	{w} px x {h} px ({ppi} ppi)
 	{w} {unit} x {h} {unit} ({ppi} ppi)	{w} {unit} x {h} {unit} ({ppi} ppi)
 	{zoom}%	{zoom} %
+	°	°
 	“{name}” already exists. Replace it?	”{name}” finns redan. Vill du ersätta den?
 	…and {n} more	…och {n} till
 	↑↓ navigate   {key} run   esc close	↑↓ navigera   {key} kör   esc stäng
