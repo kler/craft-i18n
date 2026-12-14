@@ -272,6 +272,7 @@ cameraRaw	Amount	Mängd
 	Animated zoom	Animerad zoom
 	Animation Options	Animeringsalternativ
 	Anisotropic	Anisotropisk
+	Another file operation is active in this folder. Try again when it finishes.	En annan filåtgärd pågår i den här mappen. Försök igen när den är klar.
 	Answer the layer warning to continue	Besvara lagervarningen för att fortsätta
 	Answer the open import question first, then import this file again.	Besvara den öppna importfrågan först och importera sedan filen igen.
 	Answer the open question first, then add the tool preset again.	Besvara den öppna frågan först och lägg sedan till verktygsförinställningen igen.
@@ -360,7 +361,9 @@ cameraRaw	Aqua	Akvamarin
 	Ask On Mismatch	Fråga vid avvikelse
 	Ask On Missing	Fråga vid saknad profil
 	Ask On Paste	Fråga vid inklistring
+	Ask When Opening	Fråga vid öppning
 	Ask When Pasting	Fråga vid inklistring
+	Ask where to export each time	Fråga var du vill exportera varje gång
 	Assign Profile	Tilldela profil
 	Assign working space	Tilldela arbetsfärgrymd
 	At	Vid
@@ -699,17 +702,22 @@ cameraRaw	Canceled {label}	{label} avbröts
 	Choose a new shortcut for this command, or leave it without one.	Välj ett nytt kortkommando för det här kommandot, eller lämna det utan.
 	Choose a remix mode	Välj ett remixläge
 	Choose a Workspace	Välj en arbetslayout
+	Choose an action to run.	Välj en åtgärd att köra.
 	Choose an object and have the adjustment applied to it	Välj ett objekt så tillämpas justeringen på det
 	Choose an object rectangle	Välj en objektrektangel
+	Choose an unused filename with Save As while the update is active.	Välj ett oanvänt filnamn med Spara som medan uppdateringen pågår.
 	Choose Folder	Välj mapp
 	Choose how the Patch tool fills a selection	Välj hur lappverktyget fyller en markering
 	Choose Import as New Group or Replace.	Välj Importera som ny grupp eller Ersätt.
 	Choose one Actions file.	Välj en åtgärdsfil.
+	Choose package destination	Välj mål för paketet
 	Choose Stack Mode:	Välj staplingsläge:
 	Choose two or more files from a set of exposures to merge and create a High Dynamic Range image.	Välj två eller fler filer från en exponeringsserie för att sammanfoga dem och skapa en HDR-bild (High Dynamic Range).
+	Choose two or more files to load into an image stack.	Välj två eller fler filer att läsa in i en bildstapel.
 	Choose two or more files to merge	Välj två eller fler filer att sammanfoga
 	Choose whether the Remove tool can use generative AI. Auto decides depending on the scene	Välj om borttagningsverktyget får använda generativ AI. Auto avgör utifrån scenen
 	Choose which layers to sample	Välj vilka lager som ska samplas
+	Choose...	Välj...
 	Chromatic Aberration	Kromatisk aberration
 	Chrome	Krom
 	CIE RGB	CIE RGB
@@ -815,6 +823,7 @@ cameraRaw	Clarity	Klarhet
 	Clouds	Moln
 	Clumped	Klumpad
 	Cmyk	CMYK
+	CMYK	CMYK
 	CMYK Sliders	CMYK-skjutreglage
 	CMYK Spectrum	CMYK-spektrum
 	Coated CMYK	Bestruket CMYK
@@ -935,6 +944,7 @@ cameraRaw	Color Priority	Färgprioritet
 	Consolidate All to Tabs	Samla alla i flikar
 	Constant	Konstant
 	Constrain proportions	Behåll proportioner
+	Constrain Within	Begränsa inom
 	Constraints	Begränsningar
 	Constraints ({n})	Begränsningar ({n})
 	Contact Sheet II	Kontaktkarta II
@@ -968,6 +978,7 @@ cameraRaw	Contrast	Kontrast
 	Control port	Kontrollport
 	Control:	Kontroll:
 	Conté Crayon	Conté-krita
+	Conversion Options	Konverteringsalternativ
 	Convert for Smart Filters	Konvertera för smarta filter
 	Convert Frames > Video Layers	Konvertera bildrutor > videolager
 	Convert Point Tool	Verktyget Konvertera punkt
@@ -988,6 +999,9 @@ cameraRaw	Contrast	Kontrast
 	Convert to Smart Object	Konvertera till smart objekt
 	Convert to srgb	Konvertera till sRGB
 	Convert to the working space ({profile})	Konvertera till arbetsfärgrymden ({profile})
+	Convert to Working CMYK	Konvertera till arbets-CMYK
+	Convert to Working Gray	Konvertera till arbetsgrå
+	Convert to Working RGB	Konvertera till arbets-RGB
 	Converted to layers. Smart filters that could not be kept were discarded: {count}	Konverterat till lager. Smarta filter som inte kunde behållas togs bort: {count}
 	Cool	Kall
 	Cooling Filter (80)	Kylfilter (80)
@@ -1022,6 +1036,7 @@ cameraRaw	Contrast	Kontrast
 	Could not complete your request because its group is locked	Det gick inte att slutföra begäran eftersom gruppen är låst
 	Could not complete your request because the tool does not work with Indexed Color images. Please convert the image to RGB or another supported mode before using.	Det gick inte att slutföra begäran eftersom verktyget inte fungerar med bilder i indexerad färg. Konvertera bilden till RGB eller ett annat läge som stöds innan du använder det.
 	Could not create a new sampler because the maximum number of samplers is {max}.	Det gick inte att skapa en ny provpunkt eftersom det maximala antalet provpunkter är {max}.
+	Could not define the custom shape because the current path is empty.	Det gick inte att definiera den anpassade formen eftersom den aktuella banan är tom.
 	Could not open	Det gick inte att öppna
 	Could not open "{name}" because PhotoCraft does not recognize this type of file.	Det gick inte att öppna "{name}" eftersom PhotoCraft inte känner igen den här filtypen.
 	Could not open the Image Processor settings file.	Det gick inte att öppna inställningsfilen för Bildprocessor.
@@ -1034,16 +1049,22 @@ cameraRaw	Contrast	Kontrast
 	Could not use Perspective Warp: the layer is empty	Det gick inte att använda Perspektivdeformering: lagret är tomt
 	Could not use Puppet Warp: no opaque pixels	Det gick inte att använda Marionettdeformering: inga ogenomskinliga pixlar
 	Could not use Puppet Warp: the layer is empty	Det gick inte att använda Marionettdeformering: lagret är tomt
+	Could not use the background eraser because it does not work with 32 bit per channel images (convert image to 8 or 16 bit per channel to edit).	Det gick inte att använda bakgrundssuddgummit eftersom det inte fungerar med bilder med 32 bitar per kanal (konvertera bilden till 8 eller 16 bitar per kanal för att redigera).
+	Could not use the background eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Det gick inte att använda bakgrundssuddgummit eftersom det inte fungerar med bilder i bitmappsläge (konvertera bilden till gråskaleläge för att redigera).
 	Could not use the brush tool because the target channel is hidden.	Det gick inte att använda penselverktyget eftersom målkanalen är dold.
 	Could not use the clone stamp tool because the area to clone has not been defined (Alt-click to define a source point).	Det gick inte att använda klonstämpelverktyget eftersom området som ska klonas inte har definierats (Alt-klicka för att definiera en källpunkt).
 	Could not use the clone stamp tool because the area to clone has not been defined (Option-click to define a source point).	Det gick inte att använda klonstämpelverktyget eftersom området som ska klonas inte har definierats (Option-klicka för att definiera en källpunkt).
 	Could not use the magic eraser because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Det gick inte att använda det magiska suddgummit eftersom det inte fungerar med bitmappsbilder (konvertera bilden till färgläget Gråskala för att redigera).
 	Could not use the magic eraser because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Det gick inte att använda det magiska suddgummit eftersom det inte fungerar med bilder i indexerad färg (konvertera bilden till färgläget RGB-färg för att redigera).
 	Could not use the move tool because the layer is locked.	Det gick inte att använda flyttverktyget eftersom lagret är låst.
+	Could not use the patch tool because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Det gick inte att använda lappverktyget eftersom det inte fungerar med bilder i indexerad färg (konvertera bilden till läget RGB-färg för att redigera).
+	Could not use the patch tool because the layer is locked.	Det gick inte att använda lappverktyget eftersom lagret är låst.
+	Could not use the patch tool because the selected area is empty.	Det gick inte att använda lappverktyget eftersom det markerade området är tomt.
+	Could not use the patch tool because the target layer is hidden.	Det gick inte att använda lappverktyget eftersom mållagret är dolt.
 	Could not use the perspective crop tool because it does not work with Bitmap images (convert image to Grayscale mode to edit).	Det gick inte att använda perspektivbeskärningsverktyget eftersom det inte fungerar med bitmappsbilder (konvertera bilden till läget Gråskala för att redigera den).
+	Could not use the perspective crop tool because the center point is not correctly placed or the corners are not properly selected.	Det gick inte att använda perspektivbeskärningsverktyget eftersom mittpunkten inte är korrekt placerad eller hörnen inte är korrekt markerade.
 	Could not use the perspective crop tool because the image contains unsupported layers types.	Det gick inte att använda perspektivbeskärningsverktyget eftersom bilden innehåller lagertyper som inte stöds.
-	Could not use the type tool because the layer is locked.	Det gick inte att använda textverktyget eftersom lagret är låst.
-	Could not use the {tool} because the target layer is a group.	Det gick inte att använda {tool} eftersom mållagret är en grupp.
+	Could not use the spot healing brush because it does not work with Indexed Color images (convert image to RGB Color mode to edit).	Det gick inte att använda punktretuscheringspenseln eftersom den inte fungerar med bilder i indexerad färg (konvertera bilden till läget RGB-färg för att redigera).
 	Could not write {name}: {error}	Det gick inte att skriva {name}: {error}
 	Couldn't find an object to select. There might not be enough edge contrast, or the object might be too small.	Det gick inte att hitta något objekt att markera. Kantkontrasten kanske inte räcker, eller så är objektet för litet.
 	Couldn't open {name}: {error}	Det gick inte att öppna {name}: {error}
@@ -1130,6 +1151,7 @@ cameraRaw	Contrast	Kontrast
 	Crop Preview	Förhandsgranskning av beskärning
 	Crop Shield color	Färg för beskärningsskydd
 	Crop the image before closing?	Vill du beskära bilden innan den stängs?
+	Crop the image?	Vill du beskära bilden?
 	Crop Tool	Beskärningsverktyg
 	Cross	Kors
 	Cross Process	Korsframkallning
@@ -1591,7 +1613,9 @@ cameraRaw	Effects	Effekter
 	Erase only contiguous pixels	Radera endast sammanhängande pixlar
 	Erase range of similar colors	Radera ett intervall av liknande färger
 	Erase to History	Radera till historik
+	Erase to History is unavailable because the canvas and history source have different sizes.	Radera till historik är inte tillgängligt eftersom arbetsytan och historikkällan har olika storlek.
 	Erase with Brush or Pencil (hold)	Radera med pensel eller blyertspenna (håll ned)
+	eraser	suddgummi
 	Error File	Felfil
 	Error Log	Fellogg
 	Errors	Fel
@@ -1626,7 +1650,9 @@ cameraRaw	Effects	Effekter
 	Export Contents	Exportera innehåll
 	Export Contents…	Exportera innehåll…
 	Export Data Sets as Files	Exportera datauppsättningar som filer
+	Export files to an assets folder next to the current document	Exportera filer till en resursmapp bredvid det aktuella dokumentet
 	Export Image	Exportera bild
+	Export Layers To Files	Exportera lager till filer
 	Export Options	Exportalternativ
 	Export Paths to File	Exportera banor till fil
 	Export Preferences	Exportera inställningar
@@ -2513,7 +2539,9 @@ cameraRaw	Lights	Ljusa
 	Load DeviceLink Profile…	Läs in enhetslänkprofil…
 	Load Files into Stack	Läs in filer i stapel
 	Load Files into Stack…	Läs in filer i stapel…
+	Load Layers	Läs in lager
 	Load path as a selection	Läs in bana som markering
+	Load Preset…	Läs in förinställning…
 	Load Selection	Läs in markering
 	Load Selection…	Läs in markering…
 	Load settings from a Camera Raw .xmp file	Läs in inställningar från en Camera Raw .xmp-fil
@@ -2645,6 +2673,7 @@ cameraRaw	Masking	Maskering
 	Match All	Matcha alla
 	Match Best Profile	Matcha bästa profil
 	Match Canvas	Anpassa till arbetsytan
+	Match Case	Matcha skiftläge
 	Match Color	Matcha färg
 	Match Color…	Matcha färg…
 	Match Location	Matcha plats
@@ -2724,6 +2753,7 @@ cameraRaw	Midtones	Mellantoner
 	Mirror	Spegla
 	Missing delete command	Borttagningskommando saknas
 	Missing glyph protection	Skydd mot saknade glyfer
+	Missing Profiles:	Profiler som saknas:
 	Missing Profiles: Ask When Opening	Saknade profiler: fråga vid öppning
 	Miter	Gering
 	Miter limit	Geringsgräns
@@ -2925,6 +2955,7 @@ layerLabel	No Color	Ingen färg
 	No Results	Inga resultat
 	No Results Found	Inga resultat hittades
 	No saved presets yet.	Inga sparade förinställningar än.
+	No Set	Ingen uppsättning
 	No settings saved: these raws can't keep a sidecar here	Inga inställningar sparades: de här raw-filerna kan inte ha någon sidecar-fil här
 	No similar fonts: the current font doesn't say what it looks like.	Inga liknande typsnitt: det aktuella typsnittet beskriver inte hur det ser ut.
 	No slices are selected. Click a slice in the preview to select it.	Inga skivor är markerade. Klicka på en skiva i förhandsgranskningen för att markera den.
@@ -3191,6 +3222,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Pen Pressure	Penntryck
 	Pen Tilt	Pennlutning
 	pen tool	pennverktyg
+	pencil	blyertspenna
 	Pencil Tool	Blyertspennverktyg
 	Pencil Width	Pennbredd
 	Pentagon	Pentagon
@@ -3218,6 +3250,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Photocopy	Fotokopia
 	PhotoCraft	PhotoCraft
 	PhotoCraft can't reach the system clipboard in this session. On Wayland, a Flatpak sandbox hides the protocol that images from other apps are read through.	PhotoCraft kommer inte åt systemets urklipp i den här sessionen. Under Wayland döljer en Flatpak-sandlåda protokollet som bilder från andra appar läses via.
+	PhotoCraft could not confirm the saved file: {error}. Use Save As to choose an unused filename.	PhotoCraft kunde inte bekräfta den sparade filen: {error}. Använd Spara som för att välja ett oanvänt filnamn.
 	PhotoCraft could not save your unsaved work for recovery after a graphics error; save it yourself.	PhotoCraft kunde inte spara ditt osparade arbete för återställning efter ett grafikfel. Spara det själv.
 	PhotoCraft Defaults	PhotoCraft-standard
 	PhotoCraft found your keyboard shortcut set {set} from another image editor on this computer: {n} of its shortcuts differ from PhotoCraft's. Import it?	PhotoCraft hittade din uppsättning kortkommandon {set} från en annan bildredigerare på den här datorn: {n} av dess kortkommandon skiljer sig från PhotoCrafts. Vill du importera den?
@@ -3258,6 +3291,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Pixel Layer	Pixellager
 	Pixel Length:	Pixellängd:
 	Pixel Replacement	Pixelersättning
+	pixels	pixlar
 	Pixels/Centimeter	Pixlar/centimeter
 	pixels/cm	pixlar/cm
 	Pixels/Inch	Pixlar/tum
@@ -3284,6 +3318,8 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Playback Options…	Uppspelningsalternativ…
 @plural	Played {n} step|Played {n} steps	Spelade upp {n} steg|Spelade upp {n} steg
 	Playhead	Spelmarkör
+	Please specify the format and location for saving each layer as a file.	Ange format och plats för att spara varje lager som en fil.
+	Please specify the format and location for saving each layer comp as a file.	Ange format och plats för att spara varje lagerkomposition som en fil.
 	Please wait…	Vänta…
 	Plug-ins	Plugins
 	Plug-ins…	Plugins…
@@ -3327,6 +3363,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Preserve Artboard	Bevara rityta
 	Preserve Details	Bevara detaljer
 	Preserve details	Bevara detaljer
+	Preserve Embedded Profiles	Behåll inbäddade profiler
 	Preserve Luminosity	Bevara luminositet
 	Preserve Transparency	Bevara genomskinlighet
 	Preset	Förinställning
@@ -3388,6 +3425,7 @@ cameraRaw	Paint Overlay	Målningsöverlägg
 	Pro Theme	Pro-tema
 	Processing…	Bearbetar…
 	Profile	Profil
+	Profile Mismatches:	Profilavvikelser:
 	Profile Mismatches: Ask When Opening	Profilavvikelser: Fråga vid öppning
 	Projection	Projektion
 	Promote	Höj nivå
@@ -3466,6 +3504,7 @@ cameraRaw	Radius	Radie
 	Raw Data	Rådata
 	RAW Defaults	Standardinställningar för RAW
 	Raw Defaults	Raw-standardvärden
+	RAW Defaults is set to ignore sidecars. Choose Open to apply your edits.	Raw-standardvärden är inställt på att ignorera sidecar-filer. Välj Öppna för att tillämpa dina redigeringar.
 	RAW Defaults…	Standardinställningar för RAW…
 	Raw Defaults…	Raw-standardvärden…
 	RAW Develop	RAW-framkallning
@@ -3725,6 +3764,7 @@ cameraRaw	Roundness	Rundhet
 	Ruler Units	Linjalenheter
 	Rulers  (⌘R)	Linjaler  (⌘R)
 	Run	Kör
+	Run Action	Kör åtgärd
 	Same as Source	Samma som källan
 	Same folder	Samma mapp
 	Sample	Sampla
@@ -3769,6 +3809,8 @@ cameraRaw	Saturation	Mättnad
 	Save Default Type Styles	Spara standardtextformat
 	Save Dialog File Format Options	Filformatalternativ i dialogrutan Spara
 	SAVE DOCUMENT PRESET	SPARA DOKUMENTFÖRINSTÄLLNING
+	Save Droplet In	Spara droplet i
+	Save droplet in (*.pcdroplet)	Spara droplet i (*.pcdroplet)
 	Save failed: {error}	Det gick inte att spara: {error}
 	Save File	Spara fil
 	Save for Web (Legacy)	Spara för webben (äldre)
@@ -3863,6 +3905,7 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Search commands, tools and panels…	Sök kommandon, verktyg och paneler…
 	Search fonts	Sök typsnitt
 	Search for tools, help, and more	Sök efter verktyg, hjälp med mera
+	Search in Application Menus	Sök i programmenyer
 	Search menus	Sök i menyer
 	Search settings…	Sök inställningar…
 	Search…	Sök…
@@ -3912,7 +3955,7 @@ cameraRaw	Save these settings as a Camera Raw .xmp file	Spara de här inställni
 	Selected Artboards	Markerade ritytor
 	Selected at launch: {backend}	Valdes vid start: {backend}
 	Selected Layer	Markerat lager
-	Selected Layer Comp Only	Endast markerad lagerkomposition
+	Selected Layer Comps Only	Endast markerade lagerkompositioner
 	Selected Slices	Markerade skivor
 	Selection Edges	Markeringskanter
 	Selection mode	Markeringsläge
@@ -4239,6 +4282,7 @@ curves	Smooth	Jämna ut
 	Space Before	Avstånd före
 	Sparkle	Gnistor
 	Specify Channels:	Ange kanaler:
+	Specify name and choose location for error log file	Ange namn och välj plats för felloggfilen
 	Spell check complete.	Stavningskontrollen är klar.
 	Spherical	Sfärisk
 	Spherize	Sfärisera
@@ -4500,6 +4544,8 @@ cameraRaw	Texture	Struktur
 	The fastest and the softest, with color fringing on fine detail.	Snabbast och mjukast, med färgfransar vid fina detaljer.
 	The file could not be opened.	Det gick inte att öppna filen.
 	The file could not be saved.	Det gick inte att spara filen.
+	The file is reserved by another editor.	Filen är reserverad av en annan redigerare.
+	The file was written. PhotoCraft could not renew its update claim: {error}	Filen skrevs. PhotoCraft kunde inte förnya sin uppdateringsreservation: {error}
 	The fill for this layer must be rasterized before proceeding. It will no longer be editable as a fill. Rasterize the fill?	Det här fyllningslagret måste rasteriseras innan du fortsätter. Fyllningsinnehållet går inte längre att redigera. Vill du rasterisera lagret?
 	The frame is locked	Ramen är låst
 	The GPU compositor is still being prepared	GPU-kompositören håller fortfarande på att förberedas
@@ -4742,9 +4788,11 @@ cameraRaw	Tone Histogram	Tonhistogram
 	Use	Använd
 	Use additional plugins folder	Använd ytterligare plugin-mapp
 	Use Auto-Spacing	Använd automatiskt avstånd
+	Use Black Point Compensation	Använd svartpunktskompensering
 	Use Classic Mode	Använd klassiskt läge
 	Use Custom Color	Använd anpassad färg
 	Use Default Masks on Fill Layers	Använd standardmasker på fyllningslager
+	Use Dither (8-bit/channel images)	Använd dithering (bilder med 8 bitar/kanal)
 	Use esc to commit	Använd Esc för att verkställa
 	Use File › Open to open an image.	Öppna en bild med Arkiv › Öppna.
 	Use File › Open, or paste a copied image with {paste}.	Använd Arkiv › Öppna, eller klistra in en kopierad bild med {paste}.
