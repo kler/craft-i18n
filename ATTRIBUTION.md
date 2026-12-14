@@ -624,3 +624,7 @@ Twelve app-specific entries are listed in `drafts/te/vectorcraft.tsv` for
 Weblate export after VectorCraft's cutover. The three shared entries
 (`Artboard`, `Artboards`, and `Export As…`) are in `locales/te/common.tsv` and
 listed in `drafts/te/common.tsv` for review in Weblate's shared component.
+
+## VectorCraft: Swedish rows kept up to date
+
+@kler adds and updates VectorCraft's `sv` rows as VectorCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
