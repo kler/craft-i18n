@@ -1495,6 +1495,7 @@ swatch	[Registration]	[Passmärke]
 	Above Text	Ovanför text
 @msg	absolute needs objects selected: ruler guides have no bounding box angle	absolute kräver markerade objekt: linjalstödlinjer har ingen vinkel för avgränsningsram
 	Absolute Position	Absolut position
+	Absolute Spacing	Absolut avstånd
 	Abutting	Angränsande
 	Accelerated	Accelererad
 	Acceleration:	Acceleration:
@@ -1672,6 +1673,7 @@ file-filter	All readable files	Alla läsbara filer
 	Allow Once	Tillåt en gång
 @msg	allowContinue must be true or false	allowContinue måste vara true eller false
 @msg	allPages takes true or false	allPages tar true eller false
+	Along Path	Längs banan
 @msg	already editing a pattern	redigerar redan ett mönster
 @msg	already editing an opacity mask	redigerar redan en opacitetsmask
 @msg	already editing another object's opacity mask	redigerar redan ett annat objekts opacitetsmask
@@ -1693,6 +1695,7 @@ swatch	Amber	Bärnsten
 	Amber to Lime	Bärnsten till lime
 	Amber Tube	Bärnstensrör
 	Ambient Light	Omgivande ljus
+	Amplitude:	Amplitud:
 @msg	an action in the action set file has more than 10,000 steps	en åtgärd i filen med åtgärdsuppsättningen har fler än 10 000 steg
 @msg	an action is already playing	en åtgärd spelas redan upp
 @msg	an action is already recording	en åtgärd spelas redan in
@@ -1900,6 +1903,7 @@ swatch	Aqua	Akvamarin
 	Area Type Options…	Alternativ för områdestext…
 	Area Type Tool	Områdestextverktyg
 @msg	area type {_1} is named twice	områdestext {_1} anges två gånger
+	Arms:	Armar:
 	Around Object	Runt objektet
 	Arrange by Column	Ordna efter kolumn
 	Arrange by Row	Ordna efter rad
@@ -2002,6 +2006,7 @@ swatch	Aqua	Akvamarin
 @msg	assignment to the import '{ident}'	tilldelning till importen '{ident}'
 	At 100% zoom, one inch of the document fills an inch of the display, or 96 screen points where the system reports no usable display size.	Vid 100 % zoom fyller en tum av dokumentet en tum av skärmen, eller 96 skärmpunkter om systemet inte anger en användbar skärmstorlek.
 	At 100% zoom, one inch of the document takes 96 screen points instead of 72.	Vid 100 % zoom tar en tum av dokumentet upp 96 skärmpunkter i stället för 72.
+	At a Variation of 0, the value does not change.	Vid en variation på 0 ändras inte värdet.
 @msg	at least one row that isn't excluded needs a weight above 0	minst en rad som inte är utesluten behöver en vikt över 0
 	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.	Minst {sent} av {total} byte hade skickats innan överföringen misslyckades; skärplottern kan ändå skära det den tog emot.
 @msg	at most {MAX_ALLOWED_COMMANDS} commands in `commandAllowlist`	högst {MAX_ALLOWED_COMMANDS} kommandon i `commandAllowlist`
@@ -2152,6 +2157,8 @@ swatch	Azure	Azurblå
 	Bas Relief	Basrelief
 	Bas Relief…	Basrelief…
 	Base Along:	Bas längs:
+	Base X:	Baspunkt X:
+	Base Y:	Baspunkt Y:
 	Based on:	Baserad på:
 @msg	basedOnUnits: unknown units `{u}`	basedOnUnits: okända enheter `{u}`
 @msg	baseFrame must be a TextFrame	baseFrame måste vara en TextFrame
@@ -2183,6 +2190,7 @@ swatch	Azure	Azurblå
 	Behind Selection	Bakom markeringen
 @msg	below and above must name a panel floating in another group	below och above måste ange en panel som flyter i en annan grupp
 	Below Object	Under objektet
+	Bending:	Böjning:
 	Bends art by dragging pins placed on it.	Böjer teckningar genom att dra i nålar som placerats på dem.
 	Bengali	Bengali
 digits	Bengali	Bengali
@@ -2207,6 +2215,7 @@ swatch	Black	Svart
 	Black and White	Svartvitt
 	Black and White Logo	Svartvit logotyp
 	Black and white stay as they are. Dark colors become shades of the stroke color and light colors become tints of it.	Svart förblir svart och vitt förblir vitt. Andra färger blir mörkare toner av konturfärgen när de är mörka och ljusare toner av den när de är ljusa.
+	Black Angle	Vinkel för svart
 	Black becomes the stroke color and white stays white. Other colors become tints of the stroke color by their lightness.	Svart blir konturfärgen och vitt förblir vitt. Andra färger blir ljusare toner av konturfärgen, och ju ljusare en färg är, desto ljusare är dess ton.
 	Black Outline	Svart kontur
 	Black Overprint	Svart övertryck
@@ -2267,6 +2276,7 @@ axis	Both	Båda
 	Bottom to Top	Nedifrån och upp
 	Bottom-Justified Tab	Bottenjusterad tabb
 	Bottom-to-Bottom Leading	Radavstånd nederkant till nederkant
+	Boundary	Gräns
 	Bounding Box	Avgränsningsram
 	Bounds	Gränser
 	Bounds (Fill Proportionally)	Gränser (fyll proportionellt)
@@ -2948,6 +2958,7 @@ file-filter	Composite fonts	Sammansatta typsnitt
 	Compression:	Komprimering:
 @msg	concat exceeds the maximum safe length	concat överskrider den största säkra längden
 	Concave	Konkav
+	Concentric	Koncentrisk
 	Concentric Dividers:	Koncentriska avdelare:
 	Concept to Vector	Koncept till vektor
 @msg	Concept to Vector jobs are not saved, so a recorded insert or cancel does not play again: generate again	Jobb för Koncept till vektor sparas inte, så en inspelad infogning eller avbrytning spelas inte upp igen: generera igen
@@ -3082,6 +3093,7 @@ swatch	Copper	Koppar
 @msg	copy needs path: the file to copy into the document's folder	copy behöver path: filen som ska kopieras till dokumentets mapp
 	Copy only fonts you own or are licensed to install.	Kopiera bara typsnitt som du äger eller har licens att installera.
 	Copy Report	Kopiera rapport
+	Copy Scale:	Skala för kopior:
 	Copy Script Console	Kopiera skriptkonsolen
 	Copy Selected	Kopiera markerade
 	Copy Selected Style	Kopiera markerad stil
@@ -3273,6 +3285,7 @@ liquify-tool	Crystallize	Kristallisera
 	Cutter:	Skärplotter:
 	Cutting Tools	Skärverktyg
 swatch	Cyan	Cyan
+	Cyan Angle	Vinkel för cyan
 	Cyan Glow	Cyansken
 swatch	Cyan Green	Cyangrön
 	Cyan Neon	Cyan neon
@@ -3353,6 +3366,7 @@ swatch	Cyan Green	Cyangrön
 	Dawn	Gryning
 @msg	DCS files can only be placed linked: use File › Place with Link on	DCS-filer kan bara placeras länkade: använd Fil › Placera med Länka aktiverat
 	De-Interlace…	Avfläta…
+	Decay:	Avtagande:
 	Decimal-Justified Tab	Decimaljusterad tabb
 	Decimal:	Decimal:
 @msg	decimals must be {_1}–{_2} (got {_3})	decimals måste vara {_1}–{_2} (fick {_3})
@@ -3496,6 +3510,7 @@ swatch	Cyan Green	Cyangrön
 	Dense Flecks	Täta fläckar
 	Dense Hatching	Tät skraffering
 	Dense Stipple	Tät prickning
+	Density:	Täthet:
 	Deny	Neka
 	Depth:	Djup:
 	Desaturate	Avmätta
@@ -3568,6 +3583,7 @@ digits	Devanagari	Devanagari
 	Discarded {} recovered document(s)	Slängde {} återställda dokument
 	Discretionary Hyphen	Mjukt bindestreck
 	Dismiss	Stäng
+	Dispersed	Utspridd
 	Display All Blacks Accurately	Visa alla svarta korrekt
 	Display All Blacks as Rich Black	Visa alla svarta som djupsvart
 	Display All Blacks as Rich Black shows pure CMYK black (black ink alone at 100%) as RGB black on the canvas; Display All Blacks Accurately converts it through the CMYK working space.	Visa alla svarta som djupsvart visar ren CMYK-svart (bara svart färg på 100 %) som RGB-svart på arbetsytan; Visa alla svarta korrekt konverterar den genom arbets-CMYK-färgrymden.
@@ -4416,7 +4432,12 @@ arrowhead	Feather	Fjäder
 	Fix All Issues	Åtgärda alla problem
 	Fix Issues	Åtgärda problem
 	Fix Selected	Åtgärda markerade
+	Fixed Count (0 = Auto):	Fast antal (0 = auto):
 	Fixed Number of Digits	Fast antal siffror
+	Fixed Rings (0 = Auto):	Fast antal ringar (0 = auto):
+	Fixed Segment Gap	Fast mellanrum mellan segment
+	Fixed Segments (0 = Auto):	Fast antal segment (0 = auto):
+	Fixed Stripes (0 = Auto):	Fast antal ränder (0 = auto):
 	Fixed Tile Count	Fast antal delsidor
 	Flag	Flagga
 	Flag Wave	Vajande flagga
@@ -4555,6 +4576,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Freeze Edge	Frost
 	Frequencies and angles are the output device's to apply.	Frekvenser och vinklar tillämpas av utenheten.
 @msg	frequency must be between 1 and 300 lines per inch	frequency måste vara mellan 1 och 300 linjer per tum
+	Frequency:	Frekvens:
 	Fresco	Fresk
 	Fresco…	Fresk…
 @msg	from and to must be finite	from och to måste vara ändliga
@@ -4918,6 +4940,8 @@ digits	Gurmukhi	Gurmukhi
 	Halftone Field	Halvtonsfält
 	Halftone Pattern…	Rastermönster…
 	Halo	Halo
+	Halton	Halton
+	Hammersley	Hammersley
 	Hand-Drawn	Handritad
 @msg	handle must be 0..3	handle måste vara 0..3
 @msg	handle must be in or out	handle måste vara in eller out
@@ -5291,6 +5315,7 @@ swatch	Indigo	Indigo
 	Inner Corner Tile	Innerhörnsruta
 	Inner Light	Inre ljus
 	Inner Radius:	Inre radie:
+	Inner Turns:	Inre varv:
 	Input Black	Svart ingång
 @msg	input contains NaN or infinite coordinates	indata innehåller NaN eller oändliga koordinater
 @msg	input path could not be closed	den inkommande banan kunde inte slutas
@@ -5300,6 +5325,7 @@ swatch	Indigo	Indigo
 @msg	inseparable: at most {KINSOKU_CATEGORY_MAX} characters in all	inseparable: högst {KINSOKU_CATEGORY_MAX} tecken totalt
 	Insert Aki Left	Infoga aki till vänster
 	Insert Aki Right	Infoga aki till höger
+	Insert at Center	Infoga i centrum
 	Insert Break Character	Infoga brytningstecken
 	Insert Character	Infoga tecken
 	Insert Concept to Vector Styles	Infoga stilar för Koncept till vektor
@@ -5916,6 +5942,7 @@ variable-kind	Linked File	Länkad fil
 	Mac	Mac
 	Machine:	Maskin:
 swatch	Magenta	Magenta
+	Magenta Angle	Vinkel för magenta
 	Magenta Glow	Magentasken
 	Magenta Laser	Magenta laser
 	Magenta to Orange	Magenta till orange
@@ -5956,6 +5983,7 @@ swatch	Magenta	Magenta
 	Make Sides Equal	Gör sidorna lika
 	Make Slice	Skapa skiva
 	Make Smooth	Gör mjuk
+	Make Template Repeater	Skapa mallupprepning
 	Make Text Dynamic	Gör text dynamisk
 	Make Text Wrap	Skapa textombrytning
 	Make the bleed values differ	Tillåt olika utfallsvärden
@@ -6036,6 +6064,7 @@ digits	Malayalam	Malayalam
 	Maximum Bridge Spacing	Maximalt bryggavstånd
 	Maximum Editability	Maximal redigerbarhet
 	Maximum must be more than Minimum.	Maximum måste vara större än minimum.
+	Maximum Tile Size:	Största rutstorlek:
 	Maximum:	Maximum:
 	Measure & Inspect	Mät och granska
 	Measure & Inspect Tool	Mät och granska-verktyget
@@ -6100,6 +6129,8 @@ liquify-kind	meshes	nät
 	Minimum Dot	Minsta punkt
 	Minimum must not exceed Desired, nor Desired Maximum.	Minimum får inte överstiga Önskat, och Önskat inte Maximum.
 	Minimum PPI:	Minsta PPI:
+	Minimum Separation:	Minsta avstånd:
+	Minimum Tile Size:	Minsta rutstorlek:
 	Minimum:	Minimum:
 @msg	minPpi must be from 1 to 9600	minPpi måste vara från 1 till 9600
 	Mint Halo	Mintgloria
@@ -6920,6 +6951,7 @@ liquify-kind	meshes	nät
 @msg	node {_1} is not text	nod {_1} är inte text
 @msg	node {_1} is not type	nod {_1} är inte text
 @msg	node {_1} is on a locked artboard	nod {_1} ligger på en låst rityta
+	Nodes and Segment Centers	Noder och segmentens mittpunkter
 @msg	Non-finite dimension	Måttet är inte ett ändligt tal
 	Nonbreaking Hyphen	Hårt bindestreck
 	None (/)	Ingen (/)
@@ -7193,6 +7225,7 @@ digits	Odia	Oriya
 @msg	Offset Path: {e}	Förskjut bana: {e}
 	Offset Path…	Förskjut bana…
 	Offset Rings	Förskjutna ringar
+	Offset Spiral	Förskjuten spiral
 	Offset X	Förskjutning X
 	Ogee	Karnis
 @msg	OK was not filed	OK har inte registrerats
@@ -7622,6 +7655,7 @@ imageTrace	Outline	Kontur
 @msg	path is empty	path är tom
 	Path Length	Banlängd
 @msg	path must be a list of child indices	path måste vara en lista med underordnade index
+	Path Nodes	Banans noder
 	Path Only	Endast bana
 	Path Precision Tools	Precisionsverktyg för banor
 	Pathfinder	Banfinnare
@@ -7891,6 +7925,7 @@ anchor	Points:	Punkter:
 	Polygon Properties:	Polygonegenskaper:
 	Polygonal Lasso	Polygonlasso
 	Polygonal Lasso Tool	Polygonlassoverktyg
+	Polygonal Spiral	Polygonal spiral
 	Pooling Wash	Lavering med kant
 	Portrait (flipped)	Stående (vänd)
 @msg	position must be normal, superscript or subscript	position måste vara normal, superscript eller subscript
@@ -8057,6 +8092,7 @@ file-filter	Print presets	Utskriftsförinställningar
 	Proportional Metrics	Proportionella mått
 	Proportional Oldstyle	Proportionella medievalsiffror
 	Proportional Resizing	Proportionell storleksändring
+	Proportional Scaling	Proportionell skalning
 	Protanopia	Protanopi
 	Protect Corners	Skydda hörn
 	Proximity Guides	Närhetsstödlinjer
@@ -8113,6 +8149,7 @@ gradient-kind	Radial	Radiell
 	Radial Repeat	Radiell upprepning
 swatch	Radial White, Black	Radiell vit, svart
 	Radiating Lenses	Strålande linser
+	Radius (0 = Auto):	Radie (0 = auto):
 	Radius 1	Radie 1
 	Radius 2	Radie 2
 	Radius1	Radie1
@@ -8121,6 +8158,8 @@ swatch	Radial White, Black	Radiell vit, svart
 	Rainbow	Regnbåge
 	Ramp:	Styrka:
 @msg	Ran {name}	Körde {name}
+	Random Seed:	Slumpmässigt startvärde:
+	Randomize	Slumpa
 	Randomize Colors	Slumpa färger
 	Randomize Fill Colors	Slumpa fyllnadsfärger
 	Randomize Fill Colors…	Slumpa fyllnadsfärger…
@@ -8238,6 +8277,7 @@ swatch	Radial White, Black	Radiell vit, svart
 	Rectangular Grid	Rektangulärt rutnät
 	Rectangular Grid Tool	Verktyg för rektangulärt rutnät
 	Rectangular Grid Tool Options	Alternativ för verktyget för rektangulärt rutnät
+	Recursion Tiles	Rekursiva rutor
 swatch	Red	Röd
 	Red Glow	Rött sken
 	Red to Amber	Röd till bärnsten
@@ -8612,6 +8652,7 @@ liquify-kind	repeats	upprepningar
 	Reverse Spine	Vänd ryggrad
 	Reverse Traps	Omvända överfyllningar
 	Reverse Triangle	Omvänd triangel
+	Reversed	Omvänd
 	Revert to the saved version of “{name}”?	Vill du återgå till den sparade versionen av ”{name}”?
 	Review the updated preview before printing.	Granska den uppdaterade förhandsgranskningen före utskrift.
 	Revoke	Återkalla
@@ -8660,7 +8701,10 @@ liquify-kind	repeats	upprepningar
 	Right-Justified Tab	Högerjusterad tabb
 	Right-to-Left Paragraph Direction	Styckeriktning höger till vänster
 	Ring	Ring
+	Ring Shift:	Ringförskjutning:
+	Ring Spacing:	Ringavstånd:
 	Rings	Ringar
+	Rings (0 = Auto):	Ringar (0 = auto):
 	Ripple Lines	Krusningslinjer
 	Ripple Magnitude	Krusningsstyrka
 	Ripple Size	Krusningsstorlek
@@ -8685,6 +8729,7 @@ swatch	Rose	Rosa
 	Rotate 90° CW	Rotera 90° medurs
 	Rotate Bounding Box	Rotera avgränsningsram
 	Rotate Bounding Box…	Rotera avgränsningsram…
+	Rotate by Path	Rotera efter banan
 	Rotate by Tone	Rotera efter ton
 	Rotate Tool	Rotationsverktyg
 	Rotate View	Rotera vyn
@@ -8761,6 +8806,7 @@ swatch	Rust	Rost
 	Sample	Sampla
 	Sample Color	Ta färgprov
 	Sample Color from Screen	Hämta färg från skärmen
+	Sample Colors	Sampla färger
 	Sample Key Color from Brush Preview	Sampla nyckelfärg från förhandsgranskning av pensel
 	Sample Text:	Exempeltext:
 @msg	sampled text would exceed the canvas (coordinates out of range)	den samplade texten skulle hamna utanför arbetsytan (koordinater utanför intervallet)
@@ -8966,6 +9012,7 @@ swatch	Sand	Sand
 	Scale: Maximum	Skala: maximum
 	Scale: Mode	Skala: läge
 @msg	scale: width ({_1}%) and height ({_2}%) must be equal while scale.linked is on	scale: bredd ({_1} %) och höjd ({_2} %) måste vara lika när scale.linked är på
+	Scaled Path	Skalad bana
 @msg	scaleTypeValue must be {range} with ExportForScreensScaleType.{how}	scaleTypeValue måste vara {range} med ExportForScreensScaleType.{how}
 @msg	scaleX and scaleY must not be 0	scaleX och scaleY får inte vara 0
 @msg	scaleX and scaleY must not be 0 and at most 100000 percent	scaleX och scaleY får inte vara 0 och får vara högst 100 000 procent
@@ -8983,6 +9030,7 @@ liquify-tool	Scallop	Bågkant
 	Scatter Graph Tool	Verktyg för punktdiagram
 	Scatter Shapes	Spridningsformer
 	Scatter:	Spridning:
+	Scattered	Spridd
 @msg	scheme tint needs a `swatch`: a global or spot color swatch	schemat tint kräver en `swatch`: en global färgruta eller en dekorfärgsruta
 	Scissors	Sax
 	Scissors Tool	Saxverktyg
@@ -9476,6 +9524,7 @@ antiAlias	Sharp	Skarp
 	Show and separate through the working CMYK space, as in older documents.	Visa och separera via arbets-CMYK-rymden, som i äldre dokument.
 	Show Artboards	Visa ritytor
 	Show axis	Visa axel
+	Show Black	Visa svart
 	Show Bounding Box	Visa avgränsningsram
 	Show Bounding Box While Moving and Drawing	Visa avgränsningsram vid flyttning och ritning
 	Show brightness and hue on wheel	Visa ljusstyrka och nyans på hjulet
@@ -9493,6 +9542,7 @@ antiAlias	Sharp	Skarp
 	Show Corner Widget	Visa hörnwidget
 	Show Cross Hairs	Visa hårkors
 	Show Curvature Comb	Visa krökningskam
+	Show Cyan	Visa cyan
 	Show DCS Transparency Interactions	Visa DCS-genomskinlighetsinteraktioner
 	Show Diameter	Visa diameter
 	Show Document Colors	Visa dokumentfärger
@@ -9527,6 +9577,7 @@ antiAlias	Sharp	Skarp
 	Show Link Info	Visa länkinfo
 	Show List View	Visa listvy
 	Show Live Paint Gaps	Visa mellanrum i direktmålning
+	Show Magenta	Visa magenta
 	Show Message	Visa meddelande
 	Show Missing	Visa saknade
 	Show Missing Links	Visa saknade länkar
@@ -9585,6 +9636,7 @@ antiAlias	Sharp	Skarp
 	Show Vivid/Muted	Visa livfull/dämpad
 	Show Warm/Cool	Visa varm/kall
 	Show where this tool is	Visa var det här verktyget finns
+	Show Yellow	Visa gul
 	Show {kind} Brushes	Visa {kind}-penslar
 	Show/hide plate (Alt-click: only this plate)	Visa/dölj plåt (Alt-klick: endast den här plåten)
 	Show/hide plate (Alt-click: only this plate; Alt-click again: all plates)	Visa/dölj plåt (Alt-klick: endast den här plåten; Alt-klick igen: alla plåtar)
@@ -9635,6 +9687,7 @@ antiAlias	Sharp	Skarp
 @msg	side is left or right, not `{v}`	side är left eller right, inte `{v}`
 	Side Length	Sidlängd
 	Side Length:	Sidlängd:
+	Side Shape:	Sidoform:
 	Side Tile	Sidoruta
 	Sides	Sidor
 	Silhouettes	Silhuetter
@@ -9859,6 +9912,7 @@ effect	Soft	Mjuk
 	Spike	Spets
 	Spin	Snurra
 	Spin:	Rotera:
+	Spinning:	Snurrning:
 	Spiral	Spiral
 	Spiral Copies	Spiralkopior
 	Spiral Tool	Spiralverktyg
@@ -10001,6 +10055,7 @@ effect	Soft	Mjuk
 	Stretch Curve	Sträck kurvan
 	Stretch to fit	Sträck för att passa
 	Stretch to Fit Stroke Length	Sträck för att passa konturlängden
+	Stretch:	Sträck:
 	String not closed	Strängen är inte avslutad
 @msg	String.prototype.toString was called on a value that is not a string	String.prototype.toString anropades på ett värde som inte är en sträng
 @msg	String.prototype[Symbol.iterator] was called on null or undefined	String.prototype[Symbol.iterator] anropades på null eller undefined
@@ -10062,6 +10117,7 @@ effect	Soft	Mjuk
 	Suggestions:	Förslag:
 	Sumi-e…	Sumi-e…
 	Sun	Sol
+	Sunflower	Solros
 	Sunflower Sheet	Solrosark
 	Sunset	Solnedgång
 swatch	Sunset	Solnedgång
@@ -10111,6 +10167,7 @@ file-filter	Swatch libraries	Färgrutebibliotek
 	Swatch:	Färgruta:
 @msg	swatchConflict must be "merge" or "add", not {v}	swatchConflict måste vara "merge" eller "add", inte {v}
 	Swedish	Svenska
+	Swirling Lines	Virvlande linjer
 @msg	switch back to the document where this style was opened	växla tillbaka till dokumentet där stilen öppnades
 	Switch back to the document where you clicked to draw the shape	Växla tillbaka till dokumentet där du klickade för att rita formen
 	Switch Orientation	Byt orientering
@@ -11643,6 +11700,7 @@ liquify-tool	Twirl	Virvel
 	Twirl Rate	Virvelhastighet
 	Twirl Rate:	Virvelhastighet:
 	Twirl Tool	Virvelverktyg
+	Twirl:	Virvel:
 	Twisted	Vriden
 	Twists the outlines of paths into swirls.	Vrider banornas konturer till virvlar.
 	Twist…	Vridning…
@@ -11979,6 +12037,7 @@ variable-kind	Unknown	Okänd
 	Use Profile Defaults	Använd profilens standardvärden
 	Use Ratio	Använd förhållande
 	Use Registration Point for Symbol	Använd registreringspunkt för symbol
+	Use Selected Template Group	Använd markerad mallgrupp
 	Use Square for Previews	Använd kvadrat för förhandsgranskningar
 	Use System Defaults for Edit Original	Använd systemets standardinställningar för Redigera original
 	Use Text for Previews	Använd text för förhandsgranskningar
@@ -12216,6 +12275,7 @@ liquify-tool	Warp	Förvräng
 	Watercolor	Akvarell
 	Watercolor…	Akvarell…
 	Wave	Våg
+	Waves	Vågor
 	Wavy Edge	Vågig kant
 	Wax Crayon	Vaxkrita
 	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).	Minsta kontrast enligt WCAG 2.2: normal text AA 4.5:1 (1.4.3) och AAA 7:1 (1.4.6), stor text AA 3:1 och AAA 4.5:1, grafik och kontroller AA 3:1 (1.4.11).
@@ -12354,6 +12414,7 @@ axis	Y Axis	Y-axel
 	YakumonoZenkaku	YakumonoZenkaku
 	Yards	Yard
 swatch	Yellow	Gul
+	Yellow Angle	Vinkel för gul
 	Yellow Glow	Gult sken
 swatch	Yellow Green	Gulgrön
 	Yellow to Green	Gul till grön
@@ -12368,6 +12429,7 @@ swatch	Yellow Green	Gulgrön
 	Zig Zag Edge	Sicksackkant
 	Zig Zag…	Sicksack…
 	Zigzag	Sicksack
+	ZigZag	Sicksack
 @msg	zipped 1-bit PSD image data with prediction can't be read	zippad 1-bitars PSD-bilddata med prediktion kan inte läsas
 @msg	zipped 32-bit PSD image data with prediction can't be read	zippad 32-bitars PSD-bilddata med prediktion kan inte läsas
 @msg	zone is tab, center, left, right, top, bottom, above or below, not `{other}`	zone ska vara tab, center, left, right, top, bottom, above eller below, inte `{other}`
