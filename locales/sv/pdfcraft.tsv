@@ -37,10 +37,14 @@
 	1 page	1 sida
 	1 page selected	1 sida markerad
 	1 page selected.	1 sida markerad.
+	100% (opaque)	100 % (ogenomskinlig)
 	180 degrees	180 grader
+	25%	25 %
 	3D model	3D-modell
 	4 x 6 in label (101.6 x 152.4 mm)	Etikett 4 x 6 tum (101,6 x 152,4 mm)
 	45°	45°
+	50%	50 %
+	75%	75 %
 	9 digit, A letter, O letter or digit, X any character	9 siffra, A bokstav, O bokstav eller siffra, X valfritt tecken
 	; 1 page already had text	; 1 sida hade redan text
 	; cancelled — {n} files were not run	; avbröts — {n} filer kördes inte
@@ -84,6 +88,8 @@
 	A run numbers at most {n} files.	En körning numrerar högst {n} filer.
 	A script	Ett skript
 	A script edited here can be at most 256 KiB long; that change wasn't made.	Ett skript som redigeras här får vara högst 256 KiB; ändringen gjordes inte.
+	A script in this document failed.	Ett skript i det här dokumentet misslyckades.
+	A script in this document failed: {error}	Ett skript i det här dokumentet misslyckades: {error}
 	A script in this form failed.	Ett skript i det här formuläret misslyckades.
 	A script in this form failed: {error}	Ett skript i det här formuläret misslyckades: {error}
 	A selected field has no widget on any page, so the fields can't be edited together.	Ett markerat fält har ingen widget på någon sida, så fälten kan inte redigeras tillsammans.
@@ -308,6 +314,7 @@ calendar date	April	april
 	Are you Sure you want to delete this page?	Vill du verkligen ta bort den här sidan?
 	Area	Area
 	Arrange image	Ordna bild
+	Artwork	Bildmaterial
 	Ask about this document	Fråga om det här dokumentet
 	Asks GitHub for the latest release. Nothing is downloaded or installed automatically.	Frågar GitHub efter den senaste utgåvan. Inget hämtas eller installeras automatiskt.
 	Associated with content	Kopplad till innehåll
@@ -1277,9 +1284,13 @@ key	Home	Home
 	Identity	Identitet
 	Image (PNG)	Bild (PNG)
 	Image field	Bildfält
+	Image flipped horizontally	Bilden har vänts horisontellt
+	Image flipped vertically	Bilden har vänts vertikalt
 	Image optimization	Bildoptimering
 	Image pasted	Bild inklistrad
 	Image resolution	Bildupplösning
+	Image rotated clockwise	Bilden har roterats medurs
+	Image rotated counterclockwise	Bilden har roterats moturs
 	Image-only PDF	PDF med endast bilder
 	Images and text	Bilder och text
 	Images and text (converted to PDF)	Bilder och text (konverteras till PDF)
@@ -1351,6 +1362,7 @@ certificate	Issuer	Utfärdare
 	Item List	Objektlista
 	Item:	Objekt:
 	Items marked Ready work today.	Objekt markerade Klar fungerar i dag.
+	Items marked {chip} are not available yet.	Objekt markerade med {chip} är inte tillgängliga än.
 	its alternate text is inside another element's and will never be read	dess alternativtext ligger inuti ett annat elements och kommer aldrig att läsas upp
 	Its script also reads fields whose names it builds as it runs, so those reads can't be checked.	Dess skript läser även fält vars namn det bygger upp medan det körs, så de läsningarna kan inte kontrolleras.
 	Its security settings don't allow copying pages	Dess säkerhetsinställningar tillåter inte kopiering av sidor
@@ -1454,6 +1466,7 @@ certificate	Key usage	Nyckelanvändning
 	Location	Plats
 	Location: 	Location: 
 	Lock and save	Lås och spara
+	Lock aspect ratio	Lås proportioner
 	Lock comment	Lås kommentar
 	Lock into the page when saving	Lås fast i sidan när du sparar
 	Lock now	Lås nu
@@ -1640,6 +1653,7 @@ calendar weekday	Mo	må
 	No matches to replace	Inga träffar att ersätta
 	No matching tools	Inga matchande verktyg
 	No model credits were built into this copy.	Inga krediter för modeller har byggts in i den här kopian.
+	No next view	Ingen nästa vy
 	No openly licensed document fonts found. Load a font file.	Inga öppet licensierade typsnitt hittades i dokumentet. Läs in en typsnittsfil.
 	No order can fix a loop. Change one of the formulas.	Ingen ordning kan lösa upp en slinga. Ändra någon av formlerna.
 	no output folder was chosen	ingen utdatamapp valdes
@@ -1651,6 +1665,7 @@ calendar weekday	Mo	må
 	No PDFs, images or text files found in {folder}	Inga PDF-filer, bilder eller textfiler hittades i {folder}
 	No photo chosen	Inget foto valt
 	No preview	Ingen förhandsvisning
+	No previous view	Ingen föregående vy
 	No printers were found. Check that the printer is installed and the print spooler is running, then open Print again.	Inga skrivare hittades. Kontrollera att skrivaren är installerad och att utskriftskön körs, och öppna Skriv ut igen.
 	No problems found: the document conforms to {level}.	Inga problem hittades: dokumentet överensstämmer med {level}.
 	No recent files	Inga senaste filer
@@ -1661,6 +1676,7 @@ calendar weekday	Mo	må
 	No status has been set.	Ingen status har angetts.
 	no such document	inget sådant dokument
 	no summary	ingen sammanfattning
+	No tagged figures were found in the first {n} tags. This document has more tags than PdfCraft reads, so later figures are not listed.	Inga taggade figurer hittades bland de första {n} taggarna. Det här dokumentet har fler taggar än PdfCraft läser, så senare figurer visas inte.
 	No tools match your search.	Inga verktyg matchar sökningen.
 	No unlinked web addresses were found in the text	Inga olänkade webbadresser hittades i texten
 	No untagged content was found.	Inget otaggat innehåll hittades.
@@ -2277,6 +2293,7 @@ calendar weekday	Sa	lö
 	Save file	Spara fil
 	Save image	Spara bild
 	Save Image As…	Spara bild som…
+	Save image as…	Spara bild som…
 	Save or revert changes before selecting another tag.	Spara eller återställ ändringarna innan du markerar en annan tagg.
 	Save over the changed file?	Spara över den ändrade filen?
 	Save pages	Spara sidor
@@ -2331,6 +2348,7 @@ calendar weekday	Sa	lö
 	Security settings must allow assistive technology to read the content ("Enable text access for screen reader devices"). Change the document's security to allow it.	Säkerhetsinställningarna måste tillåta hjälpmedelsteknik att läsa innehållet ("Aktivera textåtkomst för skärmläsningsenheter"). Ändra dokumentets säkerhet så att det tillåts.
 	Security will be removed when you save	Säkerheten tas bort när du sparar
 	Select (V)	Markera (V)
+	Select a comment to copy	Markera en kommentar att kopiera
 	Select a file first	Välj en fil först
 	Select a file for the stamp	Välj en fil för stämpeln
 	Select a password-protected file first	Välj en lösenordsskyddad fil först
@@ -2340,6 +2358,7 @@ calendar weekday	Sa	lö
 	Select All	Markera alla
 	Select all	Markera allt
 	Select all pages (Organize)	Markera alla sidor (Organisera)
+	Select an image to see its properties.	Markera en bild för att se dess egenskaper.
 	Select at most 1000 objects at a time.	Markera högst 1000 objekt åt gången.
 	Select data files to merge	Välj datafiler att sammanfoga
 	Select files to compare	Välj filer att jämföra
@@ -2723,6 +2742,7 @@ calendar weekday	Th	to
 	The newest {n} of {total} PDFs	De {n} nyaste av {total} PDF-filer
 	The number of digits must be from 1 to 12.	Antalet siffror måste vara mellan 1 och 12.
 	the numbers run out at {name}	numren tar slut vid {name}
+	The opacity of this image can't be read.	Det går inte att läsa bildens opacitet.
 	The operation failed.	Åtgärden misslyckades.
 	The order saved in the PDF needs tidying	Ordningen som sparats i PDF:en behöver städas
 	The output folder already holds files of these names; nothing was written: {list}	Utdatamappen innehåller redan filer med de här namnen; ingenting skrevs: {list}
@@ -2795,6 +2815,8 @@ calendar weekday	Th	to
 	the tesseract program was not found (install it, or add it to the PATH)	programmet tesseract hittades inte (installera det eller lägg till det i PATH)
 	The tesseract program, run as an external process	Programmet tesseract, kört som en extern process
 	The text is the same	Texten är identisk
+	The text is too small to draw as subscript.	Texten är för liten för att ritas som nedsänkt.
+	The text is too small to draw as superscript.	Texten är för liten för att ritas som upphöjd.
 	the text recognition models are not installed (reinstall PdfCraft, or set PDFCRAFT_MODELS to the folder that holds them)	textigenkänningsmodellerna är inte installerade (installera om PdfCraft eller ställ in PDFCRAFT_MODELS på mappen som innehåller dem)
 	The timestamp authority's certificate is not issued for time stamping.	Tidsstämplingstjänstens certifikat är inte utfärdat för tidsstämpling.
 	The timestamp authority's certificate was not valid at the time of timestamping.	Tidsstämpelutfärdarens certifikat var inte giltigt när tidsstämpeln skapades.
@@ -2843,10 +2865,14 @@ calendar weekday	Th	to
 	This document asks to open in Full Screen mode: the page fills the screen and nothing else shows. Press Esc at any time to leave it.	Det här dokumentet vill öppnas i helskärmsläge: sidan fyller skärmen och inget annat visas. Tryck Esc när som helst för att lämna det.
 	This document can't be checked: it couldn't be read for editing	Det här dokumentet kan inte kontrolleras: det kunde inte läsas in för redigering
 	This document contains {n} interactive form fields.	Det här dokumentet innehåller {n} interaktiva formulärfält.
+	This document has more than {n} tags, the most PdfCraft reads. Figures in later tags are not listed.	Det här dokumentet har fler än {n} taggar, det högsta antal PdfCraft läser. Figurer i senare taggar visas inte.
+	This document has more than {n} tags, the most PdfCraft reads. Later tags are not listed.	Det här dokumentet har fler än {n} taggar, det högsta antal PdfCraft läser. Senare taggar visas inte.
 	This document has no attachments.	Det här dokumentet har inga bilagor.
+	This document has no comments to export	Det här dokumentet har inga kommentarer att exportera
 	This document has no comments to flatten	Det här dokumentet har inga kommentarer att platta till
 	This document has no document-level scripts.	Det här dokumentet har inga skript på dokumentnivå.
 	This document has no editable structure tags.	Det här dokumentet har inga redigerbara strukturtaggar.
+	This document has no form fields to export	Det här dokumentet har inga formulärfält att exportera
 	This document has no form fields to flatten	Det här dokumentet har inga formulärfält att platta till
 	This document has no form fields you can fill in	Det här dokumentet har inga formulärfält som du kan fylla i
 	This document has no form fields.	Det här dokumentet har inga formulärfält.
@@ -2873,6 +2899,7 @@ calendar weekday	Th	to
 	This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Det här fältets typsnitt kan inte rita ”{c}” ({code}), så PdfCraft visar ? i stället. Värdet sparas, och andra PDF-läsare ritar om fältet från det.
 	This file changed on disk. Reload it to see the new version; your unsaved changes will be lost.	Den här filen har ändrats på disken. Läs in den igen för att se den nya versionen; dina osparade ändringar går förlorade.
 	This file changed on disk. Reload shows the new version and drops your unsaved changes; Save replaces it with this version.	Den här filen har ändrats på disken. Läs om visar den nya versionen och slänger dina osparade ändringar; Spara ersätter den med den här versionen.
+	This file is a temporary copy of an email attachment and could be lost. Choose where to save it.	Den här filen är en tillfällig kopia av en bilaga i ett e-postmeddelande och kan gå förlorad. Välj var du vill spara den.
 	This file is already as small as it can be made ({size}). No copy was saved.	Den här filen är redan så liten den kan göras ({size}). Ingen kopia sparades.
 	this file isn't XFDF, FDF, XML or text form data	den här filen är inte formulärdata i XFDF-, FDF-, XML- eller textformat
 	This file was damaged and has been repaired. Saving keeps the repaired version.	Den här filen var skadad och har reparerats. Om du sparar behålls den reparerade versionen.
@@ -3125,6 +3152,7 @@ calendar weekday	We	on
 	{font}, {size} pt	{font}, {size} pt
 	{kind} field	Fält av typen {kind}
 	{kind} Properties	{kind}-egenskaper
+	{kind} {n}	{kind} {n}
 	{kind} · page {p}	{kind} · sida {p}
 	{kind} — click to show it on the page	{kind} — klicka för att visa den på sidan
 	{k} of {n}	{k} av {n}
@@ -3202,6 +3230,7 @@ calendar weekday	We	on
 	{n} word(s) to review	{n} ord att granska
 	{n} {kind}	{n} {kind}
 	{page} is not a page number or label	{page} är inte ett sidnummer eller en sidetikett
+	{ppi} ppi	{ppi} ppi
 	{rule} - {status}	{rule} - {status}
 	{s} action	{s}-åtgärd
 	{ty} element on page {p}: {what}	{ty}-element på sidan {p}: {what}
