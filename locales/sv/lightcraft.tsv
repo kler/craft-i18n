@@ -35,6 +35,7 @@
 	 — kept but not applied: {}	 — behålls men tillämpas inte: {}
 	 — left out, as a keyword list can't hold them: {names}	 — utelämnade, eftersom en nyckelordslista inte kan innehålla dem: {names}
 	 — not carried over: {}{}	 — fördes inte över: {}{}
+	 — {n} profile{}: {note}	 — {n} profil{}: {note}
 	"24.0-70.0 mm f/2.8". Those cameras don't write a lens name, so the lens field was empty and you couldn't filter or	"24.0-70.0 mm f/2.8". De kamerorna skriver inget objektivnamn, så objektivfältet var tomt och du kunde inte filtrera eller
 	"Albums" header takes it back to the top level; Esc cancels; holding a dragged album or photos near the top or bottom edge of the sidebar scrolls it). Drop on the top or bottom half of another album,	Rubriken "Album" tar den tillbaka till översta nivån; Esc avbryter; håller du ett draget album eller foton nära sidofältets över- eller nederkant rullas det). Släpp på övre eller nedre halvan av ett annat album,
 	"Canon CRX adaptive QP value 172" or "175". They now decode from the sensor data. Photos imported before this	"Canon CRX adaptive QP value 172" eller "175". Nu avkodas de från sensordata. Foton som importerats före denna
@@ -196,6 +197,7 @@
 	A negative conversion or roll measurement is already running	En negativkonvertering eller mätning av en rulle pågår redan
 	A one-time download of about	En engångsnedladdning på cirka
 	A pen's pressure sets the size and flow of the brush	Pennans tryck styr penselns storlek och flöde
+	A photo is already being copied.	Ett foto kopieras redan.
 	a photo stop matching the view keeps it in the view: a keyword given in a smart album of photos without keywords,	får ett foto att sluta matcha vyn behåller det i vyn: ett nyckelord som ges i ett smart album med foton utan nyckelord,
 	A photo that has no folder on disk (a demo photo, or one in the web version's browser storage) or whose folder	Ett foto som inte har någon mapp på disken (ett demofoto, eller ett i webbversionens webbläsarlagring) eller vars mapp
 	A photo that runs into a bug in LightCraft while it renders (in a raw decoder or the editing pipeline) now fails	Ett foto som stöter på en bugg i LightCraft medan det renderas (i en raw-avkodare eller i redigeringskedjan) misslyckas nu
@@ -206,6 +208,7 @@
 	A preset that couldn't be saved is no longer lost silently	En förinställning som inte kunde sparas går inte längre förlorad i tysthet
 	A preset whose lens-profile switch is off no longer turns off the lens corrections built into a DNG (iPhone ProRAW	En förinställning vars reglage för objektivprofil är av stänger inte längre av objektivkorrigeringarna som är inbyggda i en DNG (iPhone ProRAW
 	A raw file whose black level is stored as "not a number" (or infinity), or a floating-point DNG with such	En raw-fil vars svartnivå lagrats som "inte ett tal" (eller oändlighet), eller en flyttals-DNG med sådana
+	A raw file? Name the camera model, and share the file through a link (Google Drive, Dropbox…).	En raw-fil? Ange kameramodellen och dela filen via en länk (Google Drive, Dropbox…).
 	A raw sidecar used to name all of them for every photo. Settings LightCraft really doesn't apply, such as `Look`,	En raw-sidofil brukade ange alla för varje foto. Inställningar som LightCraft verkligen inte tillämpar, som `Look`,
 	a removed photo	ett borttaget foto
 	A save that fails part-way (a full disk, a network share that drops) no longer looks like a damaged catalog	En sparning som misslyckas halvvägs (en full disk, en nätverksresurs som tappas) ser inte längre ut som en skadad katalog
@@ -226,6 +229,7 @@
 	A thumbnail of the photo open in Detail is made from its already decoded preview instead of decoding the file	En miniatyr av fotot som är öppet i Detalj skapas från dess redan avkodade förhandsgranskning i stället för att avkoda filen
 	A tile server sees which tiles you look at (so roughly which places), your IP address and LightCraft's name and version; nothing else leaves the machine. Offline fetches nothing. A custom server's address may carry your own key, on your own responsibility.	En kartserver ser vilka kartrutor du tittar på (alltså ungefär vilka platser), din IP-adress samt LightCrafts namn och version; inget annat lämnar datorn. Offline hämtar ingenting. En anpassad servers adress kan innehålla din egen nyckel, på ditt eget ansvar.
 	A view can hold its photos until you refresh it	En vy kan behålla sina foton tills du uppdaterar den
+	A waiting export could not start: {e}	En väntande export kunde inte starta: {e}
 	A zoomed view keeps the GPU copy of the original while it is on screen: pausing for a few seconds between pans no	En zoomad vy behåller GPU-kopian av originalet medan den visas på skärmen: en paus på några sekunder mellan panoreringar inte längre
 	About LightCraft	Om LightCraft
 	About map tiles and privacy (docs/map.md)	Om kartrutor och integritet (docs/map.md)
@@ -346,6 +350,7 @@
 	Already installed. Installing again is harmless.	Redan installerad. Det skadar inte att installera igen.
 	Already installed. Remove it before installing a replacement.	Redan installerad. Ta bort den innan du installerar en ersättare.
 	Already on these photos	Finns redan på de här fotona
+	Also attach the logs of the two previous runs	Bifoga även loggarna från de två föregående körningarna
 	Also copy each file to this folder (a backup drive or a network share), with the same folders and names as above	Kopiera även varje fil till den här mappen (en enhet för säkerhetskopior eller en nätverksresurs), med samma mappar och namn som ovan
 	also holds files of yours (a library opened on a photo folder that had one) is not tagged, and your files in it	även innehåller dina egna filer (ett bibliotek som öppnats på en fotomapp som hade en) märks inte, och dina filer i den
 	Also the masks of the same name on the other selected photos	Även maskerna med samma namn på de andra markerade fotona
@@ -394,6 +399,7 @@
 	Another library was opened since you were asked: nothing was removed	Ett annat bibliotek öppnades efter att du tillfrågades: ingenting togs bort
 	Another library was opened since you were asked: nothing was renamed	Ett annat bibliotek öppnades efter att du tillfrågades: inget namn ändrades
 	Another library was opened while the dialog was up: nothing was done	Ett annat bibliotek öppnades medan dialogrutan var öppen: ingenting gjordes
+	Another library was opened: the catalog was not imported	Ett annat bibliotek öppnades: katalogen importerades inte
 	Another library was opened: the other Lightroom catalogs were not imported	Ett annat bibliotek öppnades: de övriga Lightroom-katalogerna importerades inte
 	another ratio (4 × 5, 2 × 3…) keeps it portrait, as in Lightroom, and a Custom ratio taller than wide gives a	ett annat förhållande (4 × 5, 2 × 3…) förblir den stående, som i Lightroom, och ett anpassat förhållande som är högre än brett ger en
 	answered there too. In such a folder the scan saves less, and its checks now start after the listing where they	besvaras där också. I en sådan mapp sparar genomsökningen mindre, och dess kontroller startar nu efter listningen där de
@@ -671,6 +677,7 @@
 	carries the slide duration and fade, so a PDF viewer's presentation mode plays it as a slideshow, and "Automatically	innehåller visningstid per bild och toning, så att en PDF-läsares presentationsläge spelar upp den som ett bildspel, och "Automatiskt
 	Cast shadow	Slagskugga
 	Catalog Statistics	Katalogstatistik
+	Catalog · saved values	Katalog · sparade värden
 	catalog; a pin no longer silently becomes another library's photo with the same numeric ID.	katalog; en låsning blir inte längre i tysthet ett annat biblioteks foto med samma numeriska ID.
 	Catchlight	Ögonreflex
 	Cell	Cell
@@ -683,7 +690,9 @@
 	Change Time	Ändra tid
 	change to an album, a stack or the keyword list, an album shown in its own order, Recently Added, Missing Photos,	byte till ett album, en stapel eller nyckelordslistan, ett album som visas i sin egen ordning, Nyligen tillagda, Saknade foton,
 	change. Catalogs already holding such a fragment load in full. Quitting while the catalog log can't be written	ändring. Kataloger som redan innehåller ett sådant fragment läses in helt. Att avsluta medan katalogloggen inte kan skrivas
+	Changed	Ändrad
 	changed doesn't put its faces on the new one (issue #1524).	ändrats lägger inte sina ansikten på den nya (ärende #1524).
+	Changed, but the saved locations could not be written: {error}	Ändrad, men de sparade platserna kunde inte skrivas: {error}
 	changes couldn't be saved tries once more, then asks: Try Saving Again, Quit Anyway or Cancel.	ändringar inte kunde sparas försöker en gång till och frågar sedan: Försök spara igen, Avsluta ändå eller Avbryt.
 	changing pixels along their edge. The hard edge now leaves pixels on the radius unchanged.	ändrade pixlar längs kanten. Den hårda kanten lämnar nu pixlar på radien oförändrade.
 	changing the photo. Click or drag the slider again to adjust it with the vertical wheel; keyboard arrow	ändra fotot. Klicka eller dra i reglaget igen för att justera det med det vertikala hjulet; justeringar med piltangenterna
@@ -714,10 +723,12 @@
 	choice is never the eye-catching default.	val är aldrig det iögonfallande standardvalet.
 	choice next to that (Restore them / Import as new / Leave them) now starts on Restore. Files dropped on the window	valet bredvid (Återställ dem / Importera som ny / Låt dem vara) börjar nu på Återställ. Filer som dras till fönstret
 	Choice values read as words in every language: "Public Domain", "Picked", "Black & White" rather than ids like	Värden för val läses som ord på alla språk: "Allmän egendom", "Vald", "Svartvitt" i stället för id:n som
+	Choose a date to zoom in. Drag across dates or Shift-select the first date, then choose the last.	Välj ett datum för att zooma in. Dra över datumen eller markera det första datumet med Shift och välj sedan det sista.
 	Choose a group	Välj en grupp
 	Choose a model below (Use) to start.	Välj en modell nedan (Använd) för att börja.
 	Choose a PDF destination after confirming. Print the PDF from your viewer.	Välj ett mål för PDF:en när du har bekräftat. Skriv ut PDF:en från din visare.
 	Choose a photo in the grid or filmstrip	Välj ett foto i rutnätet eller filmremsan
+	Choose a smaller clipboard size in Export (up to 8 megapixels and 8192 pixels per side).	Välj en mindre storlek för Urklipp under Exportera (upp till 8 megapixel och 8192 pixlar per sida).
 	Choose an album…	Välj ett album…
 	Choose Another Library…	Välj ett annat bibliotek…
 	Choose at least one setting to include	Välj minst en inställning att ta med
@@ -726,11 +737,14 @@
 	Choose Edit Settings to Copy	Välj redigeringsinställningar att kopiera
 	Choose Edit Settings to Copy…	Välj redigeringsinställningar att kopiera…
 	Choose Face Recognition Model	Välj modell för ansiktsigenkänning
+	Choose File Types…	Välj filtyper…
 	Choose Folder…	Välj mapp…
 	Choose Layout Image…	Välj layoutbild…
 	Choose Monitor Profile	Välj bildskärmsprofil
+	Choose one catalog at a time to filter by file type.	Välj en katalog i taget för att filtrera efter filtyp.
 	Choose Profile…	Välj profil…
 	Choose the library to open.	Välj det bibliotek som ska öppnas.
+	Choose two photos to compare	Välj två foton att jämföra
 	choose what to do: import the new photos and relink the moved ones (the defaults), move the missing ones to Recently	välja vad som ska göras: importera de nya fotona och länka om de flyttade (standardvalen), flytta de saknade till Nyligen
 	Choosing a date under By Date or a keyword under Keywords shows those photos from All Photos, as their counts	Om du väljer ett datum under Efter datum eller ett nyckelord under Nyckelord visas de fotona från Alla foton, eftersom deras antal
 	Choosing a Lightroom Classic catalog folder in File → Open Library… (or one of its `Previews.lrdata` /	Om du väljer en Lightroom Classic-katalogmapp i Arkiv → Öppna bibliotek… (eller en av dess `Previews.lrdata` /
@@ -858,14 +872,17 @@
 	Cool Fade	Kall toning
 	Cool Morning	Kall morgon
 	Coolpix A, D3000, D40X, D60, D80, D2Xs, D200, D3200, D3100, D5000, D40, D50, D70, D70s and Nikon 1 V1 now show	Coolpix A, D3000, D40X, D60, D80, D2Xs, D200, D3200, D3100, D5000, D40, D50, D70, D70s och Nikon 1 V1 visar nu
+	Copy Active Photo	Kopiera aktivt foto
 	Copy After's Settings to Before	Kopiera inställningar från Efter till Före
 	Copy as DNG	Kopiera som DNG
 	Copy Before to After	Kopiera Före till Efter
 	Copy Before's Settings to After	Kopiera inställningar från Före till Efter
+	Copy cancelled	Kopieringen avbröts
 	Copy Edit Settings	Kopiera redigeringsinställningar
 	Copy History Step Settings to Before	Kopiera inställningar från historiksteg till Före
 	Copy into the library (else use the files where they are)	Kopiera till biblioteket (annars används filerna där de ligger)
 	copy is verified and in the library. Duplicates and files that fail stay where they were.	kopian är verifierad och finns i biblioteket. Dubbletter och filer som misslyckas ligger kvar där de var.
+	Copy issue text	Kopiera ärendetext
 	Copy Metadata	Kopiera metadata
 	Copy Name	Kopiera namn
 	Copy requested for one file path	Kopiering begärd för en sökväg
@@ -875,6 +892,7 @@
 	Copy to	Kopiera till
 	Copy to Clipboard	Kopiera till Urklipp
 	Copy: the files are copied to the folder below and the library uses the copies; the originals are left as they are.	Kopiera: filerna kopieras till mappen nedan och biblioteket använder kopiorna; originalen lämnas orörda.
+	Copying a photo to the clipboard needs the desktop app.	Att kopiera ett foto till Urklipp kräver skrivbordsappen.
 	Copyright Info URL	URL för upphovsrättsinformation
 	Copyright Status	Upphovsrättsstatus
 	Copyright status, rights usage terms and copyright info URL in Info, metadata presets and exports.	Upphovsrättsstatus, användningsvillkor och URL för upphovsrättsinformation i Info, metadataförinställningar och exporter.
@@ -884,14 +902,19 @@
 	correction on (24–70 mm, 100 mm macro, 200–600 mm) the render lines up with the camera's JPEG within 0.68 px at	korrigering på (24–70 mm, 100 mm makro, 200–600 mm) stämmer renderingen överens med kamerans JPEG inom 0,68 px vid
 	correction, checked against Sony's exports; other Sony bodies record the same tables, but they stay uncorrected until	korrigering, kontrollerad mot Sonys exporter; andra Sony-kameror registrerar samma tabeller, men de förblir okorrigerade tills
 	Corrections, on by default for newly imported photos, with the same framing as the camera's JPEG. At 12 mm the	Korrigeringar, på som standard för nyimporterade foton, med samma inramning som kamerans JPEG. Vid 12 mm
+	Could not check for updates: GitHub's request limit was reached. Try again later.	Det gick inte att söka efter uppdateringar: GitHubs gräns för förfrågningar har nåtts. Försök igen senare.
+	Could not copy photo: {error}	Det gick inte att kopiera fotot: {error}
 	Could not read this photo. {error}	Det gick inte att läsa det här fotot. {error}
 	Could not read {name}: {e}	Det gick inte att läsa {name}: {e}
 	Could not read {n} photos. {error}	Det gick inte att läsa {n} foton. {error}
 	Could not save face embeddings: {}	Det gick inte att spara ansiktsdata: {}
 	Could not save the path list: {error}	Det gick inte att spara sökvägslistan: {error}
 	Couldn't open the editor: {e}	Kunde inte öppna redigeraren: {e}
+	Couldn't open {url}: {e}	Det gick inte att öppna {url}: {e}
 	Couldn't read metadata for {n} photo{}: {reason}	Det gick inte att läsa metadata för {n} foto{}: {reason}
 	counted from every photo.	räknas från alla foton.
+	Counting capture dates… {} of {}	Räknar tagningsdatum… {} av {}
+	Counting file types…	Räknar filtyper…
 	counts as unsaved, like other changes: the top bar warns, saving is retried, and quitting asks first (issue #2266).	räknas som osparad, liksom andra ändringar: det övre fältet varnar, sparningen görs om och avslutning frågar först (ärende #2266).
 	covers lossless, Compressed and Compressed HQ (ARW 6.0) ARWs alike. The A7R IVA (ILCE-7RM4A) has its own distortion	gäller förlustfria, Compressed och Compressed HQ (ARW 6.0) ARW-filer likadant. A7R IVA (ILCE-7RM4A) har sin egen distorsions-
 	CPU	CPU
@@ -1027,6 +1050,7 @@
 	Delete them	Radera dem
 	Delete these {n} effect presets?	Radera dessa {n} effektförinställningar?
 	Delete Version	Radera version
+	Delete {name}	Ta bort {name}
 	Delete {n} effect preset{}? This can't be undone.	Radera {n} effektförinställning{}? Det går inte att ångra.
 	Delete {n} Photos	Radera {n} foton
 	Delete “{current}”	Radera ”{current}”
@@ -1227,6 +1251,7 @@
 	everything about how a slideshow looks and plays: the playback timing and fades, the layout, options and backdrop,	allt om hur ett bildspel ser ut och spelas upp: uppspelningens tidsinställning och toningar, layouten, alternativen och fonden,
 	Everything in LightCraft is a command, so AI agents can drive the running app over MCP: culling, editing, exporting on your word.	Allt i LightCraft är ett kommando, så AI-agenter kan styra den körande appen via MCP: gallring, redigering och export när du säger till.
 	Example: {example}	Exempel: {example}
+	EXIF, GPS, XMP and saved catalog metadata	EXIF, GPS, XMP och sparad katalogmetadata
 	existing LightCraft edits are preserved by default. Source settings/history are archived, unsupported	befintliga LightCraft-redigeringar behålls som standard. Källinställningar/historik arkiveras, fält som inte stöds
 	Existing previews	Befintliga förhandsgranskningar
 	Existing smart previews are refreshed when their originals are online, and cached renders are redrawn.	Befintliga smarta förhandsgranskningar uppdateras när deras original är online, och cachade renderingar ritas om.
@@ -1347,6 +1372,8 @@
 	File Size	Filstorlek
 	file that hold the focus point (about 100 photos a second from a spinning disk), with a *Reading focus points* row	fil som innehåller fokuspunkten (ungefär 100 foton per sekund från en snurrande disk), med en rad *Läser fokuspunkter*
 	File Type	Filtyp
+	File types counted without checking the originals.	Filtyperna räknades utan att originalen kontrollerades.
+	File types to import (originals)	Filtyper att importera (original)
 	File types:	Filtyper:
 	File › Export…	Arkiv › Exportera…
 	File › Export… · File › Print…	Arkiv › Exportera… · Arkiv › Skriv ut…
@@ -1366,10 +1393,13 @@
 	Fill Location	Fyll i plats
 	Fill Location from GPS	Fyll i plats från GPS
 	Fill Location from GPS: no more neighbouring town in City	Fyll i plats från GPS: ingen grannort längre i Ort
+	Fill missing places for every GPS photo in the current view. Respects the folder, subfolders and filters; preserves existing values.	Fyll i saknade platser för alla foton med GPS i den aktuella vyn. Tar hänsyn till mappen, undermappar och filter; befintliga värden behålls.
+	Filling places	Fyller i platser
 	Film	Film
 	Film negative	Filmnegativ
 	Filmstrip	Filmremsa
 	Filmstrip (/)	Filmremsa (/)
+	Filmstrip height	Filmremsans höjd
 	Filter bar	Filterfält
 	Filter Bar	Filterfält
 	Filter bar — {active} active filter{}	Filterfält — {active} aktiva filter{}
@@ -1384,6 +1414,7 @@
 	Find Blemishes	Sök efter fläckar
 	Find Dust Spots	Sök efter dammfläckar
 	Find Missing Photos	Sök efter saknade foton
+	Find Missing Photos Here	Sök efter saknade foton här
 	Find Missing Photos…	Sök efter saknade foton…
 	Find photos added to or missing from this folder on disk, and XMP sidecars changed by other apps	Sök efter foton som lagts till i eller saknas i den här mappen på disken, och XMP-sidofiler som ändrats av andra appar
 	Find Similar Photos	Sök efter likartade foton
@@ -1581,6 +1612,7 @@
 	Hidden Local locations come back one at a time	Dolda lokala platser kommer tillbaka en i taget
 	Hide LightCraft	Göm LightCraft
 	Hide Mask	Dölj mask
+	Hide my home folder and photo file names	Dölj min hemmapp och fotonas filnamn
 	Hide Pins	Dölj nålar
 	Hide the photo pins (H); saved locations and the track log stay	Dölj fotonålarna (H); sparade platser och spårloggen ligger kvar
 	Hide the sections you don't use: View ▸ Sidebar Sections, or right-click a header ▸ Hide This Section. Right-click	Dölj de avsnitt du inte använder: Visa ▸ Sidofältsavsnitt, eller högerklicka på en rubrik ▸ Dölj det här avsnittet. Högerklicka
@@ -1708,6 +1740,8 @@
 	in the activity stack you can stop. Photo ▸ Read Focus Points runs it by hand.	i aktivitetsstacken som du kan stoppa. Foto ▸ Läs fokuspunkter kör det manuellt.
 	In the browser version, a library file that exists but can't be read at start-up is no longer taken for a missing	I webbläsarversionen tas en biblioteksfil som finns men inte kan läsas vid start inte längre för en saknad
 	In the browser version, File ▸ Back Up Library… no longer reports success while a save is failing (storage full or	I webbläsarversionen rapporterar Arkiv ▸ Säkerhetskopiera bibliotek… inte längre att det lyckades medan en sparning misslyckas (lagringsutrymmet fullt eller
+	In the main window’s grid, right-click the photo and choose Locate Missing File… to find it again.	Högerklicka på fotot i huvudfönstrets rutnät och välj Leta upp saknad fil… för att hitta det igen.
+	In the main window’s grid, right-click the photo and choose Reload from Disk to try again.	Högerklicka på fotot i huvudfönstrets rutnät och välj Läs in igen från disk för att försöka igen.
 	in use	används
 	In Use	Används
 	In use	Används
@@ -1803,6 +1837,8 @@
 	It tests this album, so testing it back would loop	Det testar det här albumet, så att testa det tillbaka skulle ge en loop
 	it. The list is there with no photo selected too, to set up keywords first.	den. Listan finns också när inget foto är markerat, så att du kan ställa in nyckelord först.
 	it; re-entering Reference chooses a live photo, and restoring the deleted photo makes it pinnable again.	den; att gå in i Referens igen väljer ett befintligt foto, och om du återställer det raderade fotot kan det låsas igen.
+	its colour table is missing from its file	dess färgtabell saknas i filen
+	its colour table isn't supported yet	dess färgtabell stöds inte ännu
 	Its denoised picture is not made yet, and pictures are not made on their own (Settings, AI Denoise).	Den brusreducerade bilden har inte skapats än, och bilder skapas inte automatiskt (Inställningar, AI-brusreducering).
 	its duration and the fades are rendered frame by frame (crossfades, or fades through the fade colour). The video has	dess längd och toningarna renderas bildruta för bildruta (övertoningar, eller toningar via toningsfärgen). Videon har
 	its embedded JPEG or a thumbnail to show, the loupe now says so at the bottom of the photo ("Original offline · no	dess inbäddade JPEG eller en miniatyr att visa står det nu i lupen längst ned på fotot ("Original offline · ingen
@@ -1822,6 +1858,7 @@
 	Keep in Local	Behåll i Lokalt
 	Keep it on a drive with room: smart previews are about 1 MB per photo. The thumbnail cache stays in the library.	Placera den på en enhet med utrymme: smarta förhandsgranskningar tar ungefär 1 MB per foto. Miniatyrcachen ligger kvar i biblioteket.
 	keep names — or e.g. {date}_{seq:3}	behåll namnen – eller t.ex. {date}_{seq:3}
+	Keep Selected File Types	Behåll markerade filtyper
 	Keep This List	Behåll den här listan
 	Kelvin white balance for more Sony cameras	Vitbalans i kelvin för fler Sony-kameror
 	Kelvin white balance for raws whose camera has colour matrices	Vitbalans i kelvin för raw-filer vars kamera har färgmatriser
@@ -1879,6 +1916,7 @@
 	launched, so reopening the library straight away could be refused with "This library is already open in another	startats, så att öppna biblioteket igen direkt kunde vägras med "Det här biblioteket är redan öppet i ett annat
 	Layout Image	Layoutbild
 	Layout Image Matte	Matthet för layoutbild
+	Layout Image On	Layoutbild på
 	Layout Image Opacity	Opacitet för layoutbild
 	Layout image over the loupe	Layoutbild över lupen
 	layout is read from each file instead of assumed.	layouten läses från varje fil i stället för att antas.
@@ -1952,6 +1990,7 @@
 	LightCraft stopped unexpectedly: {e}\n\nThe log file has the details: {path}	LightCraft avslutades oväntat: {e}\n\nLoggfilen innehåller detaljerna: {path}
 	LightCraft the copy shows what you saved.	LightCraft visar kopian det du sparade.
 	LightCraft Updates	LightCraft-uppdateringar
+	LightCraft uploads nothing itself. Create Report saves a report file to attach, and opens a new GitHub issue in your browser filled in with what is shown below: check it there before you submit it.	LightCraft laddar inte upp något självt. Skapa rapport sparar en rapportfil som du kan bifoga och öppnar ett nytt GitHub-ärende i webbläsaren, ifyllt med det som visas nedan: kontrollera det där innan du skickar in det.
 	LightCraft was restarted. The bug is still written to the log (Help ▸ Open Log Folder) for a report.	LightCraft startades om. Felet skrivs fortfarande till loggen (Hjälp ▸ Öppna loggmappen) för en rapport.
 	LightCraft website	LightCrafts webbplats
 	LightCraft Website	LightCrafts webbplats
@@ -2021,6 +2060,7 @@
 	Locate Photo	Leta upp foto
 	Location Filter:	Platsfilter:
 	Location {n}	Plats {n}
+	Locations saved to catalog	Platserna har sparats i katalogen
 	Lock Crop Aspect	Lås beskärningsförhållande
 	Lock Markers	Lås markörer
 	Locked photo unavailable	Låst foto är inte tillgängligt
@@ -2036,6 +2076,7 @@
 	Looking for photos…	Söker efter foton…
 	Looking up lens profiles	Söker objektivprofiler
 	Looking up places	Slår upp platser
+	Looks in this folder and the folders inside it for the library's missing photos, and relinks them	Söker i den här mappen och dess undermappar efter bibliotekets saknade foton och länkar dem på nytt
 	looks right everywhere, export a JPEG with HDR output on (an SDR image plus a gain map).	ser rätt ut överallt, exportera en JPEG med HDR-utdata på (en SDR-bild plus en förstärkningskarta).
 	Lossless	Förlustfri
 	Lossy DNG files and Smart Previews open as raw photos.	DNG-filer med förstörande komprimering och smarta förhandsgranskningar öppnas som rawfoton.
@@ -2056,6 +2097,7 @@
 	M50, R100, R8 and RP (on the RP also in 1.6× crop mode). CR3 files the decoder can't read yet still open from their embedded JPEG, as before.	M50, R100, R8 och RP (på RP även i beskärningsläget 1,6×). CR3-filer som avkodaren inte kan läsa än öppnas fortfarande från sin inbäddade JPEG, som tidigare.
 	macOS, Linux packages, AppImage, Flatpak), and says so if it isn't installed, before making a copy.	macOS, Linux-paket, AppImage, Flatpak), och säger till om det inte är installerat, innan en kopia görs.
 	made a lock test flaky, and the fix closes the window for good.	gjorde ett låstest instabilt, och korrigeringen stänger luckan för gott.
+	made for the {camera} only: offered for its photos alone	gjord endast för {camera}: erbjuds bara för dess foton
 	made from the old pixels: they are made again from the new file, and a scan still busy with the old file when it	skapade från de gamla pixlarna: de skapas igen från den nya filen, och en skanning som fortfarande arbetar med den gamla filen när den
 	Magenta Hue	Magenta nyans
 	Magenta Luminance	Magenta luminans
@@ -2083,6 +2125,7 @@
 	Margins are a share of the slide's shorter side, so slides look the same on any screen.	Marginalerna är en andel av bildens kortare sida, så bilderna ser likadana ut på alla skärmar.
 	Mask Adjustment	Maskjustering
 	Mask Effect Presets	Maskeffektförinställningar
+	Mask options	Maskalternativ
 	Mask Overlay	Masköverlägg
 	Mask Pins	Masknålar
 	Masking	Maskering
@@ -2144,6 +2187,7 @@
 	Missing or Recently Deleted photos cannot be pinned. Deleting the pinned reference stops drawing	Saknade foton och foton i Nyligen raderade kan inte låsas. Om du raderar den låsta referensen slutar den ritas
 	Missing Photos	Saknade foton
 	Missing photos move to Recently Deleted and can be restored; no file on disk is touched.	Saknade foton flyttas till Nyligen raderade och kan återställas; inga filer på disken påverkas.
+	Missing {field}	{field} saknas
 	missing. And a share that drops after the scan has listed a folder no longer turns that folder's photos into	saknas. Och en nätverksresurs som försvinner efter att genomsökningen har listat en mapp gör inte längre den mappens foton till
 	Misty Morning	Dimmig morgon
 	MIT OR Apache-2.0. Fonts: {} (OFL). Icons: original.	MIT OR Apache-2.0. Typsnitt: {} (OFL). Ikoner: original.
@@ -2152,6 +2196,7 @@
 	Mode	Läge
 	Model downloads (AI denoise, faces, SAM) give up on a server name that doesn't resolve within the connect timeout,	Modellnedladdningar (AI-brusreducering, ansikten, SAM) ger upp om ett servernamn inte kan slås upp inom anslutningstidsgränsen,
 	Model downloads time out on a name that doesn't resolve	Modellnedladdningar avbryts efter en tidsgräns när ett namn inte kan slås upp
+	Model manifest help	Hjälp för modellmanifest
 	models in a `LightCraftData` folder beside it instead of the per-user settings folder (issue #1200), as	modeller i en `LightCraftData`-mapp bredvid den i stället för i inställningsmappen per användare (ärende #1200), som
 	models whose sensor starts on a green-blue row) no longer come out magenta (issue #85): the colour-filter	modeller vars sensor börjar på en grön-blå rad) blir inte längre magentafärgade (ärende #85): färgfiltret
 	Modified Date	Ändringsdatum
@@ -2197,6 +2242,8 @@
 	Move to Group…	Flytta till grupp…
 	Move to this burst	Flytta till den här serien
 	Move Up in Stack	Flytta upp i stapeln
+	Move {name} down	Flytta ned {name}
+	Move {name} up	Flytta upp {name}
 	Move {n} file{} to “{}”	Flytta {n} fil{} till ”{}”
 	Move {n} file{} to “{}”?	Flytta {n} fil{} till ”{}”?
 	Move {what} to Recently Deleted?	Vill du flytta {what} till Nyligen raderade?
@@ -2228,6 +2275,7 @@
 	names an album that no longer exists	anger ett album som inte längre finns
 	Names appear in the label menu, the filter bar and the Info panel, and are written to XMP. Empty = the colour's name.	Namnen visas i etikettmenyn, filterfältet och infopanelen och skrivs till XMP. Tomt = färgens namn.
 	names.	namn.
+	Navigator panel width	Navigatorpanelens bredd
 	needs a date like 2026, 2026-08 or 2026-08-14	behöver ett datum som 2026, 2026-08 eller 2026-08-14
 	needs a number	behöver ett tal
 	needs a number more than 0	behöver ett tal större än 0
@@ -2267,6 +2315,7 @@
 	New Library	Nytt bibliotek
 	New Library: Choose Where to Put It	Nytt bibliotek: välj var det ska ligga
 	New Library…	Nytt bibliotek…
+	New Mask	Ny mask
 	New name	Nytt namn
 	new photos (and Reset) get it, photos you already edited keep their look until you choose Photo ▸ Update to Current	nya foton (och Återställ) får den, foton du redan har redigerat behåller sitt utseende tills du väljer Foto ▸ Uppdatera till aktuell
 	New Print Page	Ny utskriftssida
@@ -2300,6 +2349,7 @@
 	No backup copy	Ingen säkerhetskopia
 	No camera	Ingen kamera
 	No Camera or Card Found	Ingen kamera eller minneskort hittades
+	No capture dates in this view	Inga tagningsdatum i den här vyn
 	No change	Ingen ändring
 	No clipping	Ingen klippning
 	No clipping detected in this preview.	Ingen klippning upptäcktes i den här förhandsgranskningen.
@@ -2332,6 +2382,7 @@
 	No matching photos	Inga matchande foton
 	No Matte	Ingen matthet
 	No metadata found	Inga metadata hittades
+	No missing places to fill in this view.	Inga saknade platser att fylla i i den här vyn.
 	No model credits were built into this copy.	Inga modellkrediteringar finns inbyggda i den här kopian.
 	No named people in these photos	Inga namngivna personer i de här fotona
 	No named people yet. Name the faces below to start.	Inga namngivna personer än. Namnge ansiktena nedan för att börja.
@@ -2346,6 +2397,7 @@
 	No photos match the active filters	Inga foton matchar de aktiva filtren
 	No photos match the filters (View → Clear Filters)	Inga foton matchar filtren (Visa → Rensa filter)
 	No photos to import, relink or remove.	Inga foton att importera, länka om eller ta bort.
+	No photos to show	Inga foton att visa
 	No photos yet	Inga foton än
 	No place or coordinates match this.	Inga platser eller koordinater matchar detta.
 	No presets in this group	Inga förinställningar i den här gruppen
@@ -2357,6 +2409,7 @@
 	No setting matches what is typed.	Ingen inställning matchar det du har skrivit.
 	no sound yet. It is AV1 rather than Lightroom's H.264, which has no open encoder we can ship; current browsers,	inget ljud än. Det är AV1 i stället för Lightrooms H.264, som saknar en öppen kodare vi kan leverera; aktuella webbläsare,
 	No Stars	Inga stjärnor
+	No supported originals found in this catalog.	Inga original som stöds hittades i den här katalogen.
 	No Tool	Inget verktyg
 	No unnamed faces. Faces found in your photos appear here until you name them.	Inga namnlösa ansikten. Ansikten som hittas i dina foton visas här tills du namnger dem.
 	No usable GPU found: rendering on the CPU	Ingen användbar GPU hittades: renderar på CPU:n
@@ -2367,6 +2420,8 @@
 	Noise reduction looks the same at every size	Brusreduceringen ser likadan ut i alla storlekar
 	non-commercial use only	endast för icke-kommersiell användning
 	Non-raw photos	Foton som inte är raw
+	Non-rendering XMP metadata was skipped for {n} photos: {fields}.	XMP-metadata som inte påverkar återgivningen hoppades över för {n} foton: {fields}.
+	Non-rendering XMP metadata was skipped for {path}: {fields}.	XMP-metadata som inte påverkar återgivningen hoppades över för {path}: {fields}.
 	none	ingen
 	none  ({album}, {date}, {hour})	ingen  ({album}, {date}, {hour})
 	none (CPU rendering)	ingen (CPU-rendering)
@@ -2444,6 +2499,7 @@
 	Only photos whose AI Denoise amount is above 0 are made. Exports always make theirs if it is missing.	Skapas bara för foton med AI-brusreducering över 0. Vid export skapas den alltid om den saknas.
 	only the header and the preview are read, as for other raws.	läses bara filhuvudet och förhandsgranskningen, som för andra raw-filer.
 	Only you can change Settings › AI Agents: a change made by an agent or a script was not saved.	Bara du kan ändra Inställningar › AI-agenter: en ändring som gjordes av en agent eller ett skript sparades inte.
+	Only you can set the editor: type it here yourself	Bara du kan ange redigeraren: skriv in den här själv
 	ONNX model	ONNX-modell
 	Opacity (%)	Opacitet (%)
 	Open a Library	Öppna ett bibliotek
@@ -2472,6 +2528,7 @@
 	Open the place in OpenStreetMap	Öppna platsen i OpenStreetMap
 	opened a library, older versions refuse it, as with every format change.	öppnat ett bibliotek vägrar äldre versioner öppna det, som vid varje formatändring.
 	Opening a library no longer rewrites the date of every thumbnail it shows, which made them all look new at each	Att öppna ett bibliotek skriver inte längre om datumet för varje miniatyr det visar, vilket fick alla att se nya ut vid varje
+	Opening library “{name}”…	Öppnar biblioteket ”{name}”…
 	Opening or creating a different library clears the pinned reference. Photo IDs belong to one	Om du öppnar eller skapar ett annat bibliotek rensas den låsta referensen. Foto-ID:n hör till en
 	Opening Synchronize Folder, an import review or an import no longer makes a table of every photo in the library	Att öppna Synkronisera mapp, en importgranskning eller en import skapar inte längre en tabell över varje foto i biblioteket
 	Opens the model's own page in your browser, to read about it or get the file yourself.	Öppnar modellens egen sida i webbläsaren, så att du kan läsa om den eller hämta filen själv.
@@ -2512,6 +2569,7 @@
 	over a same-name same-size look-alike, and skips (and reports) photos it can't tell apart instead of guessing.	framför en förväxlingsbar bild med samma namn och storlek, och hoppar över (och rapporterar) foton den inte kan skilja åt i stället för att gissa.
 	over one by one as they are used; the rest stay until the cache makes room.	över en i taget när de används; resten ligger kvar tills cachen gör plats.
 	Overlay color	Överläggsfärg
+	Overlay options	Överläggsalternativ
 	Overlays	Överlägg
 	overlays and the intro and ending screens, in view order.	överlägg och intro- och slutskärmarna, i visningsordning.
 	Override colour	Åsidosätt färg
@@ -2584,6 +2642,7 @@
 	Photo Merge takes each photo once	Fotosammanfogning tar med varje foto en gång
 	Photo pin	Fotonål
 	Photo pin, selected	Fotonål, markerad
+	Photo sent to the clipboard	Fotot har kopierats till Urklipp
 	photo waiting	foto väntar
 	photo was shown outside the Crop tool, so in the Crop panel, where the checkbox is, nothing seemed to change. A crop	fotot visades utanför Beskärningsverktyget, så i beskärningspanelen, där kryssrutan finns, verkade inget hända. En beskärning
 	Photo › Assisted Culling…	Foto › Assisterad gallring…
@@ -2743,6 +2802,7 @@
 	Radius (m)	Radie (m)
 	ran beside it.	kördes bredvid den.
 	Range	Omfång
+	Range starts at {}. Choose the other end.	Intervallet börjar vid {}. Välj den andra änden.
 	Rate ★	Betygsätt ★
 	Rate ★ and advance	Betygsätt ★ och gå vidare
 	Rate ★★	Betygsätt ★★
@@ -3104,12 +3164,14 @@
 	Sections are easier to tell apart: a hairline between them, the fold chevron in the same column as the rows'	Avsnitten är lättare att skilja åt: en hårfin linje mellan dem, fällchevronen i samma kolumn som radernas
 	See [remote Metal inference](ai-masks.md#remote-metal-inference).	Se [fjärrinferens med Metal](ai-masks.md#remote-metal-inference).
 	Select a mask to apply or update presets.	Markera en mask för att använda eller uppdatera förinställningar.
+	Select a photo to copy.	Markera ett foto att kopiera.
 	Select a photo to edit	Markera ett foto att redigera
 	Select a photo to lock in the second window	Markera ett foto att låsa i det andra fönstret
 	Select a photo to preview its slide	Markera ett foto för att förhandsgranska dess bild
 	Select a photo, then turn this on to fill the slide behind every photo with it.	Markera ett foto och aktivera sedan detta för att fylla bilden bakom varje foto med det.
 	Select all	Markera alla
 	Select All and multi-selection show every selected photo in the grid and filmstrip, not only the active one	Markera allt och flermarkering visar alla markerade foton i rutnätet och filmremsan, inte bara det aktiva
+	Select at least one file type.	Markera minst en filtyp.
 	Select by	Markera efter
 	Select by Flag, Rating or Label	Markera efter flagga, betyg eller etikett
 	Select Luminance Range	Markera luminansomfång
@@ -3124,6 +3186,8 @@
 	Select the subject with AI (SAM 3), starting where the camera focused when the file records it, and keep it in focus	Markera motivet med AI (SAM 3), med början där kameran fokuserade om filen anger det, och håll det i fokus
 	Select two photos, then choose View → Compare (Shift+C)	Markera två foton och välj sedan Visa → Jämför (Shift+C)
 	Selected	Markerade
+	Selected area {left}–{right}% across, {top}–{bottom}% down	Markerat område {left}–{right} % i sidled, {top}–{bottom} % i höjdled
+	Selected file types: {types}	Markerade filtyper: {types}
 	Selected photo · {}	Markerat foto · {}
 	Selected Settings). Ctrl+V only reaches LightCraft while the system clipboard holds text; otherwise use Edit ▸ Paste Edit	markerade inställningar). Ctrl+V når bara LightCraft medan systemets urklipp innehåller text; annars använder du Redigera ▸ Klistra in redigering
 	Selecting the subject at the camera's focus point…	Markerar motivet vid kamerans fokuspunkt…
@@ -3242,6 +3306,7 @@
 	Show Metadata For	Visa metadata för
 	show no dialogs and take `INSTALLFOLDER=...`.	visar inga dialogrutor och tar emot `INSTALLFOLDER=...`.
 	Show Original	Visa original
+	Show Overlay	Visa överlägg
 	Show overlay (O)	Visa överlägg (O)
 	Show Person	Visa person
 	Show photos	Visa foton
@@ -3260,6 +3325,7 @@
 	Show/hide My Photos panel	Visa/dölj panelen Mina foton
 	Showing a Local folder now makes its first photo the active one, as albums and the other sources do (issue	När en lokal mapp visas blir nu dess första foto det aktiva, som för album och de andra källorna (ärende
 	Showing {n} of {}	Visar {n} av {}
+	Showing {} of {}	Visar {} av {}
 	shown still takes it out of the view.	visas tar den ändå ur vyn.
 	Shows	Visar
 	shows and as in Lightroom, and Tint values in Lightroom XMP sidecars now render as they do there. A custom Tint	visar och som i Lightroom, och tonvärden i XMP-sidofiler från Lightroom renderas nu som där. Ett anpassat tonvärde
@@ -3342,6 +3408,8 @@
 	Smart previews	Smarta förhandsgranskningar
 	smart previews	smarta förhandsgranskningar
 	Smart previews folder changed	Mappen för smarta förhandsgranskningar har ändrats
+	Smart previews folder changed; deleted {n}	Mappen för smarta förhandsgranskningar har ändrats; {n} borttagna
+	Smart previews folder changed; moved {n}	Mappen för smarta förhandsgranskningar har ändrats; {n} flyttade
 	Smart Previews Location	Plats för smarta förhandsgranskningar
 	so a successful install looked like nothing had happened (issues #18, #399). Silent installs (`/qn`, `/passive`)	så en lyckad installation såg ut som om ingenting hade hänt (ärenden #18, #399). Tysta installationer (`/qn`, `/passive`)
 	so none shows as missing. Renaming one of a raw + JPEG pair copies their shared `IMG_0001.xmp` instead of taking	så att ingen visas som saknad. Om du byter namn på ett foto i ett raw- + JPEG-par kopieras deras gemensamma `IMG_0001.xmp` i stället för att ta
@@ -3496,6 +3564,7 @@
 	The active photo's capture time can't be read	Det aktiva fotots tagningstid kan inte läsas
 	the area the camera itself frames, a few pixels smaller than before.	området som kameran själv ramar in, några pixlar mindre än förut.
 	the arrow to see its photos.	pilen för att se dess foton.
+	The aspect needs two positive numbers with a ratio between 1:20 and 20:1	Bildförhållandet måste anges som två positiva tal med en kvot mellan 1:20 och 20:1
 	The Before label stays in view when zoomed in	Etiketten Före syns även när du zoomat in
 	The browser could not copy the paths. Use Save Path List to keep a text file.	Webbläsaren kunde inte kopiera sökvägarna. Använd Spara sökvägslista för att behålla en textfil.
 	The camera's own JPEG, shown until LightCraft has rendered the raw. Judge colour and tone on the rendered photo.	Kamerans egen JPEG, som visas tills LightCraft har renderat raw-filen. Bedöm färg och ton på det renderade fotot.
@@ -3531,9 +3600,12 @@
 	The eye on the Light, Color and Detail section headers now hides their adjustments, as it already did for Effects,	Ögat på avsnittsrubrikerna Ljus, Färg och Detalj döljer nu deras justeringar, som det redan gjorde för Effekter,
 	The file manager couldn't select the photos, so only {folder} opened; 1 photo in another folder isn't shown	Filhanteraren kunde inte markera fotona, så endast {folder} öppnades; 1 foto i en annan mapp visas inte
 	The file manager couldn't select the photos, so only {folder} opened; {n} photos in other folders aren't shown	Filhanteraren kunde inte markera fotona, så endast {folder} öppnades; {n} foton i andra mappar visas inte
+	The file types could not be read.	Filtyperna kunde inte läsas.
 	the file, instead of asking for gigabytes of memory, which could end LightCraft.	filen, i stället för att begära flera gigabyte minne, vilket kunde få LightCraft att avslutas.
 	the files are reachable, and says when they're written. `library.retrySidecars` does it on request.	filerna går att nå, och meddelar när de har skrivits. `library.retrySidecars` gör det på begäran.
+	The film base and levels are measured inside the crop, {} % in from each edge. Crop to Frame finds the picture and measures it again. Measure Again alone re-reads the current crop.	Filmbasen och nivåerna mäts inuti beskärningen, {} % in från varje kant. Beskär till bildruta hittar bilden och mäter den igen. Mät igen läser bara om den aktuella beskärningen.
 	The film base and levels are measured inside the crop, {} % in from each edge. Crop to the frame and measure again if the holder or the border shows.	Filmbasen och nivåerna mäts inom beskärningen, {} % in från varje kant. Beskär till bildrutan och mät igen om hållaren eller kanten syns.
+	The filter hides this photo in its folder. Clear or change the filter to see it.	Filtret döljer det här fotot i dess mapp. Rensa eller ändra filtret för att se det.
 	the first time a library opens after this update, "Tidying the thumbnail cache" shows in the activity stack	första gången ett bibliotek öppnas efter den här uppdateringen visas "Städar miniatyrcachen" i aktivitetsstapeln
 	The first time, macOS asks whether LightCraft may control Photos.	Första gången frågar macOS om LightCraft får styra Photos.
 	The first time, macOS asks whether LightCraft may control Photos. Photos may ask about duplicates; files it skips	Första gången frågar macOS om LightCraft får styra Photos. Photos kan fråga om dubbletter; filer som det hoppar över
@@ -3549,6 +3621,7 @@
 	The intro plays once before the first photo; the ending after the last photo when Repeat is off (while repeating	Introt spelas en gång före det första fotot; avslutningen efter det sista fotot när Upprepa är av (vid upprepning
 	The intro plays once before the first photo; the ending after the last photo when Repeat is off. The identity plate is the one set under Overlays. Titles fade like slides and random order never moves them.	Introt spelas en gång före det första fotot; avslutningen efter det sista fotot när Upprepa är av. Namnskylten är den som angetts under Överlägg. Titlar tonas som bilderna och slumpmässig ordning flyttar dem aldrig.
 	The intro screen, before the first photo.	Introskärmen, före det första fotot.
+	The issue is public: it will show your home folder and photo file names.	Ärendet är offentligt: det kommer att visa din hemmapp och fotonas filnamn.
 	the JPEG uses `IMG_0001.JPG.xmp`.	JPEG-filen använder `IMG_0001.JPG.xmp`.
 	The kept original no longer pushes everything else out of the cache: on a 64 MP raw it filled the cache share	Det behållna originalet tränger inte längre ut allt annat ur cachen: på en raw-fil på 64 MP fyllde det cacheandelen
 	The keyword set's buttons and the suggestions follow the selection too; the typing boxes get the Cut / Copy / Paste	Nyckelordsuppsättningens knappar och förslagen följer också markeringen; skrivrutorna får Klipp ut / Kopiera / Klistra in
@@ -3568,8 +3641,10 @@
 	the Local folder tree and Auto Import read the disk on worker threads too. The import progress window has Cancel.	mappträdet under Lokalt och Automatisk import läser också disken i arbetstrådar. Importförloppsfönstret har Avbryt.
 	the loupe (issue #960). Their radii are now set in the original photo's pixels, so a thumbnail, the fitted loupe	lupen (ärende #960). Deras radier anges nu i originalfotots pixlar, så att en miniatyr, den anpassade lupen
 	The loupe says "Rendering…" at the bottom of the photo when what it shows isn't the finished photo yet: the	Lupen visar "Renderar…" längst ned på fotot när det den visar inte är det färdiga fotot ännu: 
+	The Map view's Location Filter hides this photo. Set it to None to see it.	Kartvyns platsfilter döljer det här fotot. Ställ in det på Ingen för att se det.
 	The model is kept on this computer only. LightCraft never uploads or shares it.	Modellen sparas bara på den här datorn. LightCraft laddar aldrig upp eller delar den.
 	the My Photos title to bring one back, or choose Reset Sidebar Sections. The arrangement is remembered.	rubriken Mina foton för att få tillbaka ett, eller välj Återställ sidofältets avsnitt. Arrangemanget sparas.
+	The new issue	Det nya ärendet
 	The next photos are opened and kept ready to edit, so the first slider move on them is quick. Uses memory: a few hundred MB a photo.	Nästa foton öppnas och hålls redo för redigering, så att den första reglaget du drar i går snabbt. Använder minne: några hundra MB per foto.
 	the number of days set in Settings → Performance. Only the `library.browse` command recorded it before, so a	det antal dagar som angetts i Inställningar → Prestanda. Förut registrerades det bara av kommandot `library.browse`, så en
 	The offline place names list towns of 15,000 people or more, so a photo taken in a smaller one got the nearest larger	Offlinelistan med ortnamn omfattar orter med 15 000 invånare eller fler, så ett foto som tagits i en mindre ort fick närmaste större
@@ -3578,6 +3653,7 @@
 	The original files, unchanged, each with an XMP sidecar holding its edits.	Originalfilerna, oförändrade, var och en med en XMP-sidecarfil med dess redigeringar.
 	the other editor (Edit in Other Editor, now ⌥⌘E), and where PhotoCraft is if you use a portable copy.	det andra redigeringsprogrammet (Redigera i annat program, nu ⌥⌘E), och var PhotoCraft finns om du använder en portabel kopia.
 	the overlays and the intro and ending screens. Click one to apply it; point at one to see it on the selected photo in	överläggen och intro- och slutskärmarna. Klicka på en för att använda den; peka på en för att se den på det markerade fotot i
+	The people in the photos this view shows. Choose All Photos to see everyone.	Människorna på fotona som den här vyn visar. Välj Alla foton för att se alla.
 	The photo as stored, before it is turned	Fotot som det är lagrat, innan det roteras
 	The photo grid keeps up with imports into a large library	Fotorutnätet hänger med i importer till ett stort bibliotek
 	The Photo Grid lays the library out as justified rows: rate, flag and colour-label, filter, and gather photos into albums.	Fotorutnätet visar biblioteket i jämnt utfyllda rader: sätt betyg, flaggor och färgetiketter, filtrera och samla foton i album.
@@ -3600,6 +3676,7 @@
 	The radius is out of range	Radien ligger utanför tillåtet intervall
 	the raw, so it keeps its look.	raw-filen, så att den behåller sin look.
 	the render sizes and windows. Before, each frame of a pinch asked for a new full-frame render at a new size.	renderingsstorlekarna och fönstren. Förut begärde varje bildruta i en nypgest en ny rendering i full storlek med en ny storlek.
+	The report file holds the same, and these logs (up to the last 4 MB of each):	Rapportfilen innehåller samma sak, och dessa loggar (upp till de sista 4 MB av varje):
 	The rule editor marks each rule that needs fixing right under it and keeps OK disabled until they are fixed. An	Regelredigeraren markerar varje regel som behöver rättas direkt under den och håller OK inaktiverad tills de är rättade. En
 	The rule editor's field menu is grouped: Rating, Pick Flag, Color Label and Any Searchable Text at the top, then	Regelredigerarens fältmeny är grupperad: Betyg, Flagga som vald, Färgetikett och All sökbar text överst, sedan
 	The SAM 3 download failed: {e}	Hämtningen av SAM 3 misslyckades: {e}
@@ -3668,6 +3745,8 @@
 	This file names no lens.	Den här filen anger inget objektiv.
 	This folder can't be read:	Den här mappen kan inte läsas:
 	This folder is not available (drive disconnected?). Smart previews are not built or used until it is back or you choose another folder.	Den här mappen är inte tillgänglig (frånkopplad enhet?). Smarta förhandsgranskningar byggs och används inte förrän den är tillbaka eller du väljer en annan mapp.
+	This folder is not on disk	Den här mappen finns inte på disken
+	This folder is not on disk. Use Locate Missing Files… to choose where its files went	Den här mappen finns inte på disken. Använd Leta upp saknade filer… för att välja var filerna tog vägen
 	This folder isn't there: it was moved or renamed, or its disk isn't connected.	Den här mappen finns inte: den har flyttats eller bytt namn, eller så är dess disk inte ansluten.
 	This group is empty: add a rule or remove it.	Den här gruppen är tom: lägg till en regel eller ta bort den.
 	This is a file, not a library folder	Det här är en fil, inte en biblioteksmapp
@@ -3680,11 +3759,13 @@
 	This page setup is not valid	Sidinställningarna är inte giltiga
 	this photo	det här fotot
 	This photo can't be opened	Det här fotot kan inte öppnas
+	This photo isn't shown in its folder.	Det här fotot visas inte i sin mapp.
 	This raw is now developed from its raw data	Den här raw-filen framkallas nu från sina rådata
 	This raw variant still can't be decoded	Den här raw-varianten kan fortfarande inte avkodas
 	This row covers more than one disk: drop on a folder inside it	Den här raden omfattar mer än en disk: släpp på en mapp inuti den
 	This screen is off: turn it on under Titles to play it.	Den här skärmen är av: slå på den under Titlar för att spela upp den.
 	this screen's profile	den här skärmens profil
+	This session keeps no log, so there is no report file: the issue holds the system info only.	Den här sessionen för ingen logg, så det finns ingen rapportfil: ärendet innehåller bara systeminfo.
 	This slider cannot take focus.	Det här reglaget kan inte få fokus.
 	This spot can't be made neutral: pick a brighter, less saturated area	Den här punkten kan inte göras neutral: välj ett ljusare, mindre mättat område
 	Thumbnail cache stays in its folder	Miniatyrcachen stannar i sin mapp
@@ -3782,6 +3863,7 @@
 	Unreadable	Oläsbar
 	Untagged: the filmstrip shows the photos without a location. Drag them onto the map to place them.	Otaggat: filmremsan visar fotona utan plats. Dra dem till kartan för att placera dem.
 	untouched — older versions no longer read part of it as a damaged log. Once this version has opened a library,	orört – äldre versioner läser inte längre en del av det som en skadad logg. När den här versionen har öppnat ett bibliotek,
+	Update check is not supported in the web browser.	Sökning efter uppdateringar stöds inte i webbläsaren.
 	Update Mask Effect	Uppdatera maskeffekt
 	Update Mask Shape	Uppdatera maskens form
 	Update Preset with Current Settings	Uppdatera förinställning med aktuella inställningar
@@ -3794,12 +3876,14 @@
 	Update “{name}” with Current Settings	Uppdatera ”{name}” med aktuella inställningar
 	Updated the edits saved in the external editor	Uppdaterade redigeringarna som sparats i den externa redigeraren
 	Updated {name}	{name} har uppdaterats
+	Updated {updated} profile{} from a new version of its file	Uppdaterade {updated} profil{} från en ny version av filen
 	Updated “{name}”	”{name}” har uppdaterats
 	Updating preview…	Uppdaterar förhandsgranskning…
 	Upgrading from a Windows installer older than 0.6 (such as 0.5.0) keeps LightCraft in the folder it was installed	Uppgradering från ett Windows-installationsprogram äldre än 0.6 (till exempel 0.5.0) behåller LightCraft i mappen det installerades
 	Urban	Urban
 	URL template	URL-mall
 	Use	Använd
+	Use All File Types	Använd alla filtyper
 	Use camera-specific defaults	Använd kameraspecifika standardvärden
 	Use Defaults	Använd standardvärden
 	Use export watermark	Använd exportvattenstämpel
@@ -3816,6 +3900,7 @@
 	used to open at 1600 × 1000 every time. Double-click the top bar to zoom the window, quit, and it is zoomed when	öppnades tidigare i 1600 × 1000 varje gång. Dubbelklicka på det övre fältet för att zooma fönstret, avsluta, så är det zoomat när
 	User Presets	Användarförinställningar
 	User Templates	Användarmallar
+	Uses size, sharpening and watermark. Copies 8-bit sRGB pixels without file metadata.	Använder storlek, skärpning och vattenstämpel. Kopierar 8-bitars sRGB-pixlar utan filmetadata.
 	usual and then added to Photos, into a top-level album of that name (made when it's missing). The toast says how	som vanligt och läggs sedan till i Photos, i ett album på toppnivå med det namnet (skapas om det saknas). Notisen anger hur
 	UTC: no time zone offset set	UTC: ingen tidszonsförskjutning angiven
 	Variance	Varians
@@ -3861,7 +3946,9 @@
 	Vivid Pop	Livfull pop
 	VLC and recent phones and TVs play it.	VLC och nya telefoner och tv-apparater spelar upp den.
 	volumes (Linux, case-sensitive APFS) `img_1.JPG` next to `IMG_1.JPG` is a different photo and the renamed one gets	volymer (Linux, skiftlägeskänslig APFS) är `img_1.JPG` bredvid `IMG_1.JPG` ett annat foto och det omdöpta får
+	Wait for the file types to load.	Vänta tills filtyperna har lästs in.
 	Wait for the import to finish	Vänta tills importen är klar
+	waiting for Apple Photos	väntar på Apple Photos
 	Waiting for clipboard access…	Väntar på åtkomst till urklipp…
 	Waiting to start…	Väntar på att starta…
 	Warm Film	Varm film
@@ -3886,6 +3973,7 @@
 	Welcome	Välkommen
 	Welcome to LightCraft	Välkommen till LightCraft
 	were missing, without touching anything already set.	saknades, utan att röra något som redan var angivet.
+	What did you do, what did you expect, and what happened instead?	Vad gjorde du, vad förväntade du dig och vad hände i stället?
 	What stays sharp: the photo's subject, or the selection of one of its masks	Det som förblir skarpt: fotots motiv, eller markeringen i en av dess masker
 	What's New	Nyheter
 	when a `cargo` build runs outside `nix develop` (no Vulkan loader); start it from there.	när ett `cargo`-bygge körs utanför `nix develop` (ingen Vulkan-laddare); starta det därifrån.
@@ -3999,7 +4087,10 @@
 	{count} frame{} could not be measured, so the film preset's levels are used.	{count} foto{} kunde inte mätas, så filmförinställningens nivåer används.
 	{count} more warnings.	{count} varningar till.
 	{count} smart preview{} · {:.1} MB	{count} smarta förhandsgranskning{} · {:.1} MB
+	{cropped}. The crop could not be measured, so the film preset's levels are used: {why}	{cropped}. Beskärningen kunde inte mätas, så filmförinställningens nivåer används: {why}
+	{cropped}. The picked film base found no frame, so the base estimated from the scan was used	{cropped}. Den valda filmbasen hittade ingen bildruta, så basen som uppskattats från skanningen användes
 	{date} is the capture time; a photo without one uses the time it was imported.	{date} är tagningstiden; ett foto utan en sådan använder tiden då det importerades.
+	{date}, {n} photos	{date}, {n} foton
 	{done} of {total}	{done} av {total}
 	{done} of {total} MB	{done} av {total} MB
 	{file} · {size}	{file} · {size}
@@ -4056,6 +4147,7 @@
 	{n} photos without GPS	{n} foton utan GPS
 	{n} photo{}	{n} foto{}
 	{n} photo{} in view · {slides} slide{} · {time}	{n} foto{} i vyn · {slides} bild{} · {time}
+	{n} photo{} kept {} own profile: the profile is made for another camera	{n} foto{} behöll {} egen profil: profilen är gjord för en annan kamera
 	{n} photo{} match · updates automatically as photos change	{n} foto{} matchar · uppdateras automatiskt när fotona ändras
 	{n} photo{} now · updates automatically as photos change	{n} foto{} just nu · uppdateras automatiskt när fotona ändras
 	{n} preset{}	{n} förinställning{}
@@ -4064,6 +4156,7 @@
 	{n} selected photo{} · {pages} page{}	{n} markerade foto{} · {pages} sida{}
 	{n} similar photo{} · View → Clear Filters to see all	{n} liknande foto{} · Visa → Rensa filter för att se alla
 	{n} tasks are still running: {names}. Quitting stops them.	{n} uppgifter körs fortfarande: {names}. Om du avslutar stoppas de.
+	{n} waiting exports could not start: {e}	{n} väntande exporter kunde inte starta: {e}
 	{n} {noun}	{n} {noun}
 	{pct} %	{pct} %
 	{photos} catalog records processed; {collections} collections.	{photos} katalogposter bearbetade; {collections} samlingar.
@@ -4100,6 +4193,7 @@
 	{} of {} from {host}	{} av {} från {host}
 	{} only	Endast {}
 	{} photos	{} foton
+	{} photos with a capture date, {} without	{} foton med tagningsdatum, {} utan
 	{} photos · exposures {} EV	{} foton · exponeringar {} EV
 	{} photos · {} · {:.0}° × {:.0}°	{} foton · {} · {:.0}° × {:.0}°
 	{} photo{} not readable	{} foto{} kunde inte läsas
@@ -4118,6 +4212,7 @@
 	“{parent}” has a “{name}” already. Merge the two?	”{parent}” har redan en ”{name}”. Vill du sammanfoga dem?
 	“{to}” is already a person. Combining them makes one person; Undo separates them again.	”{to}” är redan en person. Om du kombinerar dem blir de en person; Ångra skiljer dem åt igen.
 	•  {assumption}	•  {assumption}
+	…	…
 	… and {more} more	… och {more} till
 	…and {more} more	…och {more} till
 	⇧-click and the line tapers from the old values to the new ones. The whole line is one undo step.	⇧-klicka så smalnar linjen av från de gamla värdena till de nya. Hela linjen är ett ångrasteg.
