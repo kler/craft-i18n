@@ -1419,6 +1419,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a series goes on the left or the right value axis	en serie hamnar på den vänstra eller den högra värdeaxeln
 @msg	a shape has no outline	en form har ingen kontur
 @msg	a sheet sets at most {MAX_FONTS} fonts: give `filter` or `families`	ett blad anger högst {MAX_FONTS} typsnitt: ange `filter` eller `families`
+	a shortcut can't be a mouse button	ett kortkommando kan inte vara en musknapp
 @msg	a slice in the slices' descriptor has no bounds	en skiva i skivornas deskriptor saknar gränser
 @msg	a slice size must be a positive number of points	en skivstorlek måste vara ett positivt antal punkter
 @msg	a slice's bounds in the slices' descriptor aren't numbers	gränserna för en skiva i skivornas deskriptor är inte tal
@@ -2168,6 +2169,7 @@ swatch	Azure	Azurblå
 @msg	baseFrame: type made from a path inside a compound path cannot be threaded	baseFrame: text som skapats från en bana i en sammansatt bana kan inte länkas samman
 	Baseline (Standard)	Baseline (standard)
 	Baseline Optimized	Baseline optimerad
+	Baseline shift	Baslinjeförskjutning
 @msg	baselineShift must be from -1296 to 1296 points	baselineShift måste vara mellan -1296 och 1296 punkter
 	Basic Character Formats	Grundläggande teckenformat
 	Basic Paragraph Formats	Grundläggande styckeformat
@@ -2234,6 +2236,7 @@ swatch	Black	Svart
 	Blend Horizontally	Blanda horisontellt
 	Blend Info	Blandningsinfo
 	Blend Mode	Blandningsläge
+	Blend modes	Blandningslägen
 @msg	blend must be a mode name	blend måste vara namnet på ett läge
 	Blend Options	Blandningsalternativ
 @msg	Blend Options is no longer open	Blandningsalternativ är inte längre öppet
@@ -2520,6 +2523,7 @@ swatch	Brown	Brun
 3d	Cap	Lock
 	Cap Height	Versalhöjd
 	Cap:	Ände:
+	Capitals	Versaler
 	Caps Lock Cursor State	Caps Lock-status för textmarkör
 	Capture Data Set	Registrera datauppsättning
 	Case	Skiftläge
@@ -2588,10 +2592,12 @@ swatch	Brown	Brun
 	Character Direction	Teckenriktning
 	Character options	Teckenalternativ
 	Character Rotation	Teckenrotation
+	Character scaling	Teckenskalning
 	Character Set	Teckenuppsättning
 	Character Set:	Teckenuppsättning:
 	Character Style	Teckenstil
 	Character Style Options	Alternativ för teckenstil
+	Character styles	Teckenstilar
 	Character:	Tecken:
 	Characters fill swatch	Färgruta för teckenfyllning
 	Charcoal	Kol
@@ -2738,6 +2744,7 @@ swatch	Chocolate	Choklad
 @msg	clipBounds must have x1 greater than x0 and y1 greater than y0	clipBounds måste ha x1 större än x0 och y1 större än y0
 	Clipped Content	Urklippt innehåll
 	Clipping Masks	Klippmasker
+	Clipping masks	Klippmasker
 @msg	clipping paths	urklippsbanor
 @msg	clippingMask must be true or false	clippingMask måste vara true eller false
 	Clockwise	Medurs
@@ -2768,6 +2775,7 @@ swatch	Chocolate	Choklad
 @msg	CMX pages longer than 163,830 pt were opened at that length, and art near their edges lies outside the artboard	CMX-sidor längre än 163 830 pt öppnades med den längden, och grafik nära deras kanter ligger utanför ritytan
 @msg	CMX text, images, rectangles, ellipses, clipping paths and other objects VectorCraft doesn't read yet were left out	text, bilder, rektanglar, ellipser, urklippsbanor och andra CMX-objekt som VectorCraft ännu inte läser utelämnades
 	CMYK	CMYK
+	CMYK colors	CMYK-färger
 	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK-färger skrivs ut med sina egna värden; om det är av går de också genom färginställningarna.
 	CMYK Equivalents	CMYK-motsvarigheter
 	CMYK Images	CMYK-bilder
@@ -2836,8 +2844,10 @@ swatch	Coffee	Kaffe
 	Color panel parameters must be an object or null	Parametrarna för panelen Färg måste vara ett objekt eller null
 	Color Picker...	Färgväljare...
 	Color Picker…	Färgväljare…
+	Color profiles	Färgprofiler
 	Color Reduction:	Färgreducering:
 	Color Scheme	Färgschema
+	Color spaces	Färgrymder
 	Color Swatches	Färgrutor
 	Color Table (4 colors)	Färgtabell (4 färger)
 	Color Table ({n} color)	Färgtabell ({n} färg)
@@ -3152,6 +3162,7 @@ swatch	Copper	Koppar
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the default recovery folder; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata: {e}. Kopiorna sparas i {folder}, standardmappen för återställning; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
 @msg	Couldn't save recovery data: {e}. Copies go to {folder}, the folder set in Preferences; to use another folder, set Preferences → File Handling → Data Recovery → Folder (recoveryFolder)	Kunde inte spara återställningsdata: {e}. Kopiorna sparas i {folder}, mappen som angetts i Inställningar; om du vill använda en annan mapp anger du Inställningar → Filhantering → Dataåterställning → Mapp (recoveryFolder)
 @msg	Couldn't save the disabled plug-ins for the next launch	De inaktiverade pluginen kunde inte sparas till nästa start
+	Couldn't save {title} automatically: {error}	Kunde inte spara {title} automatiskt: {error}
 @msg	couldn't start the download: {e}	det gick inte att starta hämtningen: {e}
 	Couldn't {} {name}: {e}	Det gick inte att {} {name}: {e}
 	Count	Antal
@@ -3325,6 +3336,7 @@ swatch	Cyan Green	Cyangrön
 	Dashed Arrow	Streckad pil
 	Dashed Border	Streckad kant
 	Dashed Line	Streckad linje
+	Dashed strokes	Streckade konturer
 	Dashes to Geometry	Streck till geometri
 	Dashes to Geometry…	Streck till geometri…
 @msg	dashOffset needs a dash pattern	dashOffset kräver ett streckmönster
@@ -4343,6 +4355,7 @@ arrowhead	Feather	Fjäder
 @msg	fill on a symbol instance must be a solid color or none	fill för en symbolinstans måste vara en enfärgad färg eller none
 	Fill Pattern	Fyllnadsmönster
 	Fill Rule	Fyllningsregel
+	Fill rules	Fyllningsregler
 	Fill the Artboard	Fyll ritytan
 	Fill Tint	Fyllnadsfärgton
 	Fill with Placeholder Text	Fyll med platshållartext
@@ -4406,6 +4419,7 @@ arrowhead	Feather	Fjäder
 	Finnish	Finska
 	First Artboard	Första ritytan
 	First Baseline	Första baslinje
+	First baseline	Första baslinje
 	First Column in Front	Första kolumnen längst fram
 	First Line Indent:	Indrag för första raden:
 @msg	First measured segment no longer exists	Det första mätta segmentet finns inte längre
@@ -4825,9 +4839,11 @@ breakText	Glyphs	Glyfer
 	Gradient Finishes	Gradientytor
 	Gradient Mesh	Gradientnät
 	Gradient Meshes	Gradientnät
+	Gradient midpoints	Gradientens mittpunkter
 @msg	gradient must be "objects" or "mesh"	gradient måste vara "objects" eller "mesh"
 	Gradient Objects	Objekt med gradienter
 	Gradient Presets	Gradientförinställningar
+	Gradient shapes	Gradientformer
 	Gradient swatches	Gradientfärgrutor
 	Gradient Vector	Gradientvektor
 	Gradient within stroke	Gradient inom konturen
@@ -5163,7 +5179,9 @@ effect	Horizontal	Horisontell
 	Ignore White	Ignorera vitt
 @msg	image '{key}' has no pixels and was left out	bilden '{key}' har inga pixlar och utelämnades
 	Image Brush	Bildpenslar
+	Image clipping	Bildklippning
 @msg	image data `{_1}` is missing	bilddata `{_1}` saknas
+	Image formats	Bildformat
 @msg	image has no bounds	bilden har inga gränser
 	Image Info	Bildinfo
 @msg	image is empty	bilden är tom
@@ -5286,6 +5304,7 @@ liquify-kind	images	bilder
 	Includes	Inkluderar
 	Includes itself	Inkluderar sig själv
 	Incoming	Inkommande
+	Incoming handle	Inkommande handtag
 	Increase Arc Size	Öka bågstorlek
 	Increase Font Size by Five Steps	Öka teckenstorleken fem steg
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more	index 0 för ett bildkalkeringsobjekt är dess källbild; använd index 1 eller högre
@@ -5444,6 +5463,7 @@ swatch	Indigo	Indigo
 	Isolate Selected Group	Isolera markerad grupp
 	Isolate Selected Object	Isolera markerat objekt
 	Isolate Selected Path	Isolera markerad bana
+	Isolated blending	Isolerad blandning
 	Isolation mode	Isoleringsläge
 	Isolation path	Isoleringssökväg
 	Isometric Bottom	Isometrisk underifrån
@@ -5616,6 +5636,7 @@ digits	Kannada	Kannada
 	Kite	Drake
 	Knife	Kniv
 	Knockout Group	Utsparningsgrupp
+	Knockout groups	Utsparningsgrupper
 @msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	utsparningsgrupper med penselkonturer över andra genomskinliga element skrivs som PDF-utsparningsgrupper: deras genomskinliga element sparar ut allt de täcker helt
 @msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	utsparningsgrupper med för många överlappande genomskinliga element skrivs som PDF-utsparningsgrupper: deras genomskinliga element sparar ut allt de täcker helt
 @msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout måste vara "on", "off", "neutral" eller ett booleskt värde, inte {v}
@@ -5623,6 +5644,7 @@ digits	Kannada	Kannada
 	Korean Composition Settings	Inställningar för koreansk sättning
 	Korean Line Break Anywhere	Koreansk radbrytning var som helst
 	Kurikaeshi Moji Shori	Kurikaeshi Moji Shori
+	Lab colors	Lab-färger
 	Lab Spot Colors	Lab-dekorfärger
 	Lab Spot Colors:	Lab-dekorfärger:
 	Lab Values	Lab-värden
@@ -5827,6 +5849,7 @@ variable-kind	Linked File	Länkad fil
 	Linked files	Länkade filer
 @msg	Linked image is missing	Den länkade bilden saknas
 	Linked Images	Länkade bilder
+	Linked images	Länkade bilder
 	Linked pages show the file's own text.	Länkade sidor visar filens egen text.
 @msg	linked pictures show the low-resolution preview saved in the file until their files are found: relink them in the Links panel	länkade bilder visar förhandsgranskningen med låg upplösning som sparats i filen tills deras filer hittas: länka om dem i panelen Länkar
 @msg	linked pictures with no preview in the file show a placeholder until their files are found: relink them in the Links panel	länkade bilder utan förhandsgranskning i filen visar en platshållare tills deras filer hittas: länka om dem i panelen Länkar
@@ -6120,6 +6143,7 @@ liquify-kind	meshes	nät
 	Metallic	Metallisk
 	Metallic Gradients	Metalliska gradienter
 	Meters	Meter
+	Middle Eastern & South Asian Balanced Composer	Balanserad sättningsmotor för Mellanöstern och Sydasien
 	Middle Eastern & South Asian Every-line Composer	Flerradssättning (Mellanöstern och Sydasien)
 	Middle Eastern & South Asian Single-line Composer	Enradssättare (Mellanöstern och Sydasien)
 	Midnight Layers	Midnattslager
@@ -6369,7 +6393,9 @@ liquify-kind	meshes	nät
 	Movie Clip	Filmklipp
 @msg	Multichannel PSD files can't be read: save it in RGB, CMYK or Grayscale mode	PSD-filer med flera kanaler kan inte läsas: spara filen i RGB-, CMYK- eller gråskaleläge
 	Multiple Files	Flera filer
+	Multiple fills	Flera fyllningar
 	Multiple objects	Flera objekt
+	Multiple strokes	Flera konturer
 @msg	multiple windows land with M11.5	flera fönster kommer med M11.5
 	Multiply Tint	Multiplicera-ton
 @msg	must be 1-{MAX_FAMILY} printable characters	måste vara 1-{MAX_FAMILY} utskrivbara tecken
@@ -7183,6 +7209,7 @@ liquify-kind	meshes	nät
 @msg	objects can't be nested more than 32 deep	objekt kan inte kapslas djupare än 32 nivåer
 @msg	objects inside a blend, envelope, repeat or Intertwine group can't be attached to a path	objekt inuti en blandning, ett kuvert, en upprepning eller en sammanflätningsgrupp kan inte fästas på en bana
 @msg	objects must be none, move or copy	objects måste vara none, move eller copy
+	Objects of an unknown kind	Objekt av okänd typ
 	Objects on Path	Objekt på bana
 	Objects on Path Options	Alternativ för objekt på bana
 	Objects on Path Tool	Verktyg för objekt på bana
@@ -7401,6 +7428,7 @@ shape	Open	Öppen
 	Opens files in other apps	Öppnar filer i andra appar
 	Opens network connections	Öppnar nätverksanslutningar
 	OpenType Features	OpenType-funktioner
+	OpenType features	OpenType-funktioner
 @msg	operand too large	operanden är för stor
 	Optical	Optisk
 	Optical Effects	Optiska effekter
@@ -7451,6 +7479,7 @@ swatch	Orange Red	Orangeröd
 	Out:	Ut:
 	Outer Corner Tile	Yttre hörnplatta
 	Outgoing	Utgående
+	Outgoing handle	Utgående handtag
 	Outline	Konturvy
 imageTrace	Outline	Kontur
 	Outline Object	Konvertera objekt till konturer
@@ -7566,6 +7595,7 @@ imageTrace	Outline	Kontur
 	Paint Daubs	Färgklickar
 	Paint Daubs…	Färgklickar…
 	Paint Fills	Måla fyllningar
+	Paint of an unknown kind	Färg av okänd typ
 	Paint Opacity:	Målningsopacitet:
 	Paint Stops At	Färgen stannar vid
 	Paint Stops At:	Målningen stannar vid:
@@ -7593,8 +7623,10 @@ imageTrace	Outline	Kontur
 	Paper Cutouts	Pappersutklipp
 @msg	paper must be a printer driver's paper keyword, such as `Letter` or `CR80`, not {v}	paper måste vara ett pappersnyckelord från skrivardrivrutinen, till exempel `Letter` eller `CR80`, inte {v}
 	Paragraph options	Styckealternativ
+	Paragraph spacing	Styckeavstånd
 	Paragraph Style	Styckestil
 	Paragraph Style Options	Alternativ för styckestil
+	Paragraph styles	Styckestilar
 	Paragraph Symbol	Styckesymbol
 	Paragraph:	Stycke:
 @msg	parameter `{k}`: {what}	parameter `{k}`: {what}
@@ -8146,6 +8178,7 @@ gradient-kind	Radial	Radiell
 	Radial Dividers:	Radiella avdelare:
 	Radial Glows	Radiellt sken
 	Radial gradient	Radiell gradient
+	Radial gradients	Radiella gradienter
 	Radial Repeat	Radiell upprepning
 swatch	Radial White, Black	Radiell vit, svart
 	Radiating Lenses	Strålande linser
@@ -8700,6 +8733,7 @@ liquify-kind	repeats	upprepningar
 	Right-click an item to move it into this group.	Högerklicka på ett objekt för att flytta det till den här gruppen.
 	Right-Justified Tab	Högerjusterad tabb
 	Right-to-Left Paragraph Direction	Styckeriktning höger till vänster
+	Right-to-left type	Text från höger till vänster
 	Ring	Ring
 	Ring Shift:	Ringförskjutning:
 	Ring Spacing:	Ringavstånd:
@@ -8970,6 +9004,7 @@ swatch	Sand	Sand
 	Saves the current bars, toolbar and panel layout.	Sparar aktuella fält, verktygsfält och panellayout.
 	Saving	Sparar
 @msg	Saving	Sparar
+	Saving changes to the file automatically waits until the agent's request ends.	Ändringar i filen sparas automatiskt först när agentens begäran är klar.
 	Saving Poster.vectorcraft	Sparar Poster.vectorcraft
 @msg	Saving recovery data for {_1}	Sparar återställningsdata för {_1}
 	Saving recovery data for {}	Sparar återställningsdata för {}
@@ -9937,6 +9972,7 @@ effect	Soft	Mjuk
 	spot	dekor
 	Spot Color Objects	Objekt med dekorfärger
 	Spot Colors	Dekorfärger
+	Spot colors	Dekorfärger
 	Spot Colors (0)	Dekorfärger (0)
 	Spot Colors…	Dekorfärger…
 	Spot Ink Names	Namn på dekorfärger
@@ -9977,6 +10013,7 @@ effect	Soft	Mjuk
 @msg	Stale {_1}	Inaktuell {_1}
 	Stamp	Stämpel
 	Stamp…	Stämpel…
+	Standard Balanced Composer	Balanserad standardsättningsmotor
 	Standard Every-line Composer	Standard-flerradssättning
 	Standard Legend	Standardförklaring
 	Standard Single-line Composer	Standard-enradssättare
@@ -10061,9 +10098,12 @@ effect	Soft	Mjuk
 @msg	String.prototype[Symbol.iterator] was called on null or undefined	String.prototype[Symbol.iterator] anropades på null eller undefined
 	Striped Ribbon	Randigt band
 	Stroke (X), double-click for the Color Picker	Kontur (X), dubbelklicka för färgväljaren
+	Stroke alignment	Konturjustering
 @msg	stroke cannot be set on a symbol instance	stroke kan inte anges för en symbolinstans
+	Stroke caps	Konturändar
 	Stroke Direction	Penseldragsriktning
 	Stroke Gradient	Konturgradient
+	Stroke joins	Konturhörn
 	Stroke options	Konturalternativ
 	Stroke Pattern	Konturmönster
 	Stroke Pressure	Konturtryck
@@ -10078,6 +10118,7 @@ effect	Soft	Mjuk
 	Stroke: click for swatches, Shift-click for the color mixer	Kontur: klicka för färgrutor, Shift-klicka för färgmixern
 	Stroke: click to edit the gradient, Shift-click for the color mixer	Kontur: klicka för att redigera gradienten, Shift-klicka för färgmixern
 @msg	strokeCap must be a StrokeCap value	strokeCap måste vara ett StrokeCap-värde
+	Stroked type	Text med kontur
 @msg	strokeDashOffset must be from -1000000 to 1000000 points	strokeDashOffset måste vara från -1000000 till 1000000 punkter
 @msg	strokeDashOffset needs strokeDashes first	strokeDashOffset kräver strokeDashes först
 @msg	strokeJoin must be a StrokeJoin value	strokeJoin måste vara ett StrokeJoin-värde
@@ -10126,6 +10167,7 @@ swatch	Sunset	Solnedgång
 @msg	super() needs new.target	super() behöver new.target
 @msg	super() was already called	super() har redan anropats
 	Superscript (on the roadmap)	Upphöjd (planeras)
+	Superscript and subscript	Upphöjd och nedsänkt
 	Superscript Position:	Position för upphöjd text:
 	Superscript Size:	Storlek för upphöjd text:
 	Superscript:	Upphöjd:
@@ -10225,7 +10267,9 @@ liquify-kind	symbols	symboler
 	System Title Bar takes precedence over this option while it is on.	Systemets namnlist har företräde framför det här alternativet så länge den är på.
 @msg	t, dx and dy must be finite	t, dx och dy måste vara ändliga
 @msg	Tab has hidden the toolbars: press Tab to show them	Tab har dolt verktygsfälten: tryck på Tab för att visa dem
+	Tab leaders	Utfyllnadstecken för tabbar
 	Tab Stops	Tabbstopp
+	Tab stops	Tabbstopp
 @msg	table budget (the module defines {count} tables, the largest with {largest} elements; limit {MAX_TABLES} tables of {MAX_TABLE_ELEMENTS} elements)	tabellbudget (modulen definierar {count} tabeller, den största med {largest} element; gräns {MAX_TABLES} tabeller med {MAX_TABLE_ELEMENTS} element)
 @msg	table must be true or false	table måste vara true eller false
 	Tablet 1024×1366	Surfplatta 1024×1366
@@ -10296,7 +10340,10 @@ file-filter	Templates	Mallar
 	Tetrad 3	Tetrad 3
 	Tetrad Coral	Korall tetrad
 	Tetrad Teal	Blågrön tetrad
+	Text alignment	Textjustering
 	Text and Path	Text och bana
+	Text columns	Textkolumner
+	Text direction	Textriktning
 	Text Displayed in Cell	Text som visas i cellen
 	Text Displayed in Cell:	Text som visas i cellen:
 	Text Export Options	Alternativ för textexport
@@ -10304,7 +10351,9 @@ file-filter	Templates	Mallar
 	Text Fill & Stroke Color	Textens fyllnads- och konturfärg
 	Text Fill Color	Textens fyllnadsfärg
 	Text Flow	Textflöde
+	Text frames of an unknown kind	Textramar av okänd typ
 	Text Import Options	Alternativ för textimport
+	Text insets	Inre textmarginaler
 @msg	text must be {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}	text måste vara {characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}
 @msg	text must be {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}	text måste vara {{characterSet?, platform?, removeLineReturns?, removeParagraphReturns?, replaceSpaces?}}
 	Text Objects	Textobjekt
@@ -11412,6 +11461,7 @@ file-filter	Templates	Mallar
 	This workspace name is not available	Namnet på arbetslayouten är inte ledigt
 	Thread Text	Länka text
 	Threaded Text	Länkad text
+	Threaded type	Länkad text
 @msg	threaded type can't be numbered: its frames share one story	länkad text kan inte numreras: dess ramar delar en artikel
 	Threads	Länkar
 	Three Point	Trepunkts
@@ -11734,6 +11784,7 @@ liquify-kind	type	text
 	Type Object Selection by Path Only	Markera textobjekt endast via bana
 @msg	type objects can't be isolated	textobjekt kan inte isoleras
 	Type on a Path	Text på bana
+	Type on a path	Text på bana
 @msg	type on a path in a thread cannot be centered on its top or bottom: {frames}	text på bana i länkad text kan inte centreras överst eller nederst: {frames}
 @msg	type on a path in a thread cannot use Dynamic Text: {frames}	text på bana i länkad text kan inte använda dynamisk text: {frames}
 @msg	type on a path keeps at least two anchors on its path, within the canvas (object {id})	text på bana behåller minst två ankarpunkter på sin bana, inom arbetsytan (objekt {id})
@@ -11776,6 +11827,7 @@ diagnostics	ui	gränssnitt
 	Umber	Umbra
 	Unbind Variable	Koppla bort variabel
 	Underline	Understrykning
+	Underline and strikethrough	Understrykning och genomstrykning
 	Underpainting	Undermålning
 	Underpainting…	Undermålning…
 	Undo Changes	Ångra ändringar
@@ -12111,6 +12163,7 @@ font-technology	Variable	Variabla
 @msg	variable `{name}` is declared twice	variabeln `{name}` deklareras två gånger
 @msg	variable `{to}` already exists	variabeln `{to}` finns redan
 	Variable Font	Variabelt typsnitt
+	Variable font axes	Axlar för variabla typsnitt
 	Variable Options	Variabelalternativ
 	Variable Options…	Variabelalternativ…
 	Variable Width Profile	Profil för variabel bredd
@@ -12186,6 +12239,7 @@ effect	Vertical	Vertikal
 	Vertical Align Bottom	Justera nederkant vertikalt
 	Vertical Align Center	Centrera vertikalt
 	Vertical Align Top	Justera överkant vertikalt
+	Vertical alignment	Lodrät justering
 	Vertical Area Type	Vertikal områdestext
 	Vertical Area Type Tool	Verktyg för vertikal områdestext
 	Vertical Distribute Bottom	Fördela nederkant vertikalt
