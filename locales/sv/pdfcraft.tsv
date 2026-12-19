@@ -81,6 +81,7 @@
 	A halftone has type {}: only types 1 and 5 are allowed	Ett raster har typ {}: endast typ 1 och 5 är tillåtna
 	A halftone's HalftoneType is missing or isn't an integer	Ett rasters HalftoneType saknas eller är inte ett heltal
 	A link	En länk
+	A matching scale reads the same except where a value falls on a rounding step, which can show one step apart.	En matchande skala ger samma mätvärden, utom där ett värde hamnar på ett avrundningssteg och kan skilja ett steg.
 	A name is longer than 127 bytes	Ett namn är längre än 127 byte
 	A picture covers page {pages} (a scan?), so the background won't show there.	En bild täcker sida {pages} (en skanning?), så bakgrunden syns inte där.
 	A placed signature is a comment until it is locked: anyone with a PDF editor can move or remove it. Locking makes your Fill & Sign text, marks and signatures part of the page.	En placerad signatur är en kommentar tills den låses: vem som helst med en PDF-redigerare kan flytta eller ta bort den. När du låser blir din text, dina märken och signaturer från Fyll i och signera en del av sidan.
@@ -512,6 +513,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Choose a PNG or JPEG image (up to 4 MiB). Transparency is preserved.	Välj en PNG- eller JPEG-bild (upp till 4 MiB). Transparens bevaras.
 	Choose a stamp, then click on the page to place it.	Välj en stämpel och klicka sedan på sidan för att placera den.
 	Choose an image	Välj en bild
+	Choose at least one page.	Välj minst en sida.
 	Choose images	Välj bilder
 	Choose image…	Välj bild…
 	Choose photo…	Välj foto…
@@ -595,6 +597,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Comments only	Endast kommentarer
 	Comments panel	Kommentarpanel
 	Comments, links and fields must be in the tag tree to be announced. Tag the annotations.	Kommentarer, länkar och fält måste finnas i taggträdet för att kunna läsas upp. Tagga annoteringarna.
+	Comments, links and measurements move with the content; geospatial measurements do not. What Fill hides stays in the file.	Kommentarer, länkar och mått flyttas med innehållet, men geospatiala mått gör det inte. Det som Fyllning döljer finns kvar i filen.
 	Comments: {n}	Kommentarer: {n}
 	Commit selected value immediately	Verkställ valt värde direkt
 	Commits	Incheckningar
@@ -990,6 +993,7 @@ key	End	End
 	Enter a page number	Ange ett sidnummer
 	Enter a scale such as 1:50.	Ange en skala, till exempel 1:50.
 	Enter a URL	Ange en URL
+	Enter a width and a height.	Ange en bredd och en höjd.
 	Enter permissions password…	Ange behörighetslösenord…
 	Enter the field names	Ange fältnamnen
 	Enter the password that opens it	Ange det lösenord som öppnar den
@@ -1128,6 +1132,7 @@ calendar date	February	februari
 	Fill colour: none	Fyllnadsfärg: ingen
 	Fill in {name}	Fyll i {name}
 	Fill opacity	Fyllningsopacitet
+	Fill: cover the size, hiding what overflows	Fyllning: täck storleken och dölj det som hamnar utanför
 	Filling in form fields and signing existing signature fields	Fylla i formulärfält och signera befintliga signaturfält
 	Filling of form fields	Ifyllning av formulärfält
 	Filter comments	Filtrera kommentarer
@@ -1158,6 +1163,7 @@ calendar date	February	februari
 	Fit Visible	Anpassa till synligt
 	Fit visible	Anpassa till synligt
 	Fit Width	Anpassa till bredd
+	Fit: show the whole page inside the size	Anpassa: visa hela sidan inom storleken
 	Fix	Åtgärda
 	Fix hairlines	Korrigera hårlinjer
 	Fix hairlines…	Korrigera hårlinjer…
@@ -1224,6 +1230,7 @@ calendar weekday	Fr	fr
 	General & Interface	Allmänt och gränssnitt
 	Geospatial location	Geospatial plats
 	Get help, share feedback and follow development on Discord.	Få hjälp, dela feedback och följ utvecklingen på Discord.
+	Give these pages their own scale	Ge de här sidorna en egen skala
 	Go to a page view	Gå till en sidvy
 	Go to page {p}	Gå till sida {p}
 	Go to page…	Gå till sida…
@@ -1339,6 +1346,7 @@ key	Home	Home
 	Inset	Infällning
 	Inspector	Inspektör
 	Installed fonts…	Installerade typsnitt…
+	Instead of {scale}	I stället för {scale}
 	Intended usage	Avsedd användning
 certificate	Intended usage	Avsedd användning
 	Intent	Återgivningsmetod
@@ -1512,6 +1520,7 @@ calendar date	March	mars
 	Marquee zoom	Markeringszoom
 	Marquee Zoom	Markeringszoom
 	Mask:	Mask:
+	Match each page's orientation	Matcha varje sidas orientering
 	Match field sizes	Matcha fältstorlekar
 	Match page at 100%	Matcha sidan vid 100 %
 	Maximum	Högsta
@@ -1552,6 +1561,7 @@ calendar weekday	Mo	må
 	Monochrome Images	Monokroma bilder
 	More options	Fler alternativ
 	More options:	Fler alternativ:
+	More scales may match than are listed: the list is limited, and the search stops early in a document with very many scales.	Fler skalor än de som listas kan matcha: listan är begränsad, och sökningen avbryts tidigt i ett dokument med väldigt många skalor.
 	More ways to add files	Fler sätt att lägga till filer
 	Mouse Down	Mus ned
 	Mouse Enter	Mus in
@@ -1607,6 +1617,7 @@ calendar weekday	Mo	må
 	New bookmarks from text styles	Nya bokmärken från textstilar
 	New bookmarks from text styles…	Nya bokmärken från textstilar…
 	New file only	Endast ny fil
+	New file, page {p}: {pct}% alike	Ny fil, sida {p}: {pct} % lika
 	New file:	Ny fil:
 	New file: {name}	Ny fil: {name}
 	New group	Ny grupp
@@ -1651,13 +1662,17 @@ calendar weekday	Mo	må
 	No links to remove	Inga länkar att ta bort
 	No matches	Inga träffar
 	No matches to replace	Inga träffar att ersätta
+	No matching scale was found among the ones compared; the document has too many scales to compare them all.	Ingen matchande skala hittades bland de som jämfördes. Dokumentet har för många skalor för att alla ska kunna jämföras.
 	No matching tools	Inga matchande verktyg
 	No model credits were built into this copy.	Inga krediter för modeller har byggts in i den här kopian.
 	No next view	Ingen nästa vy
 	No openly licensed document fonts found. Load a font file.	Inga öppet licensierade typsnitt hittades i dokumentet. Läs in en typsnittsfil.
 	No order can fix a loop. Change one of the formulas.	Ingen ordning kan lösa upp en slinga. Ändra någon av formlerna.
+	No other scale in the document reads the same as the rescaled one.	Ingen annan skala i dokumentet ger samma mätvärden som den omskalade.
+	No other scale reads as {scale} would, so its pages get their own scale either way.	Ingen annan skala ger samma mätvärden som {scale} skulle göra, så dess sidor får en egen skala i vilket fall som helst.
 	no output folder was chosen	ingen utdatamapp valdes
 	No page has text: the document appears to be images of pages	Ingen sida har text: dokumentet verkar bestå av bilder av sidor
+	No page matches what you typed	Ingen sida matchar det du skrev
 	No pages match those choices	Inga sidor matchar de valen
 	No pages selected	Inga sidor markerade
 	No PDFs found in {folder}	Inga PDF-filer hittades i {folder}
@@ -1850,6 +1865,7 @@ animation effects	On	På
 	Page Range Options	Alternativ för sidintervall
 	Page setup dialog is not available on this system.	Dialogrutan för utskriftsformat är inte tillgänglig i det här systemet.
 	Page Setup…	Utskriftsformat…
+	Page similarity	Likhet mellan sidor
 	Page size	Sidstorlek
 	Page Sizing & Handling	Sidstorlek och hantering
 	Page templates	Sidmallar
@@ -1859,6 +1875,7 @@ animation effects	On	På
 	Page verified	Sidan verifierad
 	Page will not cause screen flicker	Sidan orsakar inget skärmflimmer
 	Page {label}	Sida {label}
+	page {list}	sida {list}
 	Page {n}	Sida {n}
 	page {n} is out of range (1–{count})	sidan {n} ligger utanför intervallet (1–{count})
 	Page {n} of {total}	Sida {n} av {total}
@@ -1891,6 +1908,7 @@ animation effects	On	På
 	Pages to read	Sidor att läsa
 	Pages with links, comments or fields should tab in structure order. The fix sets each page's tab order to Use Document Structure.	Sidor med länkar, kommentarer eller fält bör tabba i strukturordning. Korrigeringen ställer in varje sidas tabbordning på Använd dokumentstruktur.
 	Pages with renderable text are left alone and reported as skipped	Sidor med visningsbar text lämnas orörda och rapporteras som överhoppade
+	pages {list}	sidor {list}
 	Pages {pages}	Sidor {pages}
 	Pages {pages} changed after the background was added, so their own white backdrops stay off. They look the same on white paper.	Sidorna {pages} ändrades efter att bakgrunden lades till, så deras egna vita fonder förblir avstängda. De ser likadana ut på vitt papper.
 	Pages {pages} paint their own white backdrop, which would hide the background. Replace it	Sidorna {pages} målar sin egen vita fond, som skulle dölja bakgrunden. Ersätt den
@@ -1899,6 +1917,7 @@ animation effects	On	På
 	Panel layout could not be restored: {error}	Panellayouten kunde inte återställas: {error}
 	Panel move was not applied: {error}	Panelflyttningen genomfördes inte: {error}
 	Panning or auto-scrolling with the middle (wheel) button moves the page the other way.	Panorering eller automatisk rullning med mittenknappen (hjulet) flyttar sidan åt andra hållet.
+	Paper size	Pappersstorlek
 	Paper:	Papper:
 	Paragraph spacing	Styckeavstånd
 	Part of	Del av
@@ -2312,11 +2331,14 @@ calendar weekday	Sa	lö
 	Saved {place}: {before} → {after} (not smaller){detail}	Sparad {place}: {before} → {after} (inte mindre){detail}
 	Saved {place}: {before} → {after} ({pct}% smaller){detail}	Sparad {place}: {before} → {after} ({pct} % mindre){detail}
 	Saved, but reopening failed: {e}	Sparades, men det gick inte att öppna den igen: {e}
+	Scale Pages	Skala om sidor
 	Scale relative to target page	Skala i förhållande till målsidan
+	Scaled pages use	Omskalade sidor använder
 	Scan	Skanna
 	Scan & OCR	Skanna och OCR
 	Scanned pages are already being enhanced	Skannade sidor förbättras redan
 	scanned text	skannad text
+	Scores by page	Poäng per sida
 	Screen flicker	Skärmflimmer
 	Screen readers choose their voice from the document's language. Set it in Document Properties > Advanced > Language.	Skärmläsare väljer röst utifrån dokumentets språk. Ställ in det under Dokumentegenskaper > Avancerat > Språk.
 	Script	Skrivstil
@@ -2426,6 +2448,7 @@ certificate	SHA-1 digest	SHA-1-sammandrag
 certificate	SHA-256 digest	SHA-256-sammandrag
 	Shadings	Skuggningar
 	Shared Field Properties	Delade fältegenskaper
+	Shared Measuring Scale	Delad mätskala
 	Sheet {s} of {n}	Ark {s} av {n}
 key	Shift	Skift
 	Shift constrains to 45 degrees. Backspace removes a vertex. Escape cancels.	Skift begränsar till 45 grader. Backsteg tar bort en hörnpunkt. Esc avbryter.
@@ -2751,6 +2774,8 @@ calendar weekday	Th	to
 	The page was read again; its words were replaced (undo in the panel)	Sidan lästes igen; dess ord ersattes (ångra i panelen)
 	The page's words were applied as one undoable step ({n} words)	Sidans ord tillämpades som ett steg som kan ångras ({n} ord)
 	The page's words were cleared (undo in the panel)	Sidans ord rensades (ångra i panelen)
+	The pages are scaled by different amounts, so no one scale matches them all.	Sidorna skalas om olika mycket, så ingen enskild skala matchar alla.
+	The pages that use {scale} are scaled by different amounts, so no one scale matches them all and they get their own scale.	Sidorna som använder {scale} skalas om olika mycket, så ingen enskild skala matchar alla, och de får en egen skala.
 	The pages were extracted but not deleted, because the document changed while you were choosing a folder.	Sidorna extraherades men togs inte bort, eftersom dokumentet ändrades medan du valde en mapp.
 	the paragraph can't be rewritten	stycket kan inte skrivas om
 	the password is incorrect	lösenordet är felaktigt
@@ -2990,6 +3015,7 @@ signature pad	Type	Typ
 	Unlocked {n} of {m} files	Låste upp {n} av {m} filer
 	Unlocked: the combined file won't be password-protected	Upplåst: den kombinerade filen blir inte lösenordsskyddad
 	Unlock…	Lås upp…
+	unnamed scale (object {n})	namnlös skala (objekt {n})
 	Unpin	Lossa
 	Unpin from Home	Lossa från Home
 	Unpin tab	Lossa flik
@@ -3015,6 +3041,7 @@ signature pad	Type	Typ
 	Use 72 DPI (one point per pixel)	Använd 72 DPI (en punkt per pixel)
 	Use a certificate	Använd ett certifikat
 	Use a Digital ID from a file	Använd ett digitalt ID från en fil
+	Use an existing scale that matches	Använd en befintlig skala som matchar
 	Use Column Order	Använd kolumnordning
 	Use custom DPI	Använd anpassad DPI
 	Use Document Structure	Använd dokumentstruktur
@@ -3229,9 +3256,12 @@ calendar weekday	We	on
 	{n} word(s) or phrase(s)	{n} ord eller fras(er)
 	{n} word(s) to review	{n} ord att granska
 	{n} {kind}	{n} {kind}
+	{pages} and {n} more	{pages} och {n} till
 	{page} is not a page number or label	{page} är inte ett sidnummer eller en sidetikett
 	{ppi} ppi	{ppi} ppi
 	{rule} - {status}	{rule} - {status}
+	{scale} ({pages})	{scale} ({pages})
+	{scale} is also used on {kept}, which keeps it as it is.	{scale} används även på {kept}, där den behålls oförändrad.
 	{s} action	{s}-åtgärd
 	{ty} element on page {p}: {what}	{ty}-element på sidan {p}: {what}
 	{ty} element: {what}	{ty}-element: {what}
