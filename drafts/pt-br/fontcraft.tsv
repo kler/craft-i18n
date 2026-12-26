@@ -412,6 +412,7 @@
 	Feature sample
 	Without {tag}
 	With {tag}
+	Couldn't replace
 	CSS for the ticked features
 	Reset to defaults
 	Copy CSS
@@ -884,6 +885,7 @@
 	Not curated
 	This family comes from a source you added. Craft doesn't review it.
 	Designed by {designer}
+	Installed from {source}
 	Installed on this system
 	Install all
 	More install all options
@@ -958,6 +960,7 @@
 	Recently Used
 	Remove from Comparison
 	Remove {source}
+	Replacing
 	Rescan Folders
 	Reset Preview
 	Resolve Duplicates…

@@ -1,5 +1,6 @@
 # Drafts of locales/pt-br/filmcraft.tsv: rows not yet accepted by a Reviewer.
 	1 frame ({seconds} s)
+	1 result · {sources} transcribed · {missing} not transcribed
 	10-bit color
 	A range marker needs a positive duration
 	Add a mark at the Source playhead; cues the selected candle's source if needed
@@ -24,6 +25,7 @@
 	Cancel relink
 	Candle Color
 	Candle color
+	Cannot check export destination: {e}
 	Cannot read script as UTF-8 text: {error}
 	Cannot read script: {error}
 	Caption Export Settings
@@ -42,6 +44,7 @@
 	Click to cue Source; Command/Ctrl-drag to move this mark to another script line
 	Clip Mismatch Warning
 	Clip: {settings}
+	Collecting system information…
 	Color Grading
 	Color Grading Preset Thumbnails
 	Color Grading Presets
@@ -50,6 +53,9 @@
 	Command-drag (Mac) or Ctrl-drag (Windows) to adjust candle length
 	Comment Marker
 	Confirm Same Footage and Relink
+	Copy these details into your bug report.
+	Could not open the search result: {error}
+	Couldn't copy the system information: {error}
 	CQP (constant quantizer)
 	Custom Color…
 	Custom Start
@@ -60,6 +66,8 @@
 	Delete Markers
 	Delete selected markers
 	Delete Track
+	Demosaic
+	DOCX Document (.docx)
 	Double-click to edit Page
 	Double-click to edit Scene
 	Drag to change script wrapping
@@ -78,6 +86,7 @@
 	Enter a positive duration within the supported speed range.
 	Enter six hex digits, for example FF80C0.
 	Every frame a keyframe (edit-friendly, larger files)
+	Export Transcript…
 	Exported {path} as {format}, from its file extension
 	Eyedropper: the clip's effects changed; arm it again
 	Fast (bilinear)
@@ -85,16 +94,25 @@
 	FilmCraft {version} is currently the newest version available.
 	Find in Project
 	Find in Script
+	Find spoken words in any transcribed source, including unused clips.
+	Fit oversized media
 	For color management parameters, go to the Settings tab in the Color Grading panel.
+	Full Screen on Monitor
 	H.264 High 10 (10-bit 4:2:0) at the sequence's size, constant quality CRF 16, AAC 320 kbps; a 10-bit master
 	H.264 High 10 Intra (10-bit 4:2:0, every frame a keyframe), CRF 12, AAC 320 kbps; an edit-friendly intermediate
+	HDR10 base layer
 	Hex color
 	High (gradient-corrected)
 	Highlights: clipped (highlight recovery is not available yet)
+	HLG base layer
+	HWPX Document (.hwpx)
 	Import Captions…
 	Import Text…
+	Include speaker names
+	Include timecodes
 	Insert Line Below
 	integrated GPU
+	Invalid duration
 	Jump to {caption} label
 	Keep Existing Settings
 	Left margin
@@ -113,11 +131,15 @@
 	Move Right
 	MPEG audio (.mp3), joint stereo 48 kHz at 320 kbps
 	Multipass
+	Needs analysis
 	Next match (Enter)
 	Next: {name}
+	no compatible base layer
 	No markers
 	No matches
 	No matching markers
+	No matching words.
+	No save dialog is available; run the command with a `path`.
 	No saved colors
 	No sequence open
 	No source clip open
@@ -125,6 +147,7 @@
 	Open Link
 	Output color space: scene-linear Rec. 709
 	Pasted text exceeds the 4 MiB limit.
+	Plain Text (.txt)
 	Plain text .txt supported.
 	Plain-text script
 	Previous match (Shift+Enter)
@@ -141,17 +164,27 @@
 	Replace and Clear Marks
 	Replace matching candles and clear their marks?
 	Replace take?
+	reserved base layer
 	Reset to As Shot
 	Responsive Design – Time remaps the graphic's layer keyframes; clip effects like Opacity and Motion keep media time
+	Restore Program Monitor
 	Review Script marks
 	Script help
 	Script section copied
 	Script settings
 	Script text exceeds the 4 MiB import limit
 	Script text needs room for five leading setup lines
+	SDR base layer
+	Search all source transcripts
+	Search could not start: {error}
+	Search failed; the project is unchanged
+	Search limit reached. Refine your query.
 	Search markers
 	Search name, notes, author
+	Search results
+	Search status
 	Search text
+	Search worker stopped
 	Segmentation Marker
 	Select all
 	Select all visible markers
@@ -168,14 +201,22 @@
 	Show line numbers
 	Show row colors
 	Show Video Names
+	Shows this computer's details to copy into a bug report.
 	Slip: {offset} frame
 	Slip: {offset} frames
 	Source In/Out is only 1 frame. Choose Entire Source to export the whole sequence.
 	Source: {name}
 	Source: {name} (shared source markers)
 	Spatial AQ
+	Stabilize
+	Stabilizing
 	Start at Cut
 	System color picker unavailable: {error}
+	System Info
+	System information
+	System information copied
+	System information is ready to copy
+	System Info…
 	Take
 	Text size
 	The clip's effects changed while the LUT was chosen; the LUT was not set.
@@ -185,14 +226,28 @@
 	This updates every matching candle in all scripts.
 	Thumbnail size
 	Time is outside the supported range
+	Time ruler
 	Toggle Color Grading Section
+	Transcript Export Settings
+	Transition
+	Transition controls
+	Transition settings
+	Transition timeline
+	Ultra HD Blu-ray HDR base layer
+	unlisted base layer
 	Untitled Script
+	Use a query of at most {count} bytes.
+	Use at most {count} words.
 	Video Scopes
 	Web Link
 	When enabled, GIF transparency is on/off: alpha below 128 is transparent; 128 and above is opaque.
 	White Balance
+	White balance
 	Wrap margin
+	{count} matches lie outside their source and are not listed.
+	{count} results · {sources} transcribed · {missing} not transcribed
 	{count} selected
+	{count} words over 8 KB were not searched.
 	{current} of {count}
 	{frames} frames ({seconds} s)
 	{name} already exists, so nothing was exported. To replace it, choose it in the save dialog.

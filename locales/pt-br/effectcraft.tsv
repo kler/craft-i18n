@@ -352,6 +352,7 @@
 	Current Track:	Faixa atual:
 	Current time	Tempo atual
 	Custom Location	Local personalizado
+view.res.custom	Custom...	Personalizado...
 	Cycle Mask Colors	Alternar cores das máscaras
 	Cylinder Wrap	Envolver em cilindro
 	Dashed Lines	Linhas tracejadas
@@ -393,6 +394,7 @@
 	EffectCraft may use: {} (installed RAM unknown)	O EffectCraft pode usar: {} (RAM instalada desconhecida)
 	EffectCraft may use: {} of {}	O EffectCraft pode usar: {} de {}
 	EffectCraft on getartcraft.com	EffectCraft em getartcraft.com
+window.panel	Effects & Presets	Efeitos e predefinições
 	Embed footage files	Incorporar arquivos de material
 	Embed up to (MB)	Incorporar até (MB)
 	Embedded / sRGB	Incorporado / sRGB
@@ -450,6 +452,7 @@
 	Front: Color	Frente: Cor
 	GPU Acceleration (no GPU: software)	Aceleração de GPU (sem GPU: software)
 	GPU Acceleration ({})	Aceleração de GPU ({})
+	GPU Frames Rendered at Once	Quadros de GPU renderizados por vez
 	GPU Information...	Informações da GPU...
 	Gaussian Blur (Legacy)	Desfoque gaussiano (legado)
 	Generate Fill Layer	Gerar camada de preenchimento
@@ -683,6 +686,7 @@
 	Null Controllers for Path Points	Controladores nulos para pontos de caminho
 	Null Controllers for Positional Points	Controladores nulos para pontos de posição
 	Null Object	Objeto nulo
+layer.newNull	Null Object	Objeto nulo
 	Null Settings	Configurações do objeto nulo
 	Null Tracing Along Path	Nulo seguindo ao longo do caminho
 	Nulls Following Path Points	Nulos seguindo pontos de caminho
@@ -898,6 +902,7 @@
 	Rename to	Renomear para
 	Render	Renderizar
 	Render Queue	Fila de renderização
+window.panel	Render Queue	Fila de renderização
 	Render Settings...	Configurações de renderização...
 	Render every n-th pixel	Renderizar a cada n-ésimo pixel
 	Render: {} ms  •  UI {} fps{}	Renderização: {} ms  •  UI {} fps{}
@@ -1102,6 +1107,7 @@
 	Snapping	Ajuste automático
 	Snapping options	Opções de ajuste automático
 	Snapshot	Instantâneo
+edit.purge	Snapshot	Instantâneo
 	Snapshot taken	Instantâneo capturado
 	Snowfall	Neve
 	Software Rendering	Renderização por software
@@ -1165,6 +1171,7 @@
 	Stroke Color: Saturation	Cor do traçado: Saturação
 	Stroke Over Fill	Traçado sobre preenchimento
 	Stroke Width	Largura do traçado
+layer.addTextAnimator	Stroke Width	Largura do traçado
 	Stroke order	Ordem dos traçados
 	Stroke width presets	Predefinições de largura do traçado
 	Stylistic Alternates	Alternativas estilísticas
@@ -1200,6 +1207,7 @@
 	Temporal Path	Caminho temporal
 	Text Animation	Animação de texto
 	Text Animation Presets	Predefinições de animação de texto
+menu	Text Animation Presets	Predefinições de animação de texto
 	Text Engine	Motor de texto
 	Text direction	Direção do texto
 	Texturize	Texturizar
@@ -1244,6 +1252,7 @@
 	Track Mask	Rastrear máscara
 	Track Mask:	Rastrear máscara:
 	Track Matte	Máscara de faixa
+menu	Track Matte	Máscara de faixa
 	Track Matte pick whip: drag onto a layer	Seletor de máscara de faixa: arraste para uma camada
 	Track Motion	Rastrear movimento
 	Track Name	Nome da faixa
@@ -1280,6 +1289,7 @@
 	Unlock All Masks	Desbloquear todas as máscaras
 	Unmute Keyframes	Reativar quadros-chave
 	Update Markers From Source	Atualizar marcadores da origem
+	Update check is not supported in the web browser.	A verificação de atualizações não é compatível com o navegador.
 	Upper Field First	Campo superior primeiro
 	Use Current Time	Usar tempo atual
 	Use Dimensions From	Usar dimensões de
@@ -1338,6 +1348,7 @@
 	Warn User When Executing Files	Avisar o usuário ao executar arquivos
 	Warp Dissolve	Dissolução com distorção
 	Warp Stabilizer	Estabilizador de distorção
+ec.distort.warpstabilizer	Warp Stabilizer	Estabilizador de distorção
 	Warp Stabilizer VFX	Estabilizador de distorção VFX
 	Watch Folder...	Pasta monitorada...
 	Water Ripples	Ondas na água
@@ -1349,7 +1360,8 @@
 	Wiggly	Oscilante
 	Window Graphics	Gráficos da janela
 	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.	A opção Gráficos da janela vale a partir do próximo início. Quando o driver gráfico interrompe o EffectCraft na abertura da janela, o próximo início muda para OpenGL.
-	Wireframe	Wireframe
+layer.quality	Wireframe	Aramado
+	Wireframe	Aramado
 	With Layered Comp	Com composição em camadas
 	Word Wrap	Quebra automática de linha
 	Work Area	Área de trabalho

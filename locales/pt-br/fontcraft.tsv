@@ -812,6 +812,7 @@
 	Sent {pages} to {printer}.	{pages} enviadas para {printer}.
 	Saved {pages} as {file}.	{pages} salvas como {file}.
 	Couldn't print: {error}	Não foi possível imprimir: {error}
+	Couldn't replace	Não foi possível substituir
 	Couldn't save the PDF: {error}	Não foi possível salvar o PDF: {error}
 	The font of {style} couldn't be read.	Não foi possível ler a fonte de {style}.
 	Page {n} of {count}	Página {n} de {count}
@@ -1010,6 +1011,7 @@
 	glyph {gid}  ·  {count}	glifo {gid}  ·  {count}
 	Import Fonts…	Importar Fontes…
 	Index address	Endereço do índice
+	Installed from {source}	Instalada de {source}
 	Letterlike Symbols	Símbolos semelhantes a letras
 	Loading fonts…	Carregando fontes…
 	Math Symbols	Símbolos matemáticos
@@ -1027,6 +1029,7 @@
 	Recently Used	Usados recentemente
 	Remove from Comparison	Remover da comparação
 	Remove {source}	Remover {source}
+	Replacing	Substituindo
 	Rescan Folders	Verificar pastas novamente
 	Reset Preview	Redefinir pré-visualização
 	Resolve Duplicates…	Resolver duplicatas…

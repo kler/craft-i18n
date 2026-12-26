@@ -44,10 +44,13 @@
 	Character Style Options…
 	Character Style:
 	Character Styles panel
+	Check for Updates…
 	Choose a link.
 	Choose at least one layout.
 	Clip to Frame
 	Close Book
+	Close Tab Group
+	Collapse to Icons
 	Collect objects with the Content Collector (B); place them with the Content Placer.
 	Color Group Options
 	Color Group Options…
@@ -83,6 +86,7 @@
 	Delete Tab
 	Delete Table
 	Delete Unused Layers
+	DesignCraft page
 	Display Border if Paragraph Splits Across Frames/Columns
 	Do Not Align to Baseline Grid
 	Do not Print or Export
@@ -171,6 +175,8 @@
 	Keep Options
 	Keep with Next:
 	Keep with Previous
+	Kerning/Tracking Step
+	Kerning/Tracking:
 	Layer Options for "{name}"…
 	Leader:
 	Leading:
@@ -238,8 +244,10 @@
 	On Next Page
 	One record
 	Open Book
+	Open Recent File
 	Optical Margin Alignment
 	Optical Margin Size
+	Origin:
 	Outside Gutter:
 	Overprint Gap
 	PDF Preset:
@@ -287,6 +295,7 @@
 	Process Magenta
 	Process Yellow
 	Put each version in its own folder
+	Recent files
 	Recently Used
 	Record
 	Records per page

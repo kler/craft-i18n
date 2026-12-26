@@ -43,6 +43,7 @@
 	+ Opt	+ Opt
 	0 fastest, 8 smallest	0 mais rápido, 8 menor
 	1 frame ({seconds} s)	1 quadro ({seconds} s)
+	1 result · {sources} transcribed · {missing} not transcribed	1 resultado · {sources} transcritas · {missing} não transcritas
 	10 Bit Black Point	Ponto preto de 10 bits
 	10 Bit White Point	Ponto branco de 10 bits
 	10-bit color	Cor de 10 bits
@@ -459,6 +460,7 @@
 	Cancelled	Cancelada
 	Candle Color	Cor da tomada
 	Candle color	Cor da tomada
+	Cannot check export destination: {e}	Não é possível verificar o destino da exportação: {e}
 	Cannot open {dir}: {e}	Não é possível abrir {dir}: {e}
 	Cannot read script as UTF-8 text: {error}	Não é possível ler o roteiro como texto UTF-8: {error}
 	Cannot read script: {error}	Não é possível ler o roteiro: {error}
@@ -599,6 +601,7 @@
 	Codec: {codec}	Codec: {codec}
 	Cold Mono	Monocromático frio
 	Collect Files and Copy to New Location	Coletar arquivos e copiar para um novo local
+	Collecting system information…	Coletando informações do sistema…
 	Color & Alpha	Cor e alfa
 	Color 1	Cor 1
 	Color 2	Cor 2
@@ -668,9 +671,12 @@
 	Cool, desaturated and punchy	Frio, dessaturado e marcante
 	Copy and Create Proxies	Copiar e criar proxies
 	Copy Paste Includes Sequence Markers	Copiar e colar inclui marcadores da sequência
+	Copy these details into your bug report.	Copie estes detalhes para o seu relatório de erro.
 	Core Width	Largura do núcleo
 	Corner Pin	Fixação de cantos
 	Corner Radius	Raio do canto
+	Could not open the search result: {error}	Não foi possível abrir o resultado da pesquisa: {error}
+	Couldn't copy the system information: {error}	Não foi possível copiar as informações do sistema: {error}
 	Couldn't open your web browser	Não foi possível abrir seu navegador web
 	Count	Contagem
 	Countdown Sound Cues	Bipes de contagem regressiva
@@ -815,6 +821,7 @@
 	Demo footage	Clipes de demonstração
 	Demo Project	Projeto de demonstração
 	Demo project	Projeto de demonstração
+	Demosaic	Demosaico
 	DeNoise	Redutor de ruído
 	Denoise	Reduzir ruído
 	DeReverb	Redutor de reverberação
@@ -862,8 +869,9 @@
 	Distribute Space Vertically	Distribuir espaço verticalmente
 	Distribute Vertically	Distribuir verticalmente
 	Do not delete cache files automatically	Não excluir arquivos de cache automaticamente
-	Dock Panel	Dock Panel
+	Dock Panel	Acoplar painel
 	Docking Action	Ação de acoplamento
+	DOCX Document (.docx)	Documento DOCX (.docx)
 	Does Not Contain	Não contém
 	Don't label speakers	Não identificar locutores
 	Don't Save	Não salvar
@@ -1014,6 +1022,7 @@
 	Export presets	Predefinições de exportação
 	Export Preset…	Exportar predefinição…
 	Export the labels to a preset file…	Exportar os rótulos para um arquivo de predefinição…
+	Export Transcript…	Exportar transcrição…
 	Export: no file chosen (agents: export.presets.export {path, names})	Exportar: nenhum arquivo escolhido (agentes: export.presets.export {path, names})
 	Export: no file chosen (agents: shortcuts.export {path})	Exportar: nenhum arquivo escolhido (agentes: shortcuts.export {path})
 	Exported graphics template to {path}	Modelo de gráficos exportado para {path}
@@ -1105,7 +1114,9 @@
 	Find in Script	Localizar no roteiro
 	Find in:	Localizar em:
 	Find Next	Localizar próximo
+	Find spoken words in any transcribed source, including unused clips.	Encontre palavras faladas em qualquer origem transcrita, inclusive em clipes não usados.
 	first marker	primeiro marcador
+	Fit oversized media	Ajustar mídia grande demais
 	Fit to frame	Ajustar ao quadro
 	FLAC	FLAC
 	FLAC (lossless)	FLAC (sem perdas)
@@ -1180,6 +1191,7 @@
 	Front Only	Somente frontais
 	Full	Total
 	Full screen	Tela cheia
+	Full Screen on Monitor	Tela cheia no monitor
 	Fuzz	Fuzz
 	Gain	Ganho
 	Gamut Warning	Aviso de gama de cores
@@ -1305,6 +1317,7 @@
 	HDR Range	Faixa HDR
 	HDR Specular	Especular HDR
 	HDR White	Branco HDR
+	HDR10 base layer	camada base HDR10
 	Head	Início
 	Head and Tail	Início e fim
 	Head Size	Tamanho da cabeça
@@ -1339,6 +1352,7 @@
 	Highlights: clipped (highlight recovery is not available yet)	Realces: cortados (a recuperação de realces ainda não está disponível)
 	Highpass	Passa-altas
 	Hindi digits	Dígitos hindi
+	HLG base layer	camada base HLG
 	HLS Vectorscope + Histogram	Vetorscópio HLS + histograma
 	Hold	Retenção
 	Hold Filters	Congelar filtros
@@ -1361,6 +1375,7 @@
 	Hue vs Hue	Matiz x matiz
 	Hue vs Luma	Matiz x luminância
 	Hue vs Sat	Matiz x saturação
+	HWPX Document (.hwpx)	Documento HWPX (.hwpx)
 	I/O Buffer Size	Tamanho do buffer de E/S
 	Icon View	Visualização em ícones
 	Ignore Alpha	Ignorar alfa
@@ -1400,6 +1415,8 @@
 	Include Handles:	Incluir margens:
 	Include Preview Files	Incluir arquivos de pré-visualização
 	Include Proxies	Incluir proxies
+	Include speaker names	Incluir nomes dos locutores
+	Include timecodes	Incluir timecodes
 	Incoming	Clipe seguinte
 	Increase Audio Tracks Height	Aumentar a altura das faixas de áudio
 	Increase Clip Volume	Aumentar o volume do clipe
@@ -1436,6 +1453,7 @@
 	Interpret Footage	Interpretar clipes
 	Interpret Footage…	Interpretar clipes…
 	Intro Duration	Duração da introdução
+	Invalid duration	Duração inválida
 	Inverse Falloff	Atenuação inversa
 	Invert Alpha	Inverter alfa
 	Invert Blur	Inverter desfoque
@@ -1833,6 +1851,7 @@
 	Navigate to Previous Line	Ir para a linha anterior
 	Navigate to Previous Word	Ir para a palavra anterior
 	Navigate to Start of Segment	Ir para o início do segmento
+	Needs analysis	Precisa de análise
 	Neon Color	Cor neon
 	Neon Wipe	Cortina neon
 	Nested Sequence Name	Nome da sequência aninhada
@@ -1871,6 +1890,7 @@
 	No candidates yet — Search a folder or Locate the file.	Ainda não há candidatos: pesquise uma pasta ou localize o arquivo.
 	No captions on this track. Press + to add one at the playhead.	Nenhuma legenda nesta faixa. Pressione + para adicionar uma no cursor de reprodução.
 	no Chinese font is installed on this system; the interface stays in English	nenhuma fonte chinesa está instalada neste sistema; a interface permanece em inglês
+	no compatible base layer	nenhuma camada base compatível
 	No contributor data was built into this copy.	Esta cópia não inclui dados de colaboradores.
 	No effects	Nenhum efeito
 	No events.	Nenhum evento.
@@ -1885,10 +1905,12 @@
 	No matching captions.	Nenhuma legenda correspondente.
 	No matching markers	Nenhum marcador correspondente
 	No matching text.	Nenhum texto correspondente.
+	No matching words.	Nenhuma palavra correspondente.
 	No model credits were built into this copy.	Esta cópia não inclui créditos de modelos.
 	No Motion	Sem movimento
 	No multi-camera clip at the playhead	Nenhum clipe multicâmera no cursor de reprodução
 	No plugins are installed. Changes will take effect the next time you start FilmCraft.	Nenhum plug-in instalado. As alterações terão efeito na próxima vez que o FilmCraft for iniciado.
+	No save dialog is available; run the command with a `path`.	Nenhuma caixa de diálogo para salvar está disponível; execute o comando com um `path`.
 	No saved colors	Nenhuma cor salva
 	No saved guide templates.	Nenhum modelo de guias salvo.
 	No Scroll	Sem rolagem
@@ -2077,6 +2099,7 @@
 	Place files dropped onto the Timeline directly on the Timeline	Colocar os arquivos soltos na linha do tempo diretamente nela
 	Placement	Posicionamento
 	Placement:	Posicionamento:
+	Plain Text (.txt)	Texto sem formatação (.txt)
 	Plain text .txt supported.	Compatível com texto sem formatação .txt.
 	Plain-text script	Roteiro em texto sem formatação
 	Plate	Placa
@@ -2323,6 +2346,7 @@
 	Replaced {n} font uses	{n} usos de fontes substituídos
 	Replicate	Replicar
 	Report an issue	Relatar um problema
+	reserved base layer	camada base reservada
 	Reset All Parameters	Redefinir todos os parâmetros
 	Reset Duration	Redefinir duração
 	Reset Effect	Redefinir efeito
@@ -2340,6 +2364,7 @@
 	Restore Frame	Restaurar quadro do painel
 	Restore open sequences when opening projects	Restaurar as sequências abertas ao abrir projetos
 	Restore Original	Restaurar original
+	Restore Program Monitor	Restaurar monitor do programa
 	Restore View Preset	Restaurar predefinição de visualização
 	Restore Workspace	Restaurar área de trabalho
 	Restrict Trims To Subclip Boundaries	Restringir aparagens aos limites do subclipe
@@ -2453,16 +2478,24 @@
 	Script settings	Configurações do roteiro
 	Script text exceeds the 4 MiB import limit	O texto do roteiro excede o limite de importação de 4 MiB
 	Script text needs room for five leading setup lines	O texto do roteiro precisa de espaço para cinco linhas iniciais de preparação
+	SDR base layer	camada base SDR
+	Search all source transcripts	Pesquisar em todas as transcrições de origem
 	Search Bin	Pasta de pesquisa
 	Search commands or keys	Pesquisar comandos ou teclas
+	Search could not start: {error}	Não foi possível iniciar a pesquisa: {error}
 	Search effects	Pesquisar efeitos
+	Search failed; the project is unchanged	A pesquisa falhou; o projeto não foi alterado
 	Search fields	Pesquisar campos
 	Search in:	Pesquisar em:
+	Search limit reached. Refine your query.	Limite da pesquisa atingido. Refine sua consulta.
 	Search markers	Pesquisar marcadores
 	Search name, notes, author	Pesquisar nome, notas ou autor
 	Search presets	Pesquisar predefinições
+	Search results	Resultados da pesquisa
+	Search status	Status da pesquisa
 	Search templates	Pesquisar modelos
 	Search text	Texto da pesquisa
+	Search worker stopped	O processo de pesquisa parou
 	Search:	Pesquisar:
 	second(s)	segundo(s)
 	Seconds	Segundos
@@ -2627,6 +2660,7 @@
 	Show/Hide Tracks…	Mostrar/ocultar faixas…
 	Shows a report on this computer.	Exibe um relatório sobre este computador.
 	Shows the version, community links and credits in a FilmCraft window.	Exibe a versão, links da comunidade e créditos em uma janela do FilmCraft.
+	Shows this computer's details to copy into a bug report.	Mostra os detalhes deste computador para copiar em um relatório de erro.
 	Shrink	Encolher
 	Shutter Angle	Ângulo do obturador
 	Shuttle Left	Shuttle para a esquerda
@@ -2737,10 +2771,12 @@
 	Square 1:1	Quadrado 1:1
 	Square Pixels (1.0)	Pixels quadrados (1.0)
 	Stabilization	Estabilização
+	Stabilize	Estabilizar
 	Stabilize Only	Somente estabilizar
 	Stabilize, Crop	Estabilizar, cortar
 	Stabilize, Crop, Auto-scale	Estabilizar, cortar, escalar automaticamente
 	Stabilize, Synthesize Edges	Estabilizar, sintetizar bordas
+	Stabilizing	Estabilizando
 	Stack	Empilhar
 	Stack Clips	Empilhar clipes
 	Stages	Estágios
@@ -2840,6 +2876,11 @@
 	System Compatibility Report	Relatório de compatibilidade do sistema
 	System Compatibility Report…	Relatório de compatibilidade do sistema…
 	System Default	Padrão do sistema
+	System Info	Informações do sistema
+	System information	Informações do sistema
+	System information copied	Informações do sistema copiadas
+	System information is ready to copy	As informações do sistema estão prontas para copiar
+	System Info…	Informações do sistema…
 	System Language	Idioma do sistema
 	Tag Color	Cor da etiqueta
 	Take	Tomada
@@ -2905,6 +2946,7 @@
 	Time Interpolation	Interpolação de tempo
 	Time is outside the supported range	O tempo está fora do intervalo suportado
 	Time Remapping	Remapeamento de tempo
+	Time ruler	Régua de tempo
 	Timebase:	Base de tempo:
 	Timecode	Timecode
 	Timecode Conversion	Conversão de timecode
@@ -2981,12 +3023,17 @@
 	Transcribe Sequence…	Transcrever sequência…
 	Transcribe…	Transcrever…
 	Transcript	Transcrição
+	Transcript Export Settings	Configurações de exportação da transcrição
 	Transcription	Transcrição
 	Transcription preferences	Preferências de transcrição
 	Transformers	Transformadores
 	Transience	Transientes
+	Transition	Transição
 	Transition Completion	Conclusão da transição
+	Transition controls	Controles de transição
+	Transition settings	Configurações de transição
 	Transition Softness	Suavidade da transição
+	Transition timeline	Linha do tempo da transição
 	Transitions	Transições
 	Transmit Multi-Camera View	Transmitir visualização multicâmera
 	Transparency Grid	Grade de transparência
@@ -3025,6 +3072,7 @@
 	Type a shortcut… (Esc cancels)	Digite um atalho… (Esc cancela)
 	UI Scale	Escala da interface
 	UI:	Interface:
+	Ultra HD Blu-ray HDR base layer	camada base HDR de Ultra HD Blu-ray
 	Ultra Key	Ultra Key
 	Uncompressed (PCM)	Sem compressão (PCM)
 	Undock Panel	Desacoplar painel
@@ -3032,6 +3080,7 @@
 	Uniform Spacing	Espaçamento uniforme
 	Universal Counting Leader…	Cabeçote de contagem universal…
 	Unlink	Desvincular
+	unlisted base layer	camada base não listada
 	Unreadable	Ilegível
 	Unrendered: render to play back in real time	Não renderizado: renderize para reproduzir em tempo real
 	Unrendered: should play back in real time	Não renderizado: deve reproduzir em tempo real
@@ -3052,6 +3101,8 @@
 	Upper Frequency	Frequência superior
 	Upper Left	Superior esquerdo
 	Upper Right	Superior direito
+	Use a query of at most {count} bytes.	Use uma consulta de no máximo {count} bytes.
+	Use at most {count} words.	Use no máximo {count} palavras.
 	Use Color Noise	Usar ruído colorido
 	Use Default Graphics	Usar gráficos padrão
 	Use Effect Shutter Angle	Usar o ângulo do obturador do efeito
@@ -3200,6 +3251,7 @@
 	Whisper small (most accurate)	Whisper small (mais preciso)
 	Whisper tiny (fastest)	Whisper tiny (mais rápido)
 	White Balance	Balanço de branco
+	White balance	Balanço de branco
 	White Input Level	Nível de entrada do branco
 	White/Black	Branco/preto
 	Wide gamut color (composite in BT.2020)	Cor de gama ampla (compor em BT.2020)
@@ -3247,7 +3299,10 @@
 	{active} (modified)	{active} (modificado)
 	{category} · My Template	{category} · Meu modelo
 	{codec} · {rate} Hz · {n} channel(s)	{codec} · {rate} Hz · {n} canal(is)
+	{count} matches lie outside their source and are not listed.	{count} correspondências estão fora da origem e não são listadas.
+	{count} results · {sources} transcribed · {missing} not transcribed	{count} resultados · {sources} transcritas · {missing} não transcritas
 	{count} selected	{count} selecionado(s)
+	{count} words over 8 KB were not searched.	{count} palavras com mais de 8 KB não foram pesquisadas.
 	{current} of {count}	{current} de {count}
 	{first} - Merged	{first} - Mesclado
 	{first} Multicam	{first} Multicâmera

@@ -859,6 +859,7 @@
 	Current Track:
 	Current time
 	Custom Location
+view.res.custom	Custom...
 	Cycle Mask Colors
 	Cylinder Wrap
 	Dashed Lines
@@ -900,6 +901,7 @@
 	EffectCraft may use: {} (installed RAM unknown)
 	EffectCraft may use: {} of {}
 	EffectCraft on getartcraft.com
+window.panel	Effects & Presets
 	Embed footage files
 	Embed up to (MB)
 	Embedded / sRGB
@@ -957,6 +959,7 @@
 	Front: Color
 	GPU Acceleration (no GPU: software)
 	GPU Acceleration ({})
+	GPU Frames Rendered at Once
 	GPU Information...
 	Gaussian Blur (Legacy)
 	Generate Fill Layer
@@ -1074,6 +1077,7 @@
 	Noise Type:
 	Non-Sequence Footage
 	None (leave them out)
+layer.newNull	Null Object
 	Null Settings
 	Number of Recent Fonts to Display
 	OCIO CDL Transform
@@ -1167,6 +1171,7 @@
 	Remove Point
 	Remove this object's strokes
 	Rename to
+window.panel	Render Queue
 	Render every n-th pixel
 	Repair
 	Replace with Precomposition
@@ -1242,6 +1247,7 @@
 	Skipped {} more file(s) while a dialog is open; import them again after it
 	Slider Control
 	Snap (key drags snap to the current time and other keys)
+edit.purge	Snapshot
 	Snapshot taken
 	Software Rendering
 	Solid Settings
@@ -1279,6 +1285,7 @@
 	Stroke Color: RGB
 	Stroke Color: Saturation
 	Stroke Over Fill
+layer.addTextAnimator	Stroke Width
 	Stroke order
 	Stroke width presets
 	Subscript / Inferior
@@ -1297,6 +1304,7 @@
 	Temporal Motion Blur
 	Temporal Path
 	Text Animation
+menu	Text Animation Presets
 	Text Engine
 	Text direction
 	Texturize
@@ -1313,6 +1321,7 @@
 	Total Offset
 	Track
 	Track Mask:
+menu	Track Matte
 	Track Matte pick whip: drag onto a layer
 	Track Name
 	Track Type:
@@ -1323,6 +1332,7 @@
 	Twist Wipe
 	UNC paths (\\\\server\\share)
 	Unable to solve camera
+	Update check is not supported in the web browser.
 	Upper Field First
 	Use Current Time
 	Use Dimensions From
@@ -1354,9 +1364,11 @@
 	Warn User When Executing Files
 	Warp Dissolve
 	Warp Stabilizer
+ec.distort.warpstabilizer	Warp Stabilizer
 	Waveform
 	Window Graphics
 	Window Graphics applies from the next launch. When the graphics driver stops EffectCraft as its window opens, the next launch switches to OpenGL.
+layer.quality	Wireframe
 	Word Wrap
 	Working gamma
 	Working space

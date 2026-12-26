@@ -1468,3 +1468,35 @@ dash style	Dash	Traço
 	▶ Play All	▶ Reproduzir tudo
 	▶ Play From	▶ Reproduzir de
 	◀ Previous	◀ Anterior
+	Accept All ({})	Aceitar todas ({})
+	Action Button: {k}	Botão de ação: {k}
+	Body sample  {minor}	Exemplo de texto  {minor}
+	Compared with {}	Comparada com {}
+	DeckCraft can't export “{other}”	O DeckCraft não consegue exportar “{other}”
+	Dictionary: {}	Dicionário: {}
+	From Bottom-Right	De baixo à direita
+	From Top-Left	De cima à esquerda
+	From Top-Right	De cima à direita
+	Heading sample  {major}	Exemplo de título  {major}
+	Horizontal In	Horizontal para dentro
+	Horizontal Out	Horizontal para fora
+	Inserted {} slides	{} slides inseridos
+	No recent presentations match “{}”.	Nenhuma apresentação recente corresponde a “{}”.
+	No sound: {err}	Sem som: {err}
+	No themes or templates match “{}”.	Nenhum tema ou modelo corresponde a “{}”.
+	Pasted image.png	Imagem colada.png
+	Reading the file: {secs:.0} s	Lendo o arquivo: {secs:.0} s
+	Reject All ({})	Rejeitar todas ({})
+	Replaced “{from}” with “{}”.	“{from}” substituída por “{}”.
+	Saved {path}	{path} salvo
+	Shape {}	Forma {}
+	Slide {} changed	Slide {} alterado
+	Slide {} deleted	Slide {} excluído
+	Stopped opening {}	A abertura de {} foi interrompida
+	Style {i}	Estilo {i}
+	Text: {text}	Texto: {text}
+	Timing bar {}	Barra de tempo {}
+	Vertical Out	Vertical para fora
+	{n} slides per page	{n} slides por página
+	{} of {}	{} de {}
+	“{from}” isn't used explicitly.	“{from}” não é usada explicitamente.

@@ -2980,6 +2980,7 @@ file-filter	Composite fonts	Fontes compostas
 	Convert Units	Converter unidades
 	Convert {name} to process	Converter {name} em processo
 	Convert:	Converter:
+@msg	Converting {name}	Convertendo {name}
 	Converts the artwork and artboards on the canvas to the display's color profile where the system does not already do so; off, the canvas is drawn in sRGB.	Converte a arte e as pranchetas na tela para o perfil de cores do monitor onde o sistema ainda não faz isso; desativado, a tela é desenhada em sRGB.
 	Convex	Convexo
 	Cool	Frias
@@ -5516,9 +5517,9 @@ digits	Kannada	Canarês
 	Kinsoku Shori Type	Tipo de Kinsoku Shori
 	Kite	Pipa
 	Knife	Faca
-	Knockout Group	Grupo de isolamento
-@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos de isolamento com traçados de pincel sobre outros elementos translúcidos são gravados como grupos de isolamento do PDF: seus elementos translúcidos ocultam por completo o que cobrem
-@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos de isolamento com elementos translúcidos sobrepostos demais são gravados como grupos de isolamento do PDF: seus elementos translúcidos ocultam por completo o que cobrem
+	Knockout Group	Grupo vazado
+@msg	knockout groups with brushed strokes over other translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com traçados de pincel sobre outros elementos translúcidos são gravados como grupos vazados do PDF: seus elementos translúcidos ocultam por completo o que cobrem
+@msg	knockout groups with too many overlapping translucent elements are written as PDF knockout groups: their translucent elements knock out what they cover fully	grupos vazados com elementos translúcidos sobrepostos demais são gravados como grupos vazados do PDF: seus elementos translúcidos ocultam por completo o que cobrem
 @msg	knockout must be "on", "off", "neutral" or a bool, not {v}	knockout deve ser "on", "off", "neutral" ou um booleano, não {v}
 	Konkani	Concani
 	Korean Composition Settings	Configurações de composição coreana
@@ -7206,7 +7207,7 @@ digits	Odia	Oriá
 @msg	onto, above, below, icon and a column place belong to window.panel.float and window.panel.dock	onto, above, below, icon e uma posição de coluna pertencem a window.panel.float e window.panel.dock
 @msg	onto, above, below, icon and a column place take no anchor, side, zone or before	onto, above, below, icon e uma posição de coluna não aceitam anchor, side, zone nem before
 @msg	onto, above, below, icon and a column place take no x, y, width or height	onto, above, below, icon e uma posição de coluna não aceitam x, y, width nem height
-	Opacity & Mask Define Knockout Shape	Opacidade e máscara definem forma de isolamento
+	Opacity & Mask Define Knockout Shape	Opacidade e máscara definem a forma do vazado
 	Opacity Mask	Máscara de opacidade
 	Opacity Mask Info	Informações da máscara de opacidade
 	Opacity Mask Options	Opções da máscara de opacidade
@@ -7304,6 +7305,7 @@ shape	Open	Aberta
 	Opening Files	Abertura de arquivos
 	Opening it left out what VectorCraft can't read yet ({what}), so replacing it loses that for good. Save under another name to keep it.	Ao abri-lo, ficou de fora o que o VectorCraft ainda não consegue ler ({what}), então substituí-lo perde isso para sempre. Salve com outro nome para mantê-lo.
 	Opening the connection…	Abrindo a conexão…
+@msg	Opening {name}	Abrindo {name}
 	Opens files in other apps	Abre arquivos em outros aplicativos
 	Opens network connections	Abre conexões de rede
 	OpenType Features	Recursos OpenType
@@ -7450,13 +7452,14 @@ imageTrace	Outline	Contorno
 	Page information	Informações da página
 	Page Information	Informações da página
 	Page Isolated Blending	Isolamento de mesclagem da página
-	Page Knockout Group	Grupo de isolamento da página
+	Page Knockout Group	Grupo vazado da página
 @msg	page must be a whole number from 1	page deve ser um número inteiro a partir de 1
 	Page preview	Visualização da página
 @msg	page size {w} × {h}	tamanho da página {w} × {h}
 @msg	page takes a number	page aceita um número
 @msg	page thumbnail: {e}	miniatura de página: {e}
 @msg	page {0} does not exist (the PDF has {1})	a página {0} não existe (o PDF tem {1})
+	Page {n} of {total}	Página {n} de {total}
 @msg	page {page} of the PDF has no objects	a página {page} do PDF não tem objetos
 @msg	page {page}: `{file}` has {n} {artboards}	página {page}: `{file}` tem {n} {artboards}
 @msg	page {page}: `{name}` has {n} {pages}	página {page}: `{name}` tem {n} {pages}
@@ -10605,8 +10608,8 @@ file-filter	Templates	Modelos
 @msg	the key store can't read or keep the key	o armazenamento de chaves não consegue ler nem manter a chave
 @msg	the key store failed ({e})	o armazenamento de chaves falhou ({e})
 @msg	the key store is locked or can't be reached ({e})	o armazenamento de chaves está bloqueado ou não pode ser acessado ({e})
-@msg	the knockout of 1 layer wasn't applied	o isolamento de 1 camada não foi aplicado
-@msg	the knockout of {n} layers wasn't applied	o isolamento de {n} camadas não foi aplicado
+@msg	the knockout of 1 layer wasn't applied	o vazado de 1 camada não foi aplicado
+@msg	the knockout of {n} layers wasn't applied	o vazado de {n} camadas não foi aplicado
 	The language of the interface; Auto uses the system's language. The dialog switches language as soon as you choose one.	O idioma da interface; Automático usa o idioma do sistema. A caixa de diálogo troca de idioma assim que você escolhe um.
 	The larger budget raises each object filter run's base instructions fivefold and keeps the same allowance per input byte; heavy filters, live effects, exporters and importers keep their own limits.	O orçamento maior quintuplica as instruções básicas de cada execução de um filtro de objeto e mantém a mesma cota por byte de entrada; filtros pesados, efeitos dinâmicos, exportadores e importadores mantêm seus próprios limites.
 	The last launch of VectorCraft stopped while the plug-in {name} was loading. It may not be what stopped it.	A última inicialização do VectorCraft parou enquanto o plug-in {name} era carregado. Ele pode não ser a causa.
@@ -12092,7 +12095,7 @@ liquify-tool	Warp	Distorcer
 	Web 1920×1080	Web 1920×1080
 	Web Safe 216	Web Safe 216
 	Web Safe RGB	RGB Web Safe
-	Web Shift	Web Shift
+	Web Shift	Ajuste para a Web
 	Web Snap:	Web snap:
 	WebP	WebP
 @msg	WebP colour profile: {e}	perfil de cores WebP: {e}
@@ -12579,6 +12582,7 @@ variable-list-two	{0}, {1}	{0} e {1}
 	{n} match	{n} correspondência
 	{n} matches	{n} correspondências
 @plural	{n} more export waiting|{n} more exports waiting	Mais {n} exportação aguardando|Mais {n} exportações aguardando
+@plural	{n} more file waiting|{n} more files waiting	mais {n} arquivo aguardando|mais {n} arquivos aguardando
 	{n} more paths follow.	Seguem-se mais {n} caminhos.
 @plural	{n} more rule: Export writes it.|{n} more rules: Export writes every one.	{n} regra a mais: Exportar a escreve.|{n} regras a mais: Exportar escreve cada uma.
 @plural	{n} more save waiting|{n} more saves waiting	Mais {n} salvamento aguardando|Mais {n} salvamentos aguardando

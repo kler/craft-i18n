@@ -15,6 +15,7 @@
 	Changed since added
 	Clear Filters
 	Clear Search
+@msg	Converting {name}
 	Couldn't copy to your system's fonts folder: {error}
 	Couldn't download
 	Couldn't install
@@ -419,6 +420,7 @@ shape	Open
 	Open-source vector illustration in pure Rust.
 	Opening Files
 	Opening the connection…
+@msg	Opening {name}
 	OpenType Features
 @msg	operand too large
 	Optical
@@ -482,6 +484,7 @@ shape	Open
 	Page preview
 @msg	page takes a number
 @msg	page thumbnail: {e}
+	Page {n} of {total}
 @msg	page {page} of the PDF has no objects
 @msg	page {page}: `{file}` has {n} {artboards}
 @msg	page {page}: `{name}` has {n} {pages}
@@ -2809,6 +2812,7 @@ liquify-tool	Warp
 @msg	warpStyle can only edit an applied Warp effect
 	WCAG 2.2 contrast minimums: normal text AA 4.5:1 (1.4.3) and AAA 7:1 (1.4.6), large text AA 3:1 and AAA 4.5:1, graphics and controls AA 3:1 (1.4.11).
 	Weather Icons
+	Web Shift
 @msg	WebP colour profile: {e}
 @msg	WebP encoding failed: {e}
 	When on, a number typed without a unit into a field in picas is read in points.
@@ -3147,6 +3151,7 @@ variable-list-two	{0}, {1}
 @plural	{n} linked image changed since this document was saved. Show the new version?|{n} linked images changed since this document was saved. Show the new versions?
 	{n} match
 	{n} matches
+@plural	{n} more file waiting|{n} more files waiting
 	{n} more paths follow.
 @plural	{n} more save waiting|{n} more saves waiting
 	{n} ppi
@@ -6757,3 +6762,6 @@ liquify-kind	images
 @msg	invalid array length
 @msg	invalid assignment target
 @msg	invalid brush: {e}
+	Knockout Group
+	Opacity & Mask Define Knockout Shape
+	Page Knockout Group
