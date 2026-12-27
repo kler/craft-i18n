@@ -19,7 +19,8 @@
 	(select)	(välj)
 	* Wildcard Match	* Jokerteckenmatchning
 	*VARIES*	*VARIERAR*
-	+  |  Top  |  2D Wireframe	+  |  Ovanifrån  |  2D-trådmodell
+	*VARIES* values stay as each image has them until you change them.	*VARIERAR*-värden förblir som de är i varje bild tills du ändrar dem.
+	+  |  Top  |  2D Wireframe	+  |  Ovanifrån  |  2D-trådram
 	+Bin	+Bin
 	+LOC	+LOC
 	0 asks for the height each time text is placed; a fixed height is used for all text in the style.	Med 0 frågas efter höjden varje gång text placeras; med en fast höjd används den för all text i stilen.
@@ -55,6 +56,8 @@
 	A dimension style with this name already exists.	Det finns redan en måttstil med det här namnet.
 	A drawing opened from a file keeps that file's format.	En ritning som öppnats från en fil behåller filens format.
 	A file path is required.	En sökväg krävs.
+	A multiline style with this name already exists.	Det finns redan en multilinjestil med det här namnet.
+	A name has up to 31 characters and none of < > / \\ " : ; ? * | , = `	Ett namn har upp till 31 tecken och inget av < > / \\ " : ; ? * | , = `
 	A recovery copy of the drawing with unsaved changes was autosaved.	En återställningskopia av ritningen med osparade ändringar sparades automatiskt.
 	A recovery copy of the open drawing with unsaved changes was autosaved.	En återställningskopia av den öppna ritningen med osparade ändringar sparades automatiskt.
 	A segment is too small for the tile capture precision.	Ett segment är för kort för precisionen när rutan hämtas.
@@ -83,6 +86,8 @@
 	Additional Tools	Fler verktyg
 	Add…	Lägg till…
 	Adjust Distance	Justera avstånd
+	Adjust Image	Justera bild
+	Adjust...	Justera...
 	AI Agents	AI-agenter
 	AI apps reach the open CADCraft window once ArtCraft Launcher › Settings › AI agents is available on this computer. Until then they work with CADCraft without a window.	AI-appar når det öppna CADCraft-fönstret när ArtCraft Launcher › Inställningar › AI-agenter finns på den här datorn. Tills dess arbetar de med CADCraft utan fönster.
 	AI apps work with the desktop app; the web version has no connection for them.	AI-appar fungerar med skrivbordsappen; webbversionen har ingen anslutning för dem.
@@ -117,11 +122,12 @@
 	Angle between	Vinkel mellan
 	Angle format	Vinkelformat
 	Angle precision	Vinkelprecision
+	Angle: enter 10 to 170 degrees	Vinkel: ange 10 till 170 grader
 	Angstroms	Ångström
 	Angular zero suppression	Nollundertryckning för vinkelmått
 	Animation Effects	Animeringseffekter
 	Animation effects	Animeringseffekter
-	Annotation	Anteckning
+	Annotation	Annotering
 	Annotation scale	Annoteringsskala
 	Annotation Visibility	Annoteringssynlighet
 	Annotative	Annotativ
@@ -253,6 +259,7 @@
 	Camera	Kamera
 	Can't open the plot styles folder: {why}	Det går inte att öppna mappen för plottstilar: {why}
 	Cancel operation	Avbryt åtgärden
+	Caps	Ändar
 	Capture hatch tile	Hämta skrafferingsruta
 	Capture square tile from drawing	Hämta kvadratisk ruta från ritningen
 	Cartesian (x, y)	Kartesisk (x, y)
@@ -320,6 +327,7 @@ justify	Center	Centrum
 	Color Index	Färgindex
 	Color Selector	Färgväljare
 	Color used by at least one object	Färg som används av minst ett objekt
+	Color, element {number}	Färg, element {number}
 	Color-dependent	Färgberoende
 	Color-dependent (.ctb): a style for each color	Färgberoende (.ctb): en stil för varje färg
 	Color...	Färg...
@@ -337,6 +345,8 @@ justify	Center	Centrum
 	Command Line	Kommandorad
 	Command line history	Kommandoradens historik
 	Command Line History Lines	Rader i kommandoradens historik
+	Command line width	Kommandoradens bredd
+	Command Line Width	Kommandoradens bredd
 	Command Mode	Kommandoläge
 	Command Reference	Kommandoreferens
 	Compare Dimension Styles	Jämför måttstilar
@@ -393,6 +403,7 @@ justify	Center	Centrum
 	Current dimension style: {style}	Aktuell måttstil: {style}
 	Current Drawing	Aktuell ritning
 	Current layer	Aktuellt lager
+	Current multiline style: {style}	Aktuell multilinjestil: {style}
 	Current Scale Only	Bara aktuell skala
 	Current selection	Aktuell markering
 	Current text style	Aktuell textstil
@@ -489,7 +500,8 @@ menu	Dimension	Måttsättning
 	Dimensional Constraints	Måttvillkor
 	Direction	Riktning
 	Disassociate Dimensions	Lösgör mått
-	Discard Changes	Ignorera ändringar
+	Discard Changes	Släng ändringar
+	Display joints	Visa skarvar
 	Display plot styles	Visa plottstilar
 	Display text backwards?	Visa text baklänges?
 	Display text upside-down?	Visa text upp och ned?
@@ -571,6 +583,7 @@ menu	Edit	Redigera
 	Edit...	Redigera...
 	Editing plot styles in the dialog.	Redigerar plottstilar i dialogrutan.
 	Editing text styles in the dialog.	Redigerar textstilar i dialogrutan.
+	Elements	Element
 	Elliptical Arc	Elliptisk båge
 	Enable 3D mouse navigation	Slå på navigering med 3D-mus
 	Enable Dynamic Input (F12)	Slå på dynamisk inmatning (F12)
@@ -608,7 +621,7 @@ menu	Edit	Redigera
 	Enter a text edit mode option	Ange ett alternativ för textredigeringsläge
 	Enter a vertex editing option	Ange ett alternativ för hörnpunktsredigering
 	Enter alignment [TL/TC/TR/ML/MC/MR/BL/BC/BR]	Ange justering [TL/TC/TR/ML/MC/MR/BL/BC/BR]
-	Enter an annotation option	Ange ett anteckningsalternativ
+	Enter an annotation option	Ange ett annoteringsalternativ
 	Enter an extend mode option	Ange ett alternativ för förlängningsläge
 	Enter an implied edge extension mode	Ange ett läge för underförstådd kantförlängning
 	Enter an option	Ange ett alternativ
@@ -620,10 +633,11 @@ menu	Edit	Redigera
 	Enter angle of xline (0) or	Ange konstruktionslinjens vinkel (0) eller
 	Enter area of rectangle in current units	Ange rektangelns area i aktuella enheter
 	Enter array type	Ange arraytyp
-	Enter attribute prompt	Ange attributets fråga
+	Enter attribute prompt	Ange attributets ledtext
 	Enter attribute tag	Ange attributtagg
 	Enter attribute tag name	Ange attributets taggnamn
 	Enter attribute tag specification	Ange specifikation för attributtagg
+	Enter attribute tags to include	Ange attributtaggar att inkludera
 	Enter attribute value	Ange attributvärde
 	Enter attribute value specification	Ange specifikation för attributvärde
 	Enter attribute visibility setting	Ange inställning för attributsynlighet
@@ -659,8 +673,8 @@ menu	Edit	Redigera
 	Enter file name to import	Ange namn på filen som ska importeras
 	Enter fill color or None	Ange fyllningsfärg eller None
 	Enter first angle constraint	Ange första vinkelvillkor
-	Enter first line of annotation text	Ange första raden i kommentarstexten
-	Enter first line of annotation text or	Ange första raden av kommentarstexten eller
+	Enter first line of annotation text	Ange första raden i annoteringstexten
+	Enter first line of annotation text or	Ange första raden av annoteringstexten eller
 	Enter first tolerance value	Ange första toleransvärde
 	Enter fit tolerance	Ange anpassningstolerans
 	Enter Full Screen	Visa i helskärm
@@ -669,10 +683,12 @@ menu	Edit	Redigera
 	Enter group description	Ange gruppbeskrivning
 	Enter group name	Ange gruppnamn
 	Enter group name(s) to list	Ange gruppnamn att lista
+	Enter how to sort the text	Ange hur texten ska sorteras
 	Enter image frame setting	Ange inställning för bildram
 	Enter image lock option	Ange alternativ för bildlåsning
 	Enter inspection rate	Ange granskningshastighet
 	Enter inspection shape	Ange granskningsform
+	Enter join type	Ange typ av sammanfogning
 	Enter justification	Ange justering
 	Enter justification type	Ange justeringstyp
 	Enter knot parameterization	Ange knutparametrisering
@@ -685,6 +701,7 @@ menu	Edit	Redigera
 	Enter layer name(s) to list	Ange lagernamn att lista
 	Enter layer option for offset objects	Ange lageralternativ för förskjutna objekt
 	Enter layout name for copy	Ange layoutnamn för kopian
+	Enter layout name(s) to add or [?]	Ange namn på layouter att lägga till eller [?]
 	Enter layout name(s) to list	Ange layoutnamn att lista
 	Enter layout option	Ange layoutalternativ
 	Enter layout to make current	Ange layout som ska bli aktuell
@@ -766,7 +783,7 @@ menu	Edit	Redigera
 	Enter new value for PICKSTYLE	Ange nytt värde för PICKSTYLE
 	Enter new value for THICKNESS	Ange nytt värde för THICKNESS
 	Enter new value for XCLIPFRAME	Ange nytt värde för XCLIPFRAME
-	Enter next line of annotation text	Ange nästa rad med kommentarstext
+	Enter next line of annotation text	Ange nästa rad med annoteringstext
 	Enter next line of text (empty line to finish)	Ange nästa textrad (tom rad för att slutföra)
 	Enter next point	Ange nästa punkt
 	Enter number of actions	Ange antal åtgärder
@@ -784,7 +801,7 @@ menu	Edit	Redigera
 	Enter number of turns	Ange antal varv
 	Enter object ordering option	Ange alternativ för objektordning
 	Enter object type to rename	Ange objekttyp att byta namn på
-	Enter obliquing angle (press ENTER for none)	Ange lutningsvinkel (tryck på ENTER för ingen)
+	Enter obliquing angle (press ENTER for none)	Ange snedställningsvinkel (tryck på ENTER för ingen)
 	Enter old group name	Ange gammalt gruppnamn
 	Enter old layer name	Ange gammalt lagernamn
 	Enter option	Ange alternativ
@@ -810,8 +827,10 @@ menu	Edit	Redigera
 	Enter string to change	Ange sträng att ändra
 	Enter style name	Ange stilnamn
 	Enter symbol type to bind	Ange symboltyp att bädda in
+	Enter table title	Ange tabellens titel
 	Enter target layer name	Ange namn på mållager
 	Enter template file name	Ange namn på mallfil
+	Enter template or drawing file name	Ange filnamn för mall eller ritning
 	Enter text	Ange text
 	Enter text (use \\P for new paragraphs)	Ange text (använd \\P för nya stycken)
 	Enter text color (name, index or ByBlock)	Ange textfärg (namn, index eller ByBlock)
@@ -823,6 +842,7 @@ menu	Edit	Redigera
 	Enter the drawing to compare with (an open drawing's name or a file path)	Ange ritningen att jämföra med (namnet på en öppen ritning eller en sökväg)
 	Enter the maximum points for leader line	Ange största antal punkter för hänvisningslinjen
 	Enter the name of the block to replace	Ange namnet på blocket som ska ersättas
+	Enter the new case	Ange nytt skiftläge
 	Enter the number of columns	Ange antal kolumner
 	Enter the number of columns (|||)	Ange antal kolumner (|||)
 	Enter the number of items in the array	Ange antal objekt i arrayen
@@ -836,6 +856,9 @@ menu	Edit	Redigera
 	Enter the paper width,height in mm	Ange pappersbredd,höjd i mm
 	Enter the plotter to add a paper size to	Ange plottern som en pappersstorlek ska läggas till för
 	Enter the plotter to delete	Ange plottern att ta bort
+	Enter the starting number,increment	Ange startnummer,steg
+	Enter the tag of the attribute to number	Ange taggen för attributet som ska numreras
+	Enter the text the number replaces	Ange texten som numret ersätter
 	Enter the type of array	Ange typ av array
 	Enter tolerance location	Ange toleransens placering
 	Enter tool bar option	Ange alternativ för verktygsfält
@@ -862,6 +885,7 @@ menu	Edit	Redigera
 	Enter viewport arrangement	Ange vyfönsterarrangemang
 	Enter viewport configuration name	Ange namn på vyfönsterkonfiguration
 	Enter what to pick	Ange vad som ska väljas
+	Enter where to place the number	Ange var numret ska placeras
 	Enter X scale factor, specify opposite corner	Ange X-skalfaktor, ange motsatt hörn
 	Enter xref(s) to list	Ange xref att lista
 	Enter Y scale factor	Ange skalfaktor för Y
@@ -882,8 +906,10 @@ menu	Edit	Redigera
 	Explode Block	Lös upp block
 	Export Attribute Values...	Exportera attributvärden...
 	Export Comparison	Exportera jämförelse
+	Export failed: {error}	Exporten misslyckades: {error}
 	Export JSON...	Exportera JSON...
 	Export Layout to Model...	Exportera layout till modell...
+	Export SVG	Exportera SVG
 	Export Table	Exportera tabell
 	Export to PDF...	Exportera till PDF...
 	Export...	Exportera...
@@ -905,12 +931,14 @@ menu	Edit	Redigera
 	Extra Large Icons	Extra stora ikoner
 	Extrude	Extrudera
 	Face	Yta
+	Fade	Blekning
 	Feet	Fot
 	Field...	Fält...
 	File name and path	Filnamn och sökväg
 	File Tab	Filflik
 	File type	Filtyp
 	Fill angle	Fyllningsvinkel
+	Fill color	Fyllningsfärg
 	Fillet	Avrunda
 	Filters	Filter
 	Find All	Find All
@@ -921,6 +949,7 @@ menu	Edit	Redigera
 	First tracking point	Första spårningspunkt
 	Fit columns	Anpassa kolumner
 	Fit Points	Anpassningspunkter
+	Fit Text	Anpassa text
 	Fit to paper	Anpassa till papper
 	Fix	Fixera
 	Fix any errors detected?	Åtgärda upptäckta fel?
@@ -1008,6 +1037,7 @@ menu	Edit	Redigera
 	Horizontal stacking	Vågrät stapling
 	HorizontalDistance	Vågrätt avstånd
 	How many drawing units a length on paper shows. A ratio such as 1:50 typed in either field sets both.	Hur många ritningsenheter en längd på papperet motsvarar. Ett förhållande som 1:50 som skrivs in i något av fälten anger båda.
+	How much one notch of the mouse wheel zooms.	Hur mycket ett hack på mushjulet zoomar.
 	How to apply:	Använd så här:
 	ID Point	ID-punkt
 	Image Frame	Bildram
@@ -1030,6 +1060,7 @@ menu	Edit	Redigera
 	Importing a file replaces your {n} aliases, and any changes not applied yet.	Om du importerar en fil ersätts dina {n} alias och alla ändringar du inte har använt än.
 	In	In
 	in =	tum =
+	In millimetres, without a margin, and only the layers that plot.	I millimeter, utan marginal och endast de lager som plottas.
 	In-window Menu Bar	Menyrad i fönstret
 	Include blocks? (Yes: every instance of a changed block shows the change, selected or not)	Inkludera block? (Ja: varje instans av ett ändrat block visar ändringen, markerad eller inte)
 	Include in new selection set	Ta med i ny markering
@@ -1041,6 +1072,7 @@ menu	Edit	Redigera
 	Indicate dimension point to remove	Ange måttpunkt att ta bort
 	Indicate selection area	Visa markeringsområdet
 	Infer Constraints	Härled villkor
+	Inner arcs	Inre bågar
 	Inquiry	Information
 	Insert and Explode	Infoga och lös upp
 	Insert Block	Infoga block
@@ -1084,7 +1116,7 @@ menu	Edit	Redigera
 	Isometric snap	Isometriskt fäste
 	Items	Objekt
 	JIS	JIS
-	Jog angle	Brytvinkel
+	Jog angle	Knäckvinkel
 	Jogged	Bruten
 	Jogged Linear	Brutet linjärt
 	Justify Text	Justera text
@@ -1151,10 +1183,12 @@ menu	Edit	Redigera
 	Linetype Manager	Linjetypshanterare
 	Linetype Scale	Linjetypsskala
 	Linetype scale	Linjetypsskala
+	Linetype, element {number}	Linjetyp, element {number}
 	Linetype...	Linjetyp...
 	Lineweight	Linjetjocklek
 	Lineweight Display	Visning av linjetjocklek
 	Lineweight...	Linjetjocklek...
+	LISP command	LISP-kommando
 	List Blocks	Lista block
 	List Dimension Styles	Lista måttstilar
 	List Fonts	Lista typsnitt
@@ -1231,9 +1265,11 @@ menu	Edit	Redigera
 	Modes	Lägen
 menu	Modify	Ändra
 	Modify Dimension Style: {style}	Ändra måttstil: {style}
+	Modify Multiline Style: {style}	Ändra multilinjestil: {style}
 	Modify...	Ändra...
 	More than {n} aliases.	Fler än {n} alias.
 	More toolbar commands	Fler verktygsfältskommandon
+	Mouse wheel zoom speed	Zoomhastighet för mushjulet
 	Move sideways to pan; push/pull or twist to zoom.	Rör i sidled för att panorera; tryck, dra eller vrid för att zooma.
 	Move text, add leader	Flytta text, lägg till hänvisningslinje
 	Move text, no leader	Flytta text, ingen hänvisningslinje
@@ -1243,12 +1279,14 @@ menu	Modify	Ändra
 	Multileader style	Multihänvisningsstil
 	Multileader Style...	Multihänvisningsstil...
 	Multiline	Multilinje
+	Multiline Style Manager	Hantering av multilinjestilar
 	Multiline Style...	Multilinjestil...
 	Multiline Text	Flerradstext
 	Multiline text	Flerradstext
 	Multiline Text...	Flerradstext...
 	Multiline...	Multilinje...
 	Multiline: edit it with Edit Attributes	Multilinje: redigera den med Redigera attribut
+	Multilines use this style, so only its description can change. New makes a copy to edit.	Multilinjer använder den här stilen, så bara dess beskrivning kan ändras. Ny skapar en kopia som du kan redigera.
 	Multiple	Flera
 	Multiple Insert	Infoga flera
 	Multiple Point	Flera punkter
@@ -1281,6 +1319,7 @@ menu	Modify	Ändra
 	New Layout	Ny layout
 	New layout	Ny layout
 	New Layout from Area...	Ny layout från område...
+	New Multiline Style	Ny multilinjestil
 	New name	Nytt namn
 	New plot style table	Ny plottstilstabell
 	New Point Light	Nytt punktljus
@@ -1298,6 +1337,7 @@ menu	Modify	Ändra
 	New...	Ny...
 	Next Drawing	Nästa ritning
 	Next point (Press ENTER to end tracking)	Nästa punkt (tryck på ENTER för att avsluta spårning)
+	Next vertex	Nästa hörnpunkt
 	no alias	inget alias
 	No alias file loaded. REINIT replaces these aliases with a file's.	Ingen aliasfil inläst. REINIT ersätter dessa alias med en fils alias.
 	No block matches the filter.	Inget block matchar filtret.
@@ -1328,6 +1368,7 @@ menu	Modify	Ändra
 	Not available yet: CADCraft doesn't keep this setting.	Inte tillgängligt än: CADCraft sparar inte den här inställningen.
 	Not changed (edit them one reference at a time, in Edit Attributes): {tags}	Inte ändrade (redigera dem en referens i taget, i Redigera attribut): {tags}
 	Not Found	Hittades inte
+	Not in this drawing	Inte i den här ritningen
 	Not loaded	Inte inläst
 	Not stacked	Inte staplat
 	Nothing found	Nothing found
@@ -1361,6 +1402,8 @@ menu	Modify	Ändra
 	Oblique Angle	Snedställningsvinkel
 	Obliquing	Snedställning
 	Offset	Förskjut
+	Offset, element {number}	Förskjutning, element {number}
+	Offset: enter a valid number	Förskjutning: ange ett giltigt tal
 	Offsets must be within ±100000 mm	Förskjutningar måste vara inom ±100000 mm
 	On/Off	På/av
 	One of the Crafting Apps by the ArtCraft team and community.	En av Crafting Apps, gjord av ArtCraft-teamet och dess community.
@@ -1405,6 +1448,7 @@ menu	Modify	Ändra
 	Osnap Settings...	Inställningar för objektfäste...
 	Out	Ut
 	Outer	Yttre
+	Outer arc	Yttre båge
 	Over Ext Line 1	Över måttgränslinje 1
 	Over Ext Line 2	Över måttgränslinje 2
 	Over-constrained	Överbestämd
@@ -1522,13 +1566,14 @@ menu	Modify	Ändra
 	Preview of: {style} (overrides)	Förhandsvisning av: {style} (lokala ändringar)
 	Previous Drawing	Föregående ritning
 	Previous Layer	Föregående lager
+	Previous vertex	Föregående hörnpunkt
 	Primary Units	Primära enheter
 	Primitives	Grundformer
 	Print in grayscale	Skriv ut i gråskala
 	Print...	Skriv ut...
 	Printer/plotter	Skrivare/plotter
 	Profiles	Profiler
-	Prompt	Uppmaning
+	Prompt	Ledtext
 	Properties Inspector	Egenskapsinspektör
 	Properties Palette	Egenskapspalett
 	Properties:	Egenskaper:
@@ -1599,6 +1644,7 @@ menu	Modify	Ändra
 	Remove Style Overrides	Ta bort lokala ändringar av stilen
 	Remove the viewport override	Ta bort vyfönstrets åsidosättning
 	Remove Vertex	Ta bort hörnpunkt
+	Remove, element {number}	Ta bort, element {number}
 	Rename Dimension Style	Byt namn på måttstil
 	Rename Drawing Objects...	Byt namn på ritobjekt...
 	Rename Layer	Byt namn på lager
@@ -1631,6 +1677,7 @@ menu	Modify	Ändra
 	Reverse direction	Vänd riktning
 	Reverse left/right pan	Vänd panorering vänster/höger
 	Reverse up/down pan	Vänd panorering upp/ned
+	Reverse wheel zoom direction	Vänd zoomriktningen för mushjulet
 	Reverse zoom direction	Vänd zoomriktningen
 	Revision Cloud	Revideringsmoln
 	Revolve	Rotera runt axel
@@ -1644,6 +1691,7 @@ menu	Modify	Ändra
 	Rotate arrayed items?	Rotera objekten i arrayen?
 	Rotate arrayed objects?	Rotera arrayobjekten?
 	Rotate items	Rotera objekt
+	Rotate Text in Place	Rotera text på plats
 	Rotation angle	Rotationsvinkel
 	Row elevation	Höjdläge för rader
 	Row spacing	Radavstånd
@@ -1682,7 +1730,7 @@ menu	Modify	Ändra
 	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	Spara ditt arbete och starta om CADCraft. Återställningskopior erbjuds vid nästa start om det behövs.
 	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	Spara ditt arbete. Automatisk sparning försöker igen efter SAVETIME-intervallet; mappen anges under Alternativ.
 	Save...	Spara...
-	Saved in the plot styles folder. A layout that chooses it takes a copy into the drawing; later changes to the file don't reach that copy.	Sparas i mappen för plotstilar. En layout som väljer den tar en kopia in i ritningen; senare ändringar i filen når inte den kopian.
+	Saved in the plot styles folder. A layout that chooses it takes a copy into the drawing; later changes to the file don't reach that copy.	Sparas i mappen för plottstilar. En layout som väljer den tar en kopia in i ritningen; senare ändringar i filen når inte den kopian.
 	Saved model space configurations to place in this layout	Sparade modellrymdskonfigurationer att placera i den här layouten
 	Saved Path	Sparad sökväg
 	Saving writes {file}	Vid sparande skrivs {file}
@@ -1915,6 +1963,7 @@ menu	Modify	Ändra
 	Show only used colors	Visa endast använda färger
 	Show Quick Properties for selected objects	Visa snabbegenskaper för markerade objekt
 	Show System Cursor	Visa systemets muspekare
+	Show the images as their files have them	Visa bilderna så som de är i sina filer
 	Show this configuration's viewports	Visa den här konfigurationens vyfönster
 	Show, move, resize and add the model area of every layout	Visa, flytta, ändra storlek på och lägg till modellområdet för varje layout
 	Show/Hide Lineweight	Visa/dölj linjetjocklek
@@ -1940,7 +1989,7 @@ menu	Modify	Ändra
 	Some of these dimensions take their text height from a fixed-height text style.	Några av dessa mått får sin texthöjd från en textstil med fast höjd.
 	Sort text top-down?	Sortera text uppifrån och ned?
 	Source	Källa
-	Space	Space
+	Space	Blanksteg
 	Specified origin	Angivet origo
 	Specify a fit tolerance	Ange en anpassningstolerans
 	Specify a point	Ange en punkt
@@ -2265,7 +2314,8 @@ menu	Modify	Ändra
 	Suppress arrows	Utelämna pilar
 	Surveyor's Units	Lantmäterienheter
 	SVG drawings (SVG, SVGZ)	SVG-ritningar (SVG, SVGZ)
-	SW Isometric	SV-isometrisk
+	SVG draws the sheet at 1:1: Fit to paper and the scale do not apply	SVG ritar bladet i 1:1: Anpassa till papper och skalan gäller inte
+	SW Isometric	Isometrisk SV
 	Sweep	Svep
 	Switch between model space in a viewport and paper space	Växla mellan modellrymd i ett vyfönster och pappersrymd
 	Switch Drawing	Byt ritning
@@ -2321,9 +2371,10 @@ menu	Modify	Ändra
 	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	Den aktuella filen verkar inte vara hel, så {name} lämnas som den är och den aktuella filen kommer att ersättas.
 	The current file is kept as {name} until the next save.	Den aktuella filen sparas som {name} till nästa sparande.
 	The drawing changed. Close the window and open it again.	Ritningen har ändrats. Stäng fönstret och öppna det igen.
+	The drawing this window was opened for is closed; nothing was exported.	Ritningen som det här fönstret öppnades för är stängd; ingenting exporterades.
 	The drawing this window was opened for is closed; nothing was imported.	Ritningen som det här fönstret öppnades för är stängd; ingenting importerades.
 	The file could not be read to check whether someone else saved it ({reason}). Overwrite may replace their changes.	Filen kunde inte läsas för att kontrollera om någon annan har sparat den ({reason}). Skriv över kan ersätta deras ändringar.
-	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.	Filen tas bort från mappen för plotstilar. Ångra återställer den inte. Ritningar som har en kopia av tabellen plottas fortfarande med den.
+	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.	Filen tas bort från mappen för plottstilar. Ångra återställer den inte. Ritningar som har en kopia av tabellen plottas fortfarande med den.
 	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	Grafikenheten slutade fungera (drivrutinen återställdes eller en GPU slutade svara). CADCraft kan inte rita igen förrän appen startas om.
 	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.	Grafikdrivrutinen rapporterade ett fel{times}. CADCraft fortsatte att köras, men ritningen kanske inte visas korrekt.
 	The height must be a number, 0 or more.	Höjden måste vara ett tal, 0 eller mer.
@@ -2336,7 +2387,7 @@ menu	Modify	Ändra
 	The viewport of layout {name} is locked: unlock it to change its area	Vyfönstret i layouten {name} är låst: lås upp det för att ändra dess område
 	The width factor must be above 0 and at most 100.	Breddfaktorn måste vara större än 0 och högst 100.
 	There is no file system here to open {file} from; choose the file instead.	Det finns inget filsystem här att öppna {file} från; välj filen i stället.
-	There is no plot styles folder here: tables are kept in the drawing.	Det finns ingen mapp för plotstilar här: tabellerna lagras i ritningen.
+	There is no plot styles folder here: tables are kept in the drawing.	Det finns ingen mapp för plottstilar här: tabellerna lagras i ritningen.
 	There is nothing here yet.	Här finns inget än.
 	Thicken	Förtjocka
 	This block is already in the drawing, so its definition is used.	Det här blocket finns redan i ritningen, så dess definition används.
@@ -2348,6 +2399,7 @@ menu	Modify	Ändra
 	This drawing's layouts that use the table follow the new name.	Layouter i den här ritningen som använder tabellen följer med till det nya namnet.
 	This format can't keep these objects yet: {objects}.	Det här formatet kan ännu inte behålla följande objekt: {objects}.
 	This library has no drawings or blocks.	Det här biblioteket har inga ritningar eller block.
+	This multiline style was changed or removed meanwhile. Cancel and open it again.	Multilinjestilen har ändrats eller tagits bort under tiden. Avbryt och öppna den igen.
 	Tick size	Storlek på snedstreck
 	Time-sensitive right-click: a quick click is Enter, holding opens the menu	Tidskänsligt högerklick: ett snabbt klick är Enter, att hålla ned öppnar menyn
 	To get started, create or open a drawing.	Kom igång genom att skapa eller öppna en ritning.
@@ -2371,8 +2423,10 @@ menu	Modify	Ändra
 	Track orthogonally only	Spåra bara ortogonalt
 	Track using all polar angle settings	Spåra med alla polära vinkelinställningar
 	Trailing	Avslutande
+	Transparent background	Transparent bakgrund
 	Trim	Trimma
 	True Color	RGB-färg
+	True size for a laser cutter or CAM	Verklig storlek för laserskärare eller CAM
 	Turn All Layers On	Slå på alla lager
 	Turn Off Layer	Stäng av lager
 	Turn On Layer	Slå på lager
@@ -2427,7 +2481,7 @@ menu	Modify	Ändra
 	Use current origin	Använd aktuellt origo
 	Use for Model	Använd för modell
 	Use for this layout	Använd för den här layouten
-	Use landing	Använd anslutningslinje
+	Use landing	Använd avsats
 	Use object linetype	Använd objektets linjetyp
 	Use object lineweight	Använd objektets linjetjocklek
 	Use spaces between dashes: positive draws, negative skips, zero marks a dot.	Använd blanksteg mellan streck: positiva värden ritas, negativa hoppas över, noll ger en punkt.
@@ -2449,6 +2503,7 @@ menu	Modify	Ändra
 	Version 2010	Version 2010
 	Version 2013	Version 2013
 	Version 2018	Version 2018
+	Vertex	Hörnpunkt
 	Vertical text isn't available yet.	Lodrät text är inte tillgänglig än.
 	Vertical?	Lodrät?
 	VerticalDistance	Lodrätt avstånd
@@ -2498,14 +2553,14 @@ menu	View	Visa
 	Word-wrap text?	Radbryt text?
 	Working Set	Arbetsuppsättning
 	Workspace Switching	Byt arbetslayout
-	World	Världen
+	World	Värld
 	World UCS	Världs-UCS
 	Write Block	Skriv block till fil
 	Write Block Pick	Skriv block till fil – välj
 	Write Block was opened on another drawing; open it again.	Skriv block till fil öppnades för en annan ritning; öppna det igen.
 	X coordinate	X-koordinat
 	X offset (mm)	X-förskjutning (mm)
-	X-Ray	Genomskinlig
+	X-Ray	Röntgen
 	Xline	Konstruktionslinje
 	Xref	Xref
 	Xref and Block In-place Editing	Redigering av externa referenser och block på plats
@@ -2528,8 +2583,10 @@ menu	View	Visa
 	Zoom Window	Zooma fönster
 	{alias} is already defined; select it and use Edit.	{alias} är redan definierat. Markera det och använd Redigera.
 	{command} is an unknown command.	{command} är ett okänt kommando.
+	{command} is not defined in this drawing. Load its LISP file first.	{command} är inte definierat i den här ritningen. Läs in dess LISP-fil först.
 	{contributors} · {commits}	{contributors} · {commits}
 	{count} differences	{count} skillnader
+	{count} images	{count} bilder
 	{count} more types	{count} typer till
 	{font} (not installed)	{font} (inte installerat)
 	{kind} (constraint {id})	{kind} (villkor {id})
@@ -2546,6 +2603,7 @@ unit	{n} B	{n} B
 @plural	{n} contributor|{n} contributors	{n} bidragsgivare|{n} bidragsgivare
 	{n} in the working set	{n} i arbetsuppsättningen
 	{n} layouts selected: a change applies to all of them	{n} layouter markerade: en ändring gäller för alla
+	{n} more files could not be opened; the command line lists them.	{n} filer till kunde inte öppnas. De listas på kommandoraden.
 	{n} more warnings; see the command line.	{n} varningar till; se kommandoraden.
 	{n} object	{n} objekt
 	{n} object selected	{n} objekt markerat
