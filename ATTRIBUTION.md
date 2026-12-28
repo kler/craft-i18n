@@ -2398,4 +2398,4 @@ localisation was consulted; no native-speaker review is recorded. All eight are 
 
 ## PhotoCraft: Swedish rows kept up to date
 
-@kler adds and updates PhotoCraft's `sv` rows as PhotoCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
+@kler adds and updates PhotoCraft's `sv` rows as PhotoCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `photocraft@447d8d2d3e`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
