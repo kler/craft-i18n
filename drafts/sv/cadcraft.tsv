@@ -1323,3 +1323,262 @@ menu	Edit
 	{sheet} (exports only this sheet)
 	{sheet} (prints only this sheet)
 	{style} (annotative)
+	(ADD mode) Select objects
+	(ADD mode) Specify endpoint of arc
+	(ADD mode) Specify height
+	(ADD mode) Specify next point
+	(need X)
+	(need XY)
+	(need XZ)
+	(need Y)
+	(need YZ)
+	(need Z)
+	(SUBTRACT mode) Select objects
+	(SUBTRACT mode) Specify endpoint of arc
+	(SUBTRACT mode) Specify height
+	(SUBTRACT mode) Specify next point
+	** ADD VERTEX ** Specify new vertex point
+	** CONVERT TO ARC ** Specify a point on the arc
+	** LENGTHEN ** Specify end point or length change
+	** MIRROR ** Specify second point
+	** MOVE ** Specify move point
+	** RADIUS ** Specify radius
+	** ROTATE ** Specify rotation angle
+	** SCALE ** Specify scale factor
+	** STRETCH ** Specify stretch point
+	.X of
+	.XY of
+	.XZ of
+	.Y of
+	.YZ of
+	.Z of
+	0 is any angle
+	A multiline style with this name already exists.
+	A name has up to 31 characters and none of < > / \\ " : ; ? * | , = `
+	All settings
+	Alternate font
+	Always left justify
+	Angle Constraints
+	Angle: enter 10 to 170 degrees
+	Angular precision
+	Angular units
+	Annotation Reuse
+	Annotation Type
+	Arrowhead
+	Attach the image in the desktop app,
+	Attachment
+	Bottom of bottom line
+	Browse Layers
+	Browse Layers...
+	Caps
+	Center of
+	Changes apply to the current dimension style at once and are kept for new drawings. Other drawings keep their own styles.
+	Close and show the layers as they were
+	Color, element {number}
+	Comma (,)
+	Comma-separated lengths: positive = dash, negative = gap, zero = dot.
+	Command line width
+	Command Line Width
+	Complex pattern: only its description can be edited here.
+	Copy an Object
+	Current dimension style
+	Current linetype: {name}
+	Current multiline style: {style}
+	Current object scale
+	Dash pattern
+	Degrees, minutes, seconds
+	Delete linetype
+	Dimension style's
+	Display joints
+	Edit as JSON
+	Edit linetype
+	Elements
+	Endpoint of
+	Enter an image setting to change
+	Enter attribute tags to include
+	Enter brightness (0 to 100)
+	Enter contrast (0 to 100)
+	Enter datum reference 1
+	Enter datum reference 2
+	Enter datum reference 3
+	Enter dependent block name(s)
+	Enter dependent dimstyle name(s)
+	Enter dependent layer name(s)
+	Enter dependent linetype name(s)
+	Enter dependent style name(s)
+	Enter fade (0 to 100)
+	Enter how to sort the text
+	Enter image file name
+	Enter join type
+	Enter layer name(s) to change color
+	Enter layer name(s) to freeze
+	Enter layer name(s) to thaw
+	Enter layer names to show
+	Enter layout name(s) to add or [?]
+	Enter name of file to attach
+	Enter name of file to overlay
+	Enter name of layer state to delete
+	Enter name of layer state to edit
+	Enter name of layer state to rename
+	Enter name of layer state to restore
+	Enter new block name
+	Enter new dimension style name
+	Enter new material name
+	Enter new multileader style name
+	Enter new plot style name
+	Enter new table style name
+	Enter new ucs name
+	Enter new view name
+	Enter old block name
+	Enter old dimension style name
+	Enter old linetype name
+	Enter old material name
+	Enter old multileader style name
+	Enter old plot style name
+	Enter old table style name
+	Enter old ucs name
+	Enter old view name
+	Enter plot offset in inches (x,y)
+	Enter plot offset in millimeters (x,y)
+	Enter plot scale (plotted inches=drawing units)
+	Enter plot scale (plotted millimeters=drawing units)
+	Enter table title
+	Enter template or drawing file name
+	Enter the new case
+	Enter the starting number,increment
+	Enter the tag of the attribute to number
+	Enter the text the number replaces
+	Enter viewport scale
+	Enter where to place the number
+	Enter xref name(s) to bind
+	Enter xref name(s) to detach
+	Enter xref name(s) to reload
+	Enter xref name(s) to unload
+	Every library linetype is loaded.
+	Extension beyond dimension line
+	Extension line offset
+	Extension of
+	Fallback fonts
+	Fallback fonts (names separated by commas) are searched for characters a text's own font lacks.
+	Fill color
+	First segment
+	Fit Text
+	Forget defaults for new drawings
+	From File...
+	Global scale factor
+	Hold
+	Hold {layer}
+	How much one notch of the mouse wheel zooms.
+	IMAGEATTACH: no file system here to read an image from.
+	IMAGEATTACH: no file system here; see the command history
+	Incomplete system clipboard DXF. Paste cancelled.
+	Incomplete system clipboard DXF. Using the original drawing copy.
+	Inner arcs
+	Insertion of
+	Interface state
+	Intersection of
+	Keep
+	Keep this layer in view while you look at others
+	Leader Line
+	Leader Line & Arrow
+	Leader Settings
+	Leave these layers on, turn the others off, and close
+	Linear scale factor
+	Linear units
+	Linetype, element {number}
+	LISP command
+	Middle of bottom line
+	Middle of multi-line text
+	Middle of top line
+	Midpoint of
+	Model space
+	Modify Multiline Style: {style}
+	Mouse wheel zoom speed
+	MText options
+	Multiline Style Manager
+	Multilines use this style, so only its description can change. New makes a copy to edit.
+	Name (Z–A)
+	Nearest of
+	New linetype
+	New Multiline Style
+	No drawing is open: these values are kept for new drawings.
+	No matching layers
+	No pattern preview available.
+	Node of
+	Not in this drawing
+	Not valid JSON
+	Number of Points
+	Object Frames
+	Objects: {n}
+	Offset from dimension line
+	Offset, element {number}
+	Offset: enter a valid number
+	Only layers with objects
+	Only unused linetypes can be deleted.
+	or with IMAGEATTACH's JSON form and the file's `data`.
+	Outer arc
+	Overall scale
+	Panels, toolbars and recent files
+	Parallel of
+	Part of a name, or a pattern such as A-*
+	Pattern preview (normalized)
+	Period (.)
+	Perpendicular of
+	Pick Objects
+	Precision (decimal places)
+	Prompt for width
+	Quadrant of
+	Raster images (PNG, JPEG, BMP, TIFF)
+	Release updates are disabled for this development build.
+	Remove, element {number}
+	Rename linetype
+	Repeat length at these scales: {length}
+	Reuse Current
+	Reuse Next
+	Reverse wheel zoom direction
+	Rotate Text in Place
+	Round off to
+	Scale must be a finite positive number.
+	Search linetypes
+	Second segment
+	Select images
+	Select objects on the layers to show, then press Enter
+	Select objects to add
+	Select objects to remove
+	Select text to stretch or shrink
+	Show every layer, also those off or frozen
+	Show the layers of the objects you select
+	Showing {shown} of {total} layers
+	Specify center of the viewport
+	Specify ending half-width
+	Specify first corner of the model area to show in the viewport
+	Specify new angle for the text
+	Specify starting half-width
+	Straight
+	Suffix
+	Suppress leading zeros
+	Suppress trailing zeros
+	SVG draws the sheet at 1:1: Fit to paper and the scale do not apply
+	Tangent of
+	Text on left side
+	Text on right side
+	Text position
+	The alternate font replaces a text style font that can't be found; empty: the built-in drafting font.
+	The default template and the automatic save file location are on Open and Save.
+	The definition changed. Cancel and reopen the editor.
+	The drawing changed. Cancel and reopen the editor.
+	The settings must be a JSON object.
+	This multiline style was changed or removed meanwhile. Cancel and open it again.
+	Top of top line
+	Underline bottom line
+	Unknown setting
+	Vertex X
+	Vertex Y
+	Vertex Z
+	Zoom to model extents on open
+	{command} is not defined in this drawing. Load its LISP file first.
+	{n} more files could not be opened; the command line lists them.
+	{n} object(s) selected
+	{n} settings
+	{path}: a drawing can't store this file name. Take the backslash, or the space or quotation mark at its end, out of the name first.
+	{total} match(es) in {objects} object(s)

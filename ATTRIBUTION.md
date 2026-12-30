@@ -2428,4 +2428,4 @@ review has been recorded, so the row is listed as a Draft.
 
 ## CADCraft: Swedish rows kept up to date
 
-@kler adds and updates CADCraft's `sv` rows as CADCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `cadcraft@385545cb6`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/cadcraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
+@kler adds and updates CADCraft's `sv` rows as CADCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `cadcraft@812e834a5`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/cadcraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
