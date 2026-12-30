@@ -2427,4 +2427,4 @@ review has been recorded, so the row is listed as a Draft.
 
 ## VectorCraft: Swedish rows kept up to date
 
-@kler adds and updates VectorCraft's `sv` rows as VectorCraft gains strings, written from the English meaning with craft-sv-translate. Terms follow the existing Swedish rows. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string.
+@kler adds and updates VectorCraft's `sv` rows as VectorCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `vectorcraft@0f0382f5f8`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/vectorcraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
