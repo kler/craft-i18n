@@ -887,6 +887,7 @@
 	Collapse Stack	Komprimera stapel
 	Collapse {name}	Komprimera {name}
 	Color Grading	Färggradering
+	Color Grading eyedropper is active	Pipetten för färggradering är aktiv
 	Color Label	Färgetikett
 	Color label cleared	Färgetiketten rensades
 	Color Label Names	Namn på färgetiketter
@@ -1903,6 +1904,7 @@
 	Hue and Saturation	Nyans och mättnad
 	Hue handle	Nyanshandtag
 	Hue Range	Nyansintervall
+	Hue {hue:.0}°, saturation {sat:.0}%	Nyans {hue:.0}°, mättnad {sat:.0}%
 	Hue {hue}°, Saturation {sat}	Nyans {hue}°, mättnad {sat}
 	I have read these terms and accept them for my own use	Jag har läst villkoren och godkänner dem för eget bruk
 	ICC Profiles	ICC-profiler
@@ -3117,9 +3119,11 @@
 	pick	vald
 	Pick a colour on the photo with the eyedropper.	Välj en färg i fotot med pipetten.
 	Pick a date	Välj ett datum
+	Pick Color from Photo	Välj färg från foto
 	Pick Flag	Flagga som vald
 	Pick the sharpest photo of each burst	Välj det skarpaste fotot i varje bildserie
 	Picked	Vald
+	Picked hue {hue:.0}°, saturation {sat:.0}%	Vald nyans {hue:.0}°, mättnad {sat:.0}%
 	Picks	Valda
 	Picks, rated and labelled	Valda, med betyg och med etikett
 	Pictures	Bilder
@@ -3452,6 +3456,8 @@
 	Render behind image	Rendera bakom bilden
 	render with Clarity, Dehaze, Texture or Highlights / Shadows on: their blurs are held to the picture's size.	renderas med Klarhet, Ta bort dis, Textur eller Högdagrar / Skuggor på: deras oskärpa begränsas till bildens storlek.
 	Rendered photo	Renderat foto
+	Rendered photo is selected. Raw data requires readable RAW sensor data for every photo in the batch.	Renderat foto är markerat. Rådata kräver läsbar RAW-sensordata för varje foto i batchen.
+	Rendered photo is selected. There are no export photos in the catalog.	Renderat foto är markerat. Det finns inga exportfoton i katalogen.
 	Rendering	Rendering
 	Rendering on the CPU: {why}	Renderar på processorn: {why}
 	Rendering…	Renderar…
@@ -4795,6 +4801,7 @@
 	{photos} catalog records processed; {collections} collections.	{photos} katalogposter bearbetade; {collections} samlingar.
 	{pid} (missing)	{pid} (saknas)
 	{position}, width {width}%, height {height}%	{position}, bredd {width}%, höjd {height}%
+	{range} Color	Färg för {range}
 	{sel_n} selected · {counted}	{sel_n} markerade · {counted}
 	{size} GB	{size} GB
 	{size} MB, {n} tiles	{size} MB, {n} rutor

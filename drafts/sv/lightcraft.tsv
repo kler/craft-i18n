@@ -242,7 +242,6 @@
 	About map tiles and privacy (docs/map.md)
 	About the HDR histogram
 	Accept & Download
-	Active
 	Activity
 	Activity stack
 	Add a cell
@@ -277,7 +276,6 @@
 	Add to Apple Photos
 	Add to Apple Photos (macOS)
 	Add to Favorites
-	Add to favorites
 	Add to Local
 	Add to My Photos
 	Add to Selected Photos
@@ -379,7 +377,6 @@
 	also holds files of yours (a library opened on a photo folder that had one) is not tagged, and your files in it
 	Also the masks of the same name on the other selected photos
 	Alt Text
-	Always
 	Always merge into the open library
 	An album folder holds albums, not photos: drop on an album inside it
 	an edit to more than 256 photos, and each new minute for an album that asks about "the last N days" are still
@@ -445,7 +442,6 @@
 	app, and with LightCraft fullscreen it was hidden altogether, so Import Photos… looked like a hang until the
 	Appearance lists the modes and themes. On Linux, Auto follows the desktop portal's colour scheme
 	Appearance Mode
-	Appearance Settings…
 	Apple Photos Imports
 	Apple ProRAW's gain table map (its local tone mapping, `ProfileGainTableMap`) is now read and kept when a photo is
 	Applied {name}
@@ -564,7 +560,6 @@
 	Back Up Library…
 	back up once nothing is left unsaved.
 	Backdrop
-	Background
 	Background colour
 	Background image
 	Background Preparation Settings
@@ -598,7 +593,6 @@
 	between slides (a crossfade, or through black, white or any colour; 0 cuts), random order (every photo once per
 	Bit depth
 	Black Point Compensation
-	Blacks
 	Bleach Bypass
 	Bleached
 	Blending
@@ -750,10 +744,8 @@
 	changes couldn't be saved tries once more, then asks: Try Saving Again, Quit Anyway or Cancel.
 	changing pixels along their edge. The hard edge now leaves pixels on the radius unchanged.
 	changing the photo. Click or drag the slider again to adjust it with the vertical wheel; keyboard arrow
-	Channel Mixer
 	Channel Mixer Neutral
 	channel or MCP, a merge preview path or `lightcraft-cli render IMG.jpg -o IMG.jpg` is refused with a clear
-	Channels
 	channels came out shifted and the denoised photo was wrong without any error. Vulkan was not affected.
 	Characters not allowed in file names (/ \\ : * ? " < > |) become -; an existing name gets -1, -2….
 	Charcoal
@@ -810,7 +802,6 @@
 	choosing a profile file.
 	chose) and ends on a page saying it was installed, with a "Launch LightCraft" box. It used to finish without a word,
 	Cinematic
-	Clarity
 	Classic (issue #956). With the second, each photo is exported into the folder its original is in, plus the
 	Clean Studio
 	Cleaner HDR merges
@@ -865,7 +856,6 @@
 	Clipped: {low} % low
 	Clipped: {white} % white, {black} % black
 	Clipping
-	Clone
 	Close a dialog by clicking outside it
 	Close panel
 	Close the open dialog to drop files here
@@ -899,7 +889,6 @@
 	Color space: Rec. 2020 PQ, 16-bit (HDR PNG)
 	Color space: sRGB (AVIF)
 	Color wheel
-	Colour
 	colour and tone look fitted to the camera's own JPEG, as Nikon and Sony raws do, framed in the aspect ratio set in
 	Colour labels tint thumbnail surrounds in Square Grid and the Detail filmstrip, and a translucent footer along the bottom of the photo in Photo Grid. Label confirmations use a matching pale colour.
 	Colour only
@@ -1088,7 +1077,6 @@
 	Culling (a folder before import)
 	Culling.
 	current edits
-	Curve
 	Curve channel
 	curves, as Lightroom does: a preset with just one channel curve (or no master curve) leaves the channels alone.
 	Custom overlay color
@@ -1111,12 +1099,10 @@
 	Dark & Moody
 	Dark Mode
 	dark sky is now removed too.
-	Dark Theme
 	darkens the photo outside it. The layout stays chosen across launches.
 	Darker by {ev:.1} EV to fit the mix in range: raise Exposure if needed
 	Darks
 	data is not decoded yet, so they stay preview-only. For CR3s imported earlier, Photo ▸ Reload from Disk (now in
-	Date
 	Date Groups
 	Date rules have a calendar button: pick a day, a month or a whole year (Year / Month / Day), in your language; the
 	Dates use the capture time, then the file date, then the import date. A sidecar can change the date at import.
@@ -1165,7 +1151,6 @@
 	Delete Keyword Set
 	Delete Keyword…
 	Delete Location Folder
-	Delete Mask
 	Delete mask
 	Delete Mask Effect
 	Delete Metadata Preset
@@ -1206,7 +1191,6 @@
 	Deleted, but a copy could not be removed from the library: {}{}
 	Deleted, read the metadata updates. A folder on a disk that isn't connected is reported as such. Synchronizing
 	deletes a keyword from the whole library.
-	Delete…
 	Deletion date not recorded
 	Demo photos have no file on disk, so they can't be moved
 	demosaic already lines the colour planes up. Details and measurements: `docs/fuji-lens-corrections.md`.
@@ -1240,7 +1224,6 @@
 	Detail has a per-photo AI Denoise switch and Amount. Bayer RAW photos use a disposable cache, with matching previews and exports and pure-Rust CPU/GPU inference.
 	Detail View
 	Detail view that pointed at an empty grid. The grid and Detail view offer Import Photos… and, in the desktop app,
-	Details
 	Detect Faces
 	Detect Faces (Photo menu) needs it: a small one-time download.
 	Detect from the region size
@@ -1331,7 +1314,6 @@
 	Duplicate Component
 	Duplicate Mask
 	Duplicate Mask Effect
-	Duration
 	Duration:
 	Dynamic Range
 	E-1, E-400 and XZ-2 corpus files: all accepted), with white balance relative to the as-shot look as for the other
@@ -1472,7 +1454,6 @@
 	Export stopped unexpectedly
 	Export Synonyms
 	Export time (HHMM)
-	Export to
 	Export User Presets…
 	Export Video…
 	Export with Preset
@@ -1481,7 +1462,6 @@
 	Exported files are written to a temp file and then renamed into place, so a full disk or an unplugged drive
 	exported files will carry for the selection.
 	exported or converted to DNG. It is not applied by default: Lightroom Classic renders ProRAW without it. To see a
-	Exported to {path}
 	exported with).
 	Exported {n} keyword{}
 	Exported {n} photo{}
@@ -1497,7 +1477,6 @@
 	Exports are never black because of the GPU (issue #78): a GPU render that runs out of device
 	Exports from Smart Previews may have lost transparency. Reconnect the originals and export again to preserve transparency.
 	Exports with noise reduction, Texture, Clarity, Dehaze or Highlights and Shadows can be much faster on the GPU,
-	Exposure
 	Exposure (shutter · aperture · ISO)
 	Exposure Bias
 	exposure, ISO, focal length, camera and lens under each photo on a dark backdrop).
@@ -1531,7 +1510,6 @@
 	Failed
 	Failed its last test
 	false
-	Fast
 	Fast compares names for known photos. Choose Full to check sizes and read sidecar updates.
 	Faster exports and card imports, with the same protection for what can't be recreated (issue #134): exports,
 	Faster GPU exports
@@ -1550,13 +1528,10 @@
 	file (Sony stores them only in scrambled maker-note data on these bodies), the few columns of padding at the right
 	File Extension
 	File extensions match whatever their letter case: `IMG_0001.JPG` and `DSC_0002.NEF` as Nikon writes them, `.Jpg`
-	File Format
 	file is gone, photos whose file was renamed or moved within the folder, and XMP sidecars changed by other apps; then
 	File name
-	File Name
 	file name, then id, instead of import order. Recently Added keeps a batch in file name order, and Auto-Stack orders a
 	File Path
-	File Size
 	file that hold the focus point (about 100 photos a second from a spinning disk), with a *Reading focus points* row
 	File Type
 	File types counted without checking the originals.
@@ -1633,7 +1608,6 @@
 	Finding crops…
 	Finding faces
 	Finding the subject… The first time on a photo takes a while.
-	Find…
 	Finish Lightroom catalog import before adding photos
 	Finish typing before moving to a slider.
 	first time you use an AI mask, LightCraft asks before downloading it, shows the progress, can cancel and resume,
@@ -1649,7 +1623,6 @@
 	Flag as Reject
 	Flagged as Pick
 	Flagged as Reject
-	Flash
 	Flexible Spot
 	Flip H
 	Flip Overlay (⇧O)
@@ -1717,7 +1690,6 @@
 	Fujifilm lens corrections
 	Fujifilm lens corrections that match the camera
 	Fujifilm RAFs from 59 camera models now get the lens correction the camera stores in the file: distortion (with the
-	Full
 	Full Resolution Master
 	Full screen is not remembered (the app opens as a window), and neither is where on the desktop the window was:
 	Full Screen Preview
@@ -1870,14 +1842,12 @@
 	highlight recovery missed them and, darkened, they took a colour cast instead of going neutral grey.
 	Highlight Roll-off
 	Highlighted: sliders this mask changes. Sliders left out stay as they are when the preset is applied.
-	Highlights
 	Highlights and Shadows (process 2)
 	Highlights and Shadows keep the fine detail of the tones they move (issue #632): pulling Highlights down on a bright
 	Highlights Hue
 	Highlights Luminance
 	Highlights Saturation
 	Highlights split
-	Histogram
 	Histogram not yet available.
 	History & Activity (Y)
 	hold (such as a name in brackets), which it leaves out so the file always reads back.
@@ -2124,7 +2094,6 @@
 	Its templates move to User Templates.
 	its text reads at 4.5:1 or more on its fill in every theme. Dialog buttons are 30 points tall, like the welcome's.
 	Join the ArtCraft community on Discord
-	Join the ArtCraft Discord
 	JPEG (Large)
 	JPEG (Small)
 	JPEG exports are 12–14 % smaller at the same quality, with exactly the same pixels (issue #1373): each file now
@@ -2179,7 +2148,6 @@
 	L {l:.0}  a {a:.0}  b {b:.0}
 	Lab Histogram
 	Lab · D65
-	Label
 	Label Set
 	labels 6–9, P / U and the rest did nothing, because macOS only passes ⌘ / ⌃ combinations and function keys
 	land in `ui.json` (where they replaced the saved settings), and the GPU crash sentinel no longer creates the
@@ -2237,7 +2205,6 @@
 	lenses got no distortion correction at all (more than half of those checked from the XF16-55 and XF70-300), and
 	lensfun's open lens database (CC BY-SA 3.0) corrects distortion and vignetting for many lenses. It is only downloaded when you choose to.
 	let go. On a 64 MP raw the first of those renders decoded the whole file again, which held up the loupe's
-	Level
 	Library and views
 	Library Folders
 	Library Info
@@ -2257,7 +2224,6 @@
 	Licence:
 	Licence: {licence}
 	Light Mode
-	Light Theme
 	light: Silver or Paper). New and existing installs stay dark; following the system is opt-in.
 	LightCraft 0.2.0 and older refuse it ("unsupported format … v2").
 	LightCraft can correct distortion and vignetting for many lenses using the open lens database (lensfun, about {size} MB).
@@ -2397,7 +2363,6 @@
 	Loupe Overlay
 	Loupe View
 	Lower it when a panning or moving burst splits into several groups.
-	Luminance
 	Luminance and colour noise reduction no longer look much stronger in grid thumbnails and the filmstrip than in
 	Luminance Range
 	Luminar looks: `.lmp` files and `.mplumpack` collections import as presets (grouped by collection); the sliders
@@ -2467,7 +2432,6 @@
 	Mask Pins
 	Masking
 	Masking (M)
-	Masks
 	Masks keep their sliders. Export presets first to keep a copy.
 	Match
 	Match Total Exposures
@@ -2518,7 +2482,6 @@
 	message box that names the log file, instead of quitting without a trace (issue #260).
 	message, and the original is left byte for byte. Ordinary earlier exports are still overwritten when asked.
 	Meta's terms, not LightCraft's. Downloading it means accepting them.
-	Metadata
 	Metadata preset
 	Metadata Preset
 	Metadata Presets
@@ -2526,7 +2489,6 @@
 	mid-batch: the error lists them (old → new) and the library points at their new names (an undoable partial rename),
 	Mid-tone Amount
 	Midnight
-	Midtones
 	Midtones Hue
 	Midtones Luminance
 	Midtones Saturation
@@ -2546,7 +2508,6 @@
 	Mixed
 	Mixer
 	Mo
-	Mode
 	Model downloads (AI denoise, faces, SAM) give up on a server name that doesn't resolve within the connect timeout,
 	Model downloads time out on a name that doesn't resolve
 	Model manifest help
@@ -2664,7 +2625,6 @@
 	Nested group
 	Neutral
 	neutral default.
-	Never
 	never leaves a truncated file; the XMP sidecar of an "Original" export follows the "If file exists" choice too.
 	never restore anything. Agents: `library.import` → `onDeleted` defaults to `restore` (`skip` keeps the old
 	New Album
@@ -2704,7 +2664,6 @@
 	New template name
 	New time
 	new, inside {parent}
-	Next Appearance Mode
 	Next History Step
 	Next Keyword Set
 	Next Photo
@@ -2759,7 +2718,6 @@
 	No lens profile found for {}.
 	no longer saves it). Return in those dialogs now confirms them, and their name opens selected. More fields will
 	No masks yet. Choose a mask type above.
-	No matching commands
 	No matching photos
 	No Matte
 	No metadata found
@@ -3031,7 +2989,6 @@
 	Pentax raws without black borders
 	People
 	People Count
-	Percentage
 	Perceptual
 	Person
 	Perspective Correction
@@ -3043,7 +3000,6 @@
 	Perspective Guides
 	Pet Eye
 	Pet Eye Catchlight
-	Photo
 	Photo Above
 	Photo at this pin
 	Photo Below
@@ -3143,7 +3099,6 @@
 	Prepare photos in the background
 	Prepare previews in advance
 	preserving RAW editing & full-resolution export instead of using embedded JPEG previews.
-	Preset
 	Preset name
 	preset pickers in Import and Settings ▸ Import scroll the same way.
 	Preset: {name}
@@ -3183,7 +3138,6 @@
 	Printing to PDF
 	Process. See [process versions](process-versions.md).
 	Processor
-	Profile
 	Profile Browser
 	Profile Distortion
 	Profile Menu
@@ -3243,7 +3197,6 @@
 	Radius (m)
 	ran beside it.
 	Random order
-	Range
 	Range starts at {}. Choose the other end.
 	Rate ★
 	Rate ★ and advance
@@ -3336,7 +3289,6 @@
 	Reference the files where they are
 	Reference View
 	Reference view reliability
-	Refine
 	Refine AI Mask Detail
 	Refine Edges
 	Refine it in Masking (M): + → Object adds what was missed, − → Object leaves a part out.
@@ -3378,7 +3330,6 @@
 	Remove from Album
 	Remove from Burst
 	Remove from Favorites
-	Remove from favorites
 	Remove from Library…
 	Remove from List
 	Remove from Local
@@ -3528,7 +3479,6 @@
 	Rotate to Fit
 	Roughness
 	Round
-	Roundness
 	Rule problems are shown in your language and name the field the way the menu does ("Title: needs something to look
 	Rule values are checked: a rating of 9, a date like 2026-13 or "banana", a "between" whose dates are the wrong
 	Rule {n} of {m}: {what}. Move with the arrow keys
@@ -3752,7 +3702,6 @@
 	Shadow clipping
 	Shadow Reach
 	Shadow Roll-off
-	Shadows
 	Shadows Hue
 	Shadows Luminance
 	Shadows Saturation
@@ -3795,7 +3744,6 @@
 	Show Luminance Map
 	Show Map
 	Show mask
-	Show Mask
 	Show message when loading or rendering photos
 	Show Metadata For
 	Show Metadata for Selected Photos
@@ -3944,7 +3892,6 @@
 	Sort Contents A–Z
 	Sort Contents A–Z (or ＋ ▸ Sort Albums A–Z at the top level) goes back to by name. To put a folder after an open
 	source
-	Source
 	Specific folder
 	Spherical
 	Spiral
@@ -4272,7 +4219,6 @@
 	Their photos and the keywords below them come together under one keyword.
 	Their photos in the grid
 	them saves a new set.
-	Theme
 	Theme Color
 	there in another case, a link, a name Windows reads another way (`aux.jpg`, a `~`, a `:`, a dot or a space at the
 	There is a keyword set “{name}” already
@@ -4500,7 +4446,6 @@
 	Vertical inset (% of short edge)
 	Vertical oval
 	Vertical text
-	Vibrance
 	Vibrance and Saturation can change the strength of the B&W mix.
 	video
 	Video Duration
@@ -4602,7 +4547,6 @@
 	White Balance selector reading: {reading}
 	White on Black
 	white, empty Point Color slots…) as settings that couldn't be carried over.
-	Whites
 	Whole names
 	Whole Photo
 	Wide
@@ -4858,3 +4802,66 @@
 	✕ on the row stops the listing too, not only the checks after it.
 	日本語
 	繁體中文（台灣）
+	Active
+	Add to favorites
+	Always
+	Appearance Settings…
+	Background
+	Blacks
+	Channel Mixer
+	Channels
+	Clarity
+	Clone
+	Color Grading eyedropper is active
+	Colour
+	Curve
+	Dark Theme
+	Date
+	Delete Mask
+	Delete…
+	Details
+	Duration
+	Export to
+	Exported to {path}
+	Exposure
+	Fast
+	File Format
+	File Name
+	File Size
+	Find…
+	Flash
+	Full
+	Highlights
+	Histogram
+	Hue {hue:.0}°, saturation {sat:.0}%
+	Join the ArtCraft Discord
+	Label
+	Level
+	Light Theme
+	Luminance
+	Masks
+	Metadata
+	Midtones
+	Mode
+	Never
+	Next Appearance Mode
+	No matching commands
+	Percentage
+	Photo
+	Pick Color from Photo
+	Picked hue {hue:.0}°, saturation {sat:.0}%
+	Preset
+	Profile
+	Range
+	Refine
+	Remove from favorites
+	Rendered photo is selected. Raw data requires readable RAW sensor data for every photo in the batch.
+	Rendered photo is selected. There are no export photos in the catalog.
+	Roundness
+	Shadows
+	Show Mask
+	Source
+	Theme
+	Vibrance
+	Whites
+	{range} Color
