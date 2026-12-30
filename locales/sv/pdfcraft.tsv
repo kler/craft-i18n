@@ -41,6 +41,8 @@
 	180 degrees	180 grader
 	25%	25 %
 	3D model	3D-modell
+	3D model (PRC)	3D-modell (PRC)
+	3D model (U3D)	3D-modell (U3D)
 	4 x 6 in label (101.6 x 152.4 mm)	Etikett 4 x 6 tum (101,6 x 152,4 mm)
 	45°	45°
 	50%	50 %
@@ -238,6 +240,7 @@
 	Advanced Options {chevron}	Avancerade alternativ {chevron}
 	Advanced search…	Avancerad sökning…
 	Agents reach the open window through pdfcraft-cli mcp, on the Control Port (0: any free port).	Agenter når det öppna fönstret via pdfcraft-cli mcp, på kontrollporten (0: valfri ledig port).
+	AI	AI
 	AI assistant	AI-assistent
 	Algorithm	Algoritm
 	Align fields	Justera fält
@@ -418,6 +421,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	Calculation	Beräkning
 	Calculation order	Beräkningsordning
 	Calculation order links	Länkar för beräkningsordning
+	Calendar	Kalender
 	Calibrate from two points	Kalibrera från två punkter
 	Callout	Pratbubbla
 	Camera image	Kamerabild
@@ -557,7 +561,7 @@ certificate	Basic constraints	Grundläggande begränsningar
 	CMYK	CMYK
 	Code set	Koduppsättning
 	Collapse all	Fäll ihop alla
-	Collapse all bookmarks	Komprimera alla bokmärken
+	Collapse all bookmarks	Fäll ihop alla bokmärken
 	Collapse all pages	Fäll ihop alla sidor
 	Collapse all tools	Fäll ihop alla verktyg
 	Collapse tag	Fäll ihop tagg
@@ -1325,6 +1329,7 @@ key	Home	Home
 	In the rail	I sidofältet
 	In this file	I den här filen
 	Includes unsaved changes	Innehåller osparade ändringar
+	Incomplete export: PdfCraft reached its limit for reading measurements. The file has {n}; any later ones are missing.	Ofullständig export: PdfCraft nådde gränsen för hur många mått det kan läsa. Filen har {n}; de som kommer efter saknas.
 	Incorrect password. Try again.	Fel lösenord. Försök igen.
 	Indent	Öka indrag
 	Index	Index
@@ -1491,7 +1496,7 @@ certificate	Key usage	Nyckelanvändning
 	Lock your signature into the page?	Vill du låsa signaturen i sidan?
 	locked field	låst fält
 	Logical Reading Order	Logisk läsordning
-	Look	Look
+	Look	Utseende
 	Looking for PDFs…	Söker efter PDF-filer…
 	Looking for printers…	Söker efter skrivare…
 	Loop	Slinga
@@ -1537,6 +1542,7 @@ calendar date	March	mars
 	maximum	maximum
 	May	maj
 calendar date	May	maj
+	MB	MB
 	Measure	Mät
 	Measure area	Mät area
 	Measure diameter	Mät diameter
@@ -1545,7 +1551,7 @@ calendar date	May	maj
 	Measure perimeter	Mät omkrets
 	Measure radius	Mät radie
 	Measurement information	Mätinformation
-	Measurement snapping	Fästfunktion vid mätning
+	Measurement snapping	Snäppning vid mätning
 	Measuring tool	Mätverktyg
 	Measuring…	Mäter…
 	MEDIUM (70-89%)	MEDEL (70–89 %)
@@ -1773,6 +1779,7 @@ animation effects	On	På
 	Only continue if you trust this document. An address can carry information from the document, such as what you typed into its form.	Fortsätt bara om du litar på det här dokumentet. En adress kan innehålla information från dokumentet, till exempel det du skrev i dess formulär.
 	Only text fields and check boxes with one export value can be copied into a grid	Endast textfält och kryssrutor med ett exportvärde kan kopieras till ett rutnät
 	Only the document's owner can change its security (open it with the permissions password)	Endast dokumentets ägare kan ändra dess säkerhet (öppna det med behörighetslösenordet)
+	Only the first {n} instances are listed.	Endast de första {n} förekomsterna visas.
 	Only the page content changes: links, comments, form fields and bookmarks on the original pages stay.	Endast sidinnehållet ändras: länkar, kommentarer, formulärfält och bokmärken på de ursprungliga sidorna finns kvar.
 	Only web (http, https) and email addresses open, and PdfCraft asks first, as for other links.	Endast webbadresser (http, https) och e-postadresser öppnas, och PdfCraft frågar först, som för andra länkar.
 	Open a document first	Öppna ett dokument först
@@ -1820,6 +1827,7 @@ animation effects	On	På
 	Optimizing… reading page {d} of {t}	Optimerar… läser sida {d} av {t}
 	Optimizing… reading the pages	Optimerar… läser sidorna
 	Optimizing… removing user data	Optimerar… tar bort användardata
+	Optimizing… unembedding fonts	Optimerar… tar bort inbäddade typsnitt
 	Optimizing… writing the copy	Optimerar… skriver kopian
 	Optional	Valfritt
 	Optional: needs an AI provider you configure	Valfritt: kräver en AI-leverantör som du konfigurerar
@@ -1881,6 +1889,7 @@ animation effects	On	På
 	Page size	Sidstorlek
 	Page Sizing & Handling	Sidstorlek och hantering
 	Page templates	Sidmallar
+	Page text	Sidtext
 	Page thumbnails	Sidminiatyrer
 	Page tools	Sidverktyg
 	Page transitions	Sidövergångar
@@ -1959,9 +1968,11 @@ animation effects	On	På
 	PDF/A problems	Problem med PDF/A
 	PDF/A…	PDF/A…
 	PdfCraft can't check this signature yet: {}.	PdfCraft kan inte kontrollera den här signaturen ännu: {}.
+	PdfCraft can't show 3D models yet	PdfCraft kan inte visa 3D-modeller än
 	PdfCraft didn't shut down normally. These documents had changes that were autosaved:	PdfCraft stängdes inte av normalt. De här dokumenten hade ändringar som sparades automatiskt:
 	PdfCraft is drawing without a graphics processor, so it may be slow. Updating the graphics driver may help.	PdfCraft ritar utan grafikprocessor, så det kan bli långsamt. Att uppdatera grafikdrivrutinen kan hjälpa.
 	PdfCraft on GitHub	PdfCraft på GitHub
+	PdfCraft reached its limit for reading measurements. Any later ones are not listed.	PdfCraft nådde gränsen för hur många mått det kan läsa. Mått som kommer efter visas inte.
 	PdfCraft web page	PdfCrafts webbsida
 	PdfCraft works offline. No telemetry, no account, and no cloud processing unless you add a provider.	PdfCraft fungerar offline. Ingen telemetri, inget konto och ingen molnbearbetning om du inte lägger till en leverantör.
 	PdfCraft {c} is up to date.	PdfCraft {c} är aktuell.
@@ -1984,7 +1995,7 @@ animation effects	On	På
 	Pictures need alternate text that describes them, or must be marked decorative. Add alternate text to each figure.	Bilder behöver alternativtext som beskriver dem, eller måste markeras som dekorativa. Lägg till alternativtext för varje figur.
 	Pictures on those pages are recognized too; words already in the page's text are not added again	Bilder på dessa sidor känns också igen; ord som redan finns i sidans text läggs inte till igen
 	Pictures too	Även bilder
-	Pin	Nål
+	Pin	Fäst
 	Pin a folder to Home	Fäst en mapp på startsidan
 	Pin a folder to list its newest PDFs here, such as where your scanner or a synced cloud drive saves them.	Fäst en mapp för att lista dess senaste PDF-filer här, till exempel där din skanner eller en synkad molndisk sparar dem.
 	Pin a folder…	Fäst en mapp…
@@ -1994,7 +2005,7 @@ animation effects	On	På
 	Pin to Home	Fäst på startsidan
 	Pin tools to Home	Fäst verktyg på startsidan
 	Pin your favorite tools here for quick access.	Fäst dina favoritverktyg här för snabb åtkomst.
-	Pinned	Fäst
+	Pinned	Är fäst
 	Pinned folders need the desktop app	Fästa mappar kräver skrivbordsappen
 	Pinned Tools	Fästa verktyg
 	Pinned {folder} to Home	Fäste {folder} på startsidan
@@ -2091,10 +2102,10 @@ certificate	Public key	Offentlig nyckel
 	Read Only	Skrivskyddad
 	Read {n} words on {m} of {t} pages	Läste {n} ord på {m} av {t} sidor
 	Reading colours	Läsfärger
-	Reading the drawing for snapping…	Läser ritningen för fästfunktionen…
+	Reading the drawing for snapping…	Läser ritningen för snäppningen…
 	Reading the printer's settings…	Läser skrivarens inställningar…
 	Reads pages and files even where the skip options would leave them alone	Läser sidor och filer även där alternativen för att hoppa över skulle lämna dem orörda
-	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	Läser {names}, som läser tillbaka det. Ingen ordning kan lösa en loop: ändra en av formlerna.
+	Reads {names}, which read it back. No order can fix a loop: change one of the formulas.	Läser {names}, som läser tillbaka det. Ingen ordning kan lösa en slinga: ändra en av formlerna.
 	Reads {name}, which calculates later, so it shows an old value.	Läser {name}, som beräknas senare, så det visar ett gammalt värde.
 	Reads {name}, which the form doesn't have, so it gets no value there.	Läser {name}, som inte finns i formuläret, så det får inget värde där.
 	Real distance	Verkligt avstånd
@@ -2345,6 +2356,7 @@ calendar weekday	Sa	lö
 	Saved {place}: {before} → {after} ({pct}% smaller){detail}	Sparad {place}: {before} → {after} ({pct} % mindre){detail}
 	Saved, but reopening failed: {e}	Sparades, men det gick inte att öppna den igen: {e}
 	Scale Pages	Skala om sidor
+	Scale pages	Skala om sidor
 	Scale relative to target page	Skala i förhållande till målsidan
 	Scaled pages use	Omskalade sidor använder
 	Scan	Skanna
@@ -2552,8 +2564,8 @@ scroll speed	Slow	Långsam
 	Smaller pages	Mindre sidor
 	Smaller thumbnails	Mindre miniatyrer
 	Smaller Thumbnails	Mindre miniatyrer
-	Snap to drawing	Fäst mot ritning
-	Snapping	Fäst
+	Snap to drawing	Snäpp mot ritningen
+	Snapping	Snäppning
 	Snapshot area	Område för ögonblicksbild
 	Social Security Number	Personnummer
 	Social Security Numbers	Personnummer
@@ -2562,7 +2574,7 @@ scroll speed	Slow	Långsam
 	Some content could not be classified safely and was kept in the count.	Viss innehåll kunde inte klassificeras säkert och har lämnats kvar i räkningen.
 	Some content could not be read for device colour	En del innehåll kunde inte läsas för enhetsfärg
 	Some names are built as it runs	Vissa namn byggs när skriptet körs
-	Some page content couldn't be read; snapping uses the rest.	Delar av sidinnehållet kunde inte läsas; fästfunktionen använder resten.
+	Some page content couldn't be read; snapping uses the rest.	Delar av sidinnehållet kunde inte läsas; snäppningen använder resten.
 	Some pages contain no countable text. Scanned images need OCR first.	Vissa sidor innehåller ingen räknebar text. Skannade bilder kräver OCR först.
 	Sort comments by:	Sortera kommentarer efter:
 	Sort items	Sortera objekt
@@ -2625,7 +2637,9 @@ certificate	Subject	Ämne
 	Summarize Options	Alternativ för sammanfattning
 	Supported files	Filer som stöds
 	Switch light / dark theme	Växla ljust / mörkt tema
+	Switch theme	Byt tema
 	Switch to a document tab first	Växla till en dokumentflik först
+	Switch to document	Växla till dokument
 	Switch to List view to change the pages it takes	Byt till listvy för att ändra vilka sidor den omfattar
 	Switch to List view to change the pages it takes.	Växla till listvy för att ändra vilka sidor som tas med.
 	Switch to two-page view first to show the cover page	Växla till tvåsidig vy först för att visa omslagssidan
@@ -2706,8 +2720,9 @@ calendar weekday	Th	to
 	The clipboard has no image or text	Urklippet innehåller ingen bild eller text
 	The clipboard holds no comments	Urklipp innehåller inga kommentarer
 	The copied comments are larger than this page; they were placed as they are	De kopierade kommentarerna är större än den här sidan; de placerades som de är
+	the copy may no longer meet {standards}, which need embedded fonts	kopian kanske inte längre uppfyller {standards}, som kräver inbäddade typsnitt
 	the copy {name} would replace an original	kopian {name} skulle ersätta ett original
-	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Förskjutningen flyttar det innersta arkets sidor för långt för så här många sidor. Minska förskjutningen.
+	The creep moves the innermost sheet's pages too far for this many pages. Reduce Creep.	Krypningen flyttar det innersta arkets sidor för långt för så här många sidor. Minska krypningen.
 	The date language can't be used.	Datumspråket kan inte användas.
 	The date pattern can't be used.	Datummönstret kan inte användas.
 	The dock does not allow that change to this panel	Dockningsområdet tillåter inte den ändringen av den här panelen
@@ -2811,6 +2826,7 @@ calendar weekday	Th	to
 	The printer's paper sizes are still being read	Skrivarens pappersstorlekar läses fortfarande in
 	the range selects more than {limit} pages	omfånget omfattar fler än {limit} sidor
 	The re-read was cancelled; the words are unchanged	Omläsningen avbröts; orden är oförändrade
+	The real distance is outside the allowed range. Change the page length or scale.	Det verkliga avståndet ligger utanför det tillåtna intervallet. Ändra sidlängden eller skalan.
 	The region was read again; its words were replaced (undo in the panel)	Området lästes igen; dess ord ersattes (ångra i panelen)
 	The replacement file doesn't have that many pages.	Ersättningsfilen har inte så många sidor.
 	the rows are too short: make the area taller, or use fewer rows or less row spacing	raderna är för låga: gör området högre, eller använd färre rader eller mindre radavstånd
@@ -2858,6 +2874,8 @@ calendar weekday	Th	to
 	the tesseract engine is not available in the web build	motorn tesseract är inte tillgänglig i webbversionen
 	the tesseract program was not found (install it, or add it to the PATH)	programmet tesseract hittades inte (installera det eller lägg till det i PATH)
 	The tesseract program, run as an external process	Programmet tesseract, kört som en extern process
+	The text being typed can't be kept yet.	Texten som skrivs kan inte behållas än.
+	The text being typed changed the number of pages. Check the preview, then print again.	Texten som skrivs ändrade antalet sidor. Kontrollera förhandsgranskningen och skriv sedan ut igen.
 	The text is the same	Texten är identisk
 	The text is too small to draw as subscript.	Texten är för liten för att ritas som nedsänkt.
 	The text is too small to draw as superscript.	Texten är för liten för att ritas som upphöjd.
@@ -2899,7 +2917,7 @@ calendar weekday	Th	to
 	These objects could not be moved. Select them again and try a smaller move.	Objekten kunde inte flyttas. Markera dem igen och försök med en mindre flytt.
 	Thick	Tjock
 	Thin	Tunn
-	This area has too many overlapping paths; intersection snapping is limited.	Det här området har för många överlappande banor; fästfunktionen för skärningspunkter är begränsad.
+	This area has too many overlapping paths; intersection snapping is limited.	Det här området har för många överlappande banor; snäppningen för skärningspunkter är begränsad.
 	This certificate is in your list of trusted certificates.	Certifikatet finns i din lista över betrodda certifikat.
 	This certificate is not trusted. Signatures made with it show an unknown identity.	Certifikatet är inte betrott. Signaturer som görs med det visar en okänd identitet.
 	This certificate is trusted through a certificate above it in the chain.	Certifikatet är betrott via ett certifikat högre upp i kedjan.
@@ -2937,7 +2955,7 @@ calendar weekday	Th	to
 	This document is trying to open a local file:	Det här dokumentet försöker öppna en lokal fil:
 	This document isn't password-protected	Det här dokumentet är inte lösenordsskyddat
 	This document lists no layers to show.	Det här dokumentet anger inga lager att visa.
-	This drawing exceeds the snapping limit; only the first paths are used.	Ritningen överskrider gränsen för fästfunktionen; endast de första banorna används.
+	This drawing exceeds the snapping limit; only the first paths are used.	Ritningen överskrider gränsen för snäppningen; endast de första banorna används.
 	This field is locked. Unlock it to change its properties.	Det här fältet är låst. Lås upp det för att ändra dess egenskaper.
 	This field is read-only, so it can't be signed.	Det här fältet är skrivskyddat och kan därför inte signeras.
 	This field's font can't draw “{c}” ({code}), so PdfCraft shows ? in its place. The value is saved, and other PDF viewers redraw the field from it.	Det här fältets typsnitt kan inte rita ”{c}” ({code}), så PdfCraft visar ? i stället. Värdet sparas, och andra PDF-läsare ritar om fältet från det.
@@ -2974,13 +2992,16 @@ calendar weekday	Th	to
 	to	till
 	to (of {n})	till (av {n})
 	To change locked fields, also set Locked to No.	För att ändra låsta fält, ställ även in Låst på Nej.
+	To keep the unsigned original, choose Cancel, then File > Save as… and use a different file name.	Om du vill behålla det osignerade originalet väljer du Avbryt, sedan Arkiv > Spara som… och anger ett annat filnamn.
 	To page	Till sida
 	to {n}	till {n}
 	To:	Till:
 	Today	I dag
 	Today: {date}	Idag: {date}
+	Toggle fit	Växla anpassning
 	Toggle fit page / fit width	Växla mellan anpassa till sida / bredd
 	Too early	För tidigt
+	Tool group	Verktygsgrupp
 	Toolbar	Verktygsfält
 	Toolbar size	Verktygsfältets storlek
 	Tools panel side	Verktygspanelens sida
@@ -3141,7 +3162,7 @@ calendar weekday	We	on
 	Word counting stopped unexpectedly.	Ordräkningen avbröts oväntat.
 	Word count…	Räkna ord…
 	Words or phrases to redact	Ord eller fraser att maskera
-	Working	Arbetsfärgrymd
+	Working	Arbetar
 	Write this email?	Skriv det här e-postmeddelandet?
 	Writes a new document of visible text; the scan is not changed	Skriver ett nytt dokument med synlig text; skanningen ändras inte
 	Wrong password	Fel lösenord
@@ -3226,7 +3247,7 @@ calendar weekday	We	on
 	{name} — unsaved changes	{name} — osparade ändringar
 	{name}, {date} and {time} become your name, the date and the time.	{name}, {date} och {time} ersätts med ditt namn, datumet och tiden.
 	{name}: choosing images arrives on the web with file pickers for images	{name}: att välja bilder kommer till webben med filväljare för bilder
-	{name}: Click to collapse, right-click to edit	{name}: Klicka för att komprimera, högerklicka för att redigera
+	{name}: Click to collapse, right-click to edit	{name}: Klicka för att fälla ihop, högerklicka för att redigera
 	{name}: Click to expand	{name}: Klicka för att expandera
 	{name}: the {other} action isn't supported yet	{name}: åtgärden {other} stöds inte än
 	{name}: {n} low-confidence word(s) on pages {pages}	{name}: {n} ord med låg säkerhet på sidorna {pages}
