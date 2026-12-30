@@ -1558,6 +1558,28 @@ which had none. The correction is `Sample` in `sv`, which was a verb. No native
 speaker has reviewed them. `Sample` stays listed as a Draft in
 `drafts/sv/vectorcraft.tsv`; a draft list can't name the 32 `@id` rows.
 
+## VectorCraft: the Crop To menu's page boxes in 34 languages (2026-12-29)
+
+204 new rows with the context `page-box` in `vectorcraft.tsv` by @dotCooCoo,
+AI-assisted, for the six choices of the Crop To menu in the PDF import dialog:
+Bounding Box, Art, Crop, Trim, Bleed and Media. The languages are those of the
+Fonts panel rows above. The context marks these labels as regions of a PDF page,
+because the app uses the same English words elsewhere with other meanings. The rows
+were written from the plain meaning of the English, most of them with a term the
+language's catalogs already use. No native speaker has reviewed them. All 204 are
+listed as Drafts in `drafts/<locale>/vectorcraft.tsv`.
+
+## Print bleed in Dutch, Bulgarian and Vietnamese (2026-12-29)
+
+33 corrected rows by @dotCooCoo, AI-assisted: in `vectorcraft.tsv`, nine in `nl` and
+10 each in `bg` and `vi`; one in `stencilcraft.tsv` of each of the three; and one in
+`pdfcraft.tsv` of `bg`. Most of the rows named the bleed, the artwork that extends
+past the cut, with a word that means something else. They now say `afloop` in `nl`, `наддаване` in
+`bg` and `tràn lề` in `vi`. Each language already had its term in another row of the
+catalogs. `Marks and Bleeds` in `nl` also said a plug instead of printer's marks. No
+native speaker has reviewed the rows. All 33 are listed as Drafts in
+`drafts/<locale>/`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
@@ -2395,6 +2417,13 @@ The eight German rows use the wording suggested by the reporter in
 [PdfCraft #8948](https://github.com/storytold/pdfcraft/issues/8948), transcribed with AI assistance,
 except `Summarize…`, changed with Claude Code to match the catalog's other Summarize rows. No other product's
 localisation was consulted; no native-speaker review is recorded. All eight are listed as Drafts.
+
+## PhotoCraft: Japanese type layer prompt
+
+The rasterize prompt for type layers (storytold/photocraft#15695) called the layer タイプレイヤー. It now
+uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
+Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
+review has been recorded, so the row is listed as a Draft.
 
 ## PhotoCraft: Swedish rows kept up to date
 
