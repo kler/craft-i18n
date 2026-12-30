@@ -365,6 +365,7 @@
 	All Metadata	Alla metadata
 	All Metadata…	Alla metadata…
 	All Photos	Alla foton
+	All points removed	Alla punkter borttagna
 	All releases are listed at {url}	Alla versioner finns på {url}
 	All rights reserved	Alla rättigheter förbehållna
 	All the photos imported from this disk are included.	Alla foton som importerats från den här disken ingår.
@@ -2809,6 +2810,7 @@
 	No Tool	Inget verktyg
 	No unnamed faces. Faces found in your photos appear here until you name them.	Inga namnlösa ansikten. Ansikten som hittas i dina foton visas här tills du namnger dem.
 	No usable GPU found: rendering on the CPU	Ingen användbar GPU hittades: renderar på CPU:n
+	No values for this photo	Inga värden för det här fotot
 	No vectorscope for this photo	Inget vektorskop för det här fotot
 	No versions yet. Create one to keep this look.	Inga versioner än. Skapa en för att behålla den här looken.
 	No waveform for this photo	Ingen vågform för det här fotot
@@ -2974,6 +2976,7 @@
 	out green and dark.	ut gröna och mörka.
 	out, a folder that went read-only) used to be written only to the library, with a line in the log, so the sidecar	ut, en mapp som blev skrivskyddad) skrevs tidigare bara till biblioteket, med en rad i loggen, så att sidecar-filen
 	out. Clear Recent Libraries empties the list.	ut. Rensa senaste bibliotek tömmer listan.
+	Outside the crop	Utanför beskärningen
 	Outside the crop box, where dragging rotates the photo, the pointer is a curved double arrow, and the angle is shown	Utanför beskärningsramen, där dragning roterar fotot, är pekaren en krökt dubbelpil, och vinkeln visas
 	over a same-name same-size look-alike, and skips (and reports) photos it can't tell apart instead of guessing.	framför en förväxlingsbar bild med samma namn och storlek, och hoppar över (och rapporterar) foton den inte kan skilja åt i stället för att gissa.
 	over one by one as they are used; the rest stay until the cache makes room.	över en i taget när de används; resten ligger kvar tills cachen gör plats.
@@ -3128,7 +3131,12 @@
 	Picks, rated and labelled	Valda, med betyg och med etikett
 	Pictures	Bilder
 	pile up threads and memory.	samla på sig trådar och minne.
+	Pin a Point	Fäst en punkt
+	Pin Pixel Values Here	Fäst pixelvärden här
 	Pinching the loupe now keeps the size the fit view is rendered at until the gesture is quiet, as it already did for	När du nyper i luppen behålls nu storleken som den anpassade vyn renderas i tills gesten har avstannat, som det redan gjordes för
+	Pinned point	Fäst punkt
+	Pinned point {number}. Arrows move, Delete removes.	Fäst punkt {number}. Piltangenterna flyttar, Delete tar bort.
+	Pinned points. Press Tab to move on.	Fästa punkter. Tryck på Tab för att gå vidare.
 	Pins can't be dragged to move photos	Nålar kan inte dras för att flytta foton
 	Pixel value format	Format för pixelvärden
 	Pixel Values	Pixelvärden
@@ -3144,6 +3152,9 @@
 	Point curve	Punktkurva
 	Point Curve preset	Förinställning för punktkurva
 	Point Curve Presets	Förinställningar för punktkurva
+	Point {number} pinned	Punkt {number} fäst
+	Point {number} removed	Punkt {number} borttagen
+	Point {number}: {values}	Punkt {number}: {values}
 	pointed to is never changed (issue #1502).	som den pekar på ändras aldrig (ärende #1502).
 	points	punkter
 	Portable mode	Portabelt läge
@@ -3376,6 +3387,7 @@
 	Remote worker	Fjärrprocess
 	Remove (H)	Ta bort (H)
 	Remove a filter above, or choose Clear all	Ta bort ett filter ovan eller välj Rensa alla
+	Remove All Points	Ta bort alla punkter
 	Remove CA	Ta bort CA
 	Remove Chromatic Aberration	Ta bort kromatisk aberration
 	Remove Defringe Model	Ta bort modell för borttagning av färgkanter
@@ -3403,6 +3415,8 @@
 	Remove Key	Ta bort nyckel
 	Remove location info	Ta bort platsinformation
 	Remove missing photos from the library	Ta bort saknade foton från biblioteket
+	Remove Point	Ta bort punkt
+	Remove point {number}	Ta bort punkt {number}
 	Remove region	Ta bort region
 	Remove Saved Location	Ta bort sparad plats
 	Remove shortcut	Ta bort kortkommando
@@ -4245,6 +4259,7 @@
 	The saved method is unavailable. Choose an installed method or reinstall the saved model.	Den sparade metoden är inte tillgänglig. Välj en installerad metod eller installera om den sparade modellen.
 	The scan could not be measured, so the film preset's levels are used: {why}	Skanningen kunde inte mätas, så filmförinställningens nivåer används: {why}
 	The scan has too many marks for one search: search a smaller crop	Skanningen har för många märken för en sökning: sök i en mindre beskärning
+	The search for missing photos was stopped: nothing was relinked	Sökningen efter saknade foton stoppades: ingenting omlänkades
 	The selected folder has no subfolders	Den markerade mappen har inga undermappar
 	The selected folder is not listed in Folders	Den markerade mappen finns inte i Mappar
 	The selected folder is not listed in Local	Den markerade mappen finns inte i Lokalt

@@ -4802,66 +4802,25 @@
 	✕ on the row stops the listing too, not only the checks after it.
 	日本語
 	繁體中文（台灣）
-	Active
-	Add to favorites
-	Always
-	Appearance Settings…
-	Background
-	Blacks
-	Channel Mixer
-	Channels
-	Clarity
-	Clone
 	Color Grading eyedropper is active
-	Colour
-	Curve
-	Dark Theme
-	Date
-	Delete Mask
-	Delete…
-	Details
-	Duration
-	Export to
-	Exported to {path}
-	Exposure
-	Fast
-	File Format
-	File Name
-	File Size
-	Find…
-	Flash
-	Full
-	Highlights
-	Histogram
 	Hue {hue:.0}°, saturation {sat:.0}%
-	Join the ArtCraft Discord
-	Label
-	Level
-	Light Theme
-	Luminance
-	Masks
-	Metadata
-	Midtones
-	Mode
-	Never
-	Next Appearance Mode
-	No matching commands
-	Percentage
-	Photo
 	Pick Color from Photo
 	Picked hue {hue:.0}°, saturation {sat:.0}%
-	Preset
-	Profile
-	Range
-	Refine
-	Remove from favorites
 	Rendered photo is selected. Raw data requires readable RAW sensor data for every photo in the batch.
 	Rendered photo is selected. There are no export photos in the catalog.
-	Roundness
-	Shadows
-	Show Mask
-	Source
-	Theme
-	Vibrance
-	Whites
 	{range} Color
+	All points removed
+	No values for this photo
+	Outside the crop
+	Pin a Point
+	Pin Pixel Values Here
+	Pinned point
+	Pinned point {number}. Arrows move, Delete removes.
+	Pinned points. Press Tab to move on.
+	Point {number} pinned
+	Point {number} removed
+	Point {number}: {values}
+	Remove All Points
+	Remove Point
+	Remove point {number}
+	The search for missing photos was stopped: nothing was relinked
