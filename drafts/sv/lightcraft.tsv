@@ -4824,3 +4824,69 @@
 	Remove Point
 	Remove point {number}
 	The search for missing photos was stopped: nothing was relinked
+	 · {n} already up to date
+	 · {n} kept: no record of this library writing the file, or changed since
+	 · {wrong} without a large preview: the stored size doesn't match the file (use Reload from Disk)
+	(default)
+	A face is matched to a person by the mean of that many of their faces that look most like it. More faces: fewer wrong suggestions for people with many photos. A person with fewer faces than that is scored on the ones they have.
+	A library change made during the import could not be saved: {why}
+	A step after reading the folder failed: {why}
+	A step of the import failed: {why}
+	about {size}
+	Adding {count} photo{} to the library failed: {why}
+	AI Defringe has not run on the first photo yet: open that photo to run it
+	AI Denoise has not run on the first photo yet: open that photo to run it
+	Any label
+	By name
+	calculating the file size…
+	Color Mixer has no effect in black and white.
+	Converted from a negative
+	DNGs can't keep the exposure offset some of these photos get with their camera profile. Opened with it, they look darker.
+	Drag to set hue and saturation. Use the arrow keys to adjust.
+	Faces per person in a match
+	file size not available
+	Fill view
+	Hide Until Restart
+	Hide {n} Photos Until Restart
+	Ignore a person's odd faces (from behind, misnamed)
+	Improves suggestions by leaving out faces seen from behind or misnamed. Double-edged: it also leaves out some for photos that look very different (childhood, beard…). Best used for a while, if you have many photos.
+	LightCraft closed while files were still being put back from the Trash or moved to it. Some photos may show as missing: look for their files in the Trash or in their folders.
+	Locked (read-only)
+	Merged panorama. Skipping the lens profile to avoid correcting the frames twice.
+	Mixer gain reduced by {ev:.1} EV to fit the mix in range: adjust Exposure if needed
+	Most photos first
+	no photos to export
+	no such photo
+	Photos hidden: {n} (View → Show Hidden Photos)
+	Position of the active photo in the grid and filmstrip
+	Print to PDF…
+	Projected from {sampled} of {photos} photos. Photos with more detail take more room.
+	Show Hidden Photos
+	Sidecars gone from their folders ({n}): {why}
+	the estimate stopped
+	the first photo's original is online only: download it to see the size
+	The library changed while text was being typed. The text was not saved.
+	The library refused a change: {why}
+	the photo is too large to work it out
+	the size of an original is not known
+	The size of the original files, without their XMP sidecars.
+	The size stored for this photo doesn't match its file, so crops come out in the wrong shape. Reload it from disk, then reset the crop.
+	there is not enough free memory to work it out
+	These are negative conversion edits. Further settings are in Edit, after conversion.
+	These photos are hidden (View → Show Hidden Photos)
+	Two labels can't both be named “{name}”.
+	Uncheck Hidden
+	What was read from the folder could not be saved: {why}
+	What you chose couldn't be read: {e}
+	What you chose has no path on this computer. Choose something on one of its drives.
+	What you chose has no path on this computer. To import from a camera or phone, use File → Import from Device.
+	Wrong photo size
+	You hid this photo. Choose View → Show Hidden Photos to see it.
+	{count} photo{} could not be shown: {why}
+	{hidden} selected but hidden: still imported
+	{names} are not yet developed from the raw data. Select them and choose Photo → Reload from Disk to try again. {why}
+	{name} is not yet developed from the raw data. Select it and choose Photo → Reload from Disk to try again. {why}
+	{n} change{} couldn't be written to disk: {e}
+	{n} hidden
+	{shown} of {found} shown
+	{title} — Show / hide
