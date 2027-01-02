@@ -1668,9 +1668,9 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Align and Distribute	Justera och fördela
 	Align and Distribute measure area type by the ink of its glyphs instead of its frame.	Justera och Fördela mäter områdestext efter glyfernas gränser i stället för dess ram.
 	Align and Distribute measure point type by the ink of its glyphs instead of its em box.	Justera och Fördela mäter punkttext efter glyfernas gränser i stället för dess em-ruta.
-	Align Bottom	Justera nederkant
 	Align by Optical Center	Justera efter optiskt centrum
-	Align Center	Centrera vertikalt
+	Align Text to Bottom	Justera nederkant
+	Center Text Vertically	Centrera vertikalt
 	Align New Objects to Pixel Grid	Justera nya objekt mot pixelrutnät
 	Align Objects:	Justera objekt:
 	Align On:	Justera mot:
@@ -1690,7 +1690,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Align to Path	Justera mot bana
 	Align to Pixel Grid	Justera mot pixelrutnät
 	Align To:	Justera mot:
-	Align Top	Justera överkant
+	Align Text to Top	Justera överkant
 	Align:	Justera:
 	Alignment buttons and shortcuts leave the longest line of point type where it is; off, the lines move about the point the type was placed at.	Justeringsknappar och kortkommandon låter den längsta raden i punkttext ligga kvar; av flyttas raderna kring punkten där texten placerades.
 	Alignment Guides	Justeringsstödlinjer
@@ -2912,7 +2912,6 @@ swatch	Chocolate	Choklad
 	Close Path	Stäng bana
 	Close Path:	Stäng bana:
 	Close paths when ends are within	Stäng banor när ändarna ligger inom
-	Close paths when ends are within:	Stäng banor när ändarna är inom:
 	Close Path…	Stäng bana…
 	Close Tab Group	Stäng flikgrupp
 	Close the circular ends of open profiles. Partial sweeps also close their cut sides.	Stäng de cirkulära ändarna på öppna profiler. Partiella svep stänger även sina snittsidor.
@@ -4210,7 +4209,6 @@ digits	Devanagari	Devanagari
 	Edit Quick Actions	Redigera snabbåtgärder
 	Edit selected paths	Redigera markerade banor
 	Edit selected paths within	Redigera markerade banor inom
-	Edit selected paths within:	Redigera markerade banor inom:
 	Edit Selection	Redigera markering
 	Edit Selection…	Redigera markering…
 	Edit SVG Filter	Redigera SVG-filter
@@ -5974,7 +5972,7 @@ mark-style	Japanese	Japanska
 	Justification…	Justering…
 	Justify all lines	Marginaljustera alla rader
 @msg	justify must be auto|left|center|right|justifyAll	justify måste vara auto|left|center|right|justifyAll
-	Justify Vertically	Marginaljustera vertikalt
+	Justify Text Vertically	Marginaljustera vertikalt
 	Justify with last line aligned center	Marginaljustera med sista raden centrerad
 	Justify with last line aligned left	Marginaljustera med sista raden vänsterjusterad
 	Justify with last line aligned right	Marginaljustera med sista raden högerjusterad
