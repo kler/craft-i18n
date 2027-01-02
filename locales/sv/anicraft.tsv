@@ -18,6 +18,8 @@
 	(missing)	(saknas)
 @plural	+{n} more|+{n} more	+{n} till|+{n} till
 	// Type or paste a frame script	// Skriv eller klistra in ett bildruteskript
+	1 image ({first}) — last picture in the sequence	1 bild ({first}) – sista bilden i sekvensen
+	1 image ({first}) — numbers skip; uncheck to include across gaps	1 bild ({first}) – numreringen hoppar; avmarkera för att inkludera över luckor
 	1 keys every frame that changes; 2 animates on twos, and so on	1 sätter en nyckel på varje bildruta som ändras; 2 animerar på tvåor, och så vidare
 	1 minute	1 minut
 	10 minutes	10 minuter
@@ -83,6 +85,7 @@
 	A template called “{name}” is in this category already: saving asks to replace it.	Det finns redan en mall som heter ”{name}” i den här kategorin: när du sparar får du frågan om du vill ersätta den.
 	A theme is a small file that names colours for the interface's roles. A theme whose text would be hard to read is not used, and says which colours to change.	Ett tema är en liten fil som namnger färger för gränssnittets roller. Ett tema vars text skulle bli svårläst används inte, och det anges vilka färger som ska ändras.
 	A thin line with short tapered ends; it takes a firm press to paint wide.	En tunn linje med korta avsmalnande ändar; det krävs ett fast tryck för att måla brett.
+	A web browser hands over one file at a time, not the folder around it: use the desktop app to import an image sequence	En webbläsare lämnar över en fil i taget, inte mappen runt den: använd skrivbordsappen för att importera en bildsekvens
 	a WebM has no profile: choose Automatic, or end the name in .mp4	en WebM har ingen profil: välj Automatisk eller avsluta namnet med .mp4
 	A whole, closed oval with no hole.	En hel, sluten oval utan hål.
 	About AniCraft	Om AniCraft
@@ -266,6 +269,7 @@
 	Array	Array
 	Array edit	Arrayredigering
 	Array Panel	Arraypanel
+	Array placement handles	Handtag för arrayplacering
 	Array preview	Förhandsvisning av array
 	Array stop position	Arraystoppets position
 	Array stop properties	Arraystoppets egenskaper
@@ -594,6 +598,7 @@
 @plural	Copied {n} frame|Copied {n} frames	Kopierade {n} bildruta|Kopierade {n} bildrutor
 	Copy a saved command someone shared into your commands	Kopiera ett sparat kommando som någon har delat till dina kommandon
 	Copy All Filters	Kopiera alla filter
+	Copy all output lines	Kopiera alla utdatarader
 	Copy Ease	Kopiera easing
 	Copy Filter	Kopiera filter
 	Copy Filters	Kopiera filter
@@ -614,6 +619,7 @@
 	could not start sound ({error})	det gick inte att starta ljudet ({error})
 	could not write the user guide to {path}: {e}	det gick inte att skriva användarhandboken till {path}: {e}
 	Couldn't check for updates: {error}	Det gick inte att söka efter uppdateringar: {error}
+	CPU (GPU held back after a session froze)	CPU (GPU används inte efter att en session frös)
 	CPU (GPU stopped)	CPU (GPU stoppad)
 	CPU (GPU stopped; trying again soon)	CPU (GPU stoppad; försöker igen snart)
 	CPU (GPU unavailable)	CPU (GPU inte tillgänglig)
@@ -905,7 +911,9 @@ button state	Down	Nere
 	Engrave	Gravyr
 	Enter applies · Esc cancels · one undo step	Enter verkställer · Esc avbryter · ett ångrasteg
 	Enter confirms · Esc cancels	Enter bekräftar · Esc avbryter
+	Enter imports the entire sequence · Esc cancels	Enter importerar hela sekvensen · Esc avbryter
 	Enter saves · Esc cancels	Enter sparar · Esc avbryter
+	Entire sequence	Hela sekvensen
 	Entry	Start
 	Entry point	Startpunkt
 	Envelope	Volymkurva
@@ -930,6 +938,7 @@ button state	Down	Nere
 	Erases lines only, leaving fills alone.	Suddar bara linjer och lämnar fyllningar orörda.
 	Erases only inside the fill where the stroke starts.	Suddar bara inuti fyllningen där draget börjar.
 	Erases only the selected fills.	Suddar bara de markerade fyllningarna.
+	Esc cancels	Esc avbryter
 	Esc cancels · click the red button to proceed	Esc avbryter · klicka på den röda knappen för att fortsätta
 	Essentials	Grundläggande
 	Evens out the bone's share across the points under the brush, softening a hard edge between bones	Jämnar ut benets inflytande över punkterna under penseln och mjukar upp en hård kant mellan ben
@@ -1012,6 +1021,7 @@ button state	Down	Nere
 	Farther	Längre bort
 	Faucet	Helsuddning
 	Few corners	Få hörn
+	Fewer than 2 images match this choice.	Färre än 2 bilder matchar det här valet.
 	Fewest frames a mouth is held	Minsta antal bildrutor en munform hålls
 	Field height	Fälthöjd
 	Field size	Fältstorlek
@@ -1145,6 +1155,7 @@ button state	Down	Nere
 	Frames that repeat the one before are stored once, shown longer.	Bildrutor som upprepar den föregående sparas en gång och visas längre.
 	Frames to show	Bildrutor att visa
 	Frames {a}–{b}	Bildrutor {a}–{b}
+	From this image	Från den här bilden
 	From {file}	Från {file}
 	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	Vyer framifrån, i trekvartsprofil, från sidan och bakifrån sida vid sida, på stödlinjer i huvudhöjder för en figur som är åtta huvuden hög
 	Full	Full
@@ -1270,8 +1281,13 @@ button state	Hit	Träffyta
 	Import cancelled. Nothing was changed.	Importen avbröts. Ingenting ändrades.
 	Import Data Table…	Importera datatabell…
 	Import Dropped Files	Importera släppta filer
+	Import entire sequence	Importera hela sekvensen
 	Import Filter Presets	Importera filterförinställningar
 	Import filter presets (a preset file)	Importera filterförinställningar (en förinställningsfil)
+	Import from this image	Importera från den här bilden
+	Import Image Sequence	Importera bildsekvens
+	Import image sequence (pick any one picture of the numbered run)	Importera bildsekvens (välj valfri bild i den numrerade serien)
+	Import only this image	Importera endast den här bilden
 	Import Presets…	Importera förinställningar…
 	Import Swatches	Importera färgrutor
 	Import swatches (a swatch file or a GIMP palette)	Importera färgrutor (en färgrutefil eller en GIMP-palett)
@@ -1288,6 +1304,7 @@ button state	Hit	Träffyta
 	Import Video…	Importera video…
 	Imported	Importerad
 	Imported from {path}. Saving makes a new AniCraft document; the original is never changed.	Importerad från {path}. När du sparar skapas ett nytt AniCraft-dokument; originalet ändras aldrig.
+	Importing Image Sequence	Importerar bildsekvens
 	Importing Video	Importerar video
 	Importing video runs ffmpeg, which a web browser can't start: use the desktop app, or import the frames as PNG images	Videoimport kör ffmpeg, som en webbläsare inte kan starta: använd skrivbordsappen eller importera bildrutorna som PNG-bilder
 	in	in
@@ -1803,6 +1820,7 @@ left channel	L	L
 	On: a part of the oval is closed through its centre and filled. Off: it is an open arc, a line with no fill.	På: en del av ovalen sluts genom dess mittpunkt och fylls. Av: den är en öppen båge, en linje utan fyllning.
 	On: agents connect on port {port}.	På: agenter ansluter på port {port}.
 	On: each shape is an object of its own. Off: shapes cut and merge with the shapes they touch ({key})	På: varje form är ett eget objekt. Av: former skär och slås samman med de former de rör vid ({key})
+	On: only consecutive numbers around this image (+1). Off: include numbered images across gaps (such as 10, 20, 30).	På: endast på varandra följande nummer runt den här bilden (+1). Av: inkludera numrerade bilder över luckor (till exempel 10, 20, 30).
 	One frame a row, with its number and label	En bildruta per rad, med nummer och etikett
 	One frame as a PNG image.	En bildruta som PNG-bild.
 	One frame as an SVG drawing.	En bildruta som SVG-teckning.
@@ -1832,6 +1850,7 @@ left channel	L	L
 	Onion-skin only the frames where a keyframe starts	Lökskal endast för bildrutor där en nyckelbildruta börjar
 	Only a layer right under a mask layer can be masked	Endast ett lager direkt under ett masklager kan maskeras
 	Only a layer right under a motion guide can be guided	Endast ett lager direkt under en rörelseguide kan guidas
+	Only import sequentially numbered images	Importera endast löpande numrerade bilder
 	Only the frames where a keyframe starts: one per drawn pose	Endast bildrutorna där en nyckelbildruta börjar: en per ritad pose
 	Only workspaces of your own can be renamed	Du kan bara byta namn på dina egna arbetslayouter
 	Open document	Öppna dokument
@@ -1954,6 +1973,7 @@ button state	Over	Hovring
 	Picked {colour} from the stage.	Hämtade {colour} från scenen.
 	Picture size	Bildstorlek
 	Pictures	Bilder
+	Pictures read	Lästa bilder
 	Pin	Nål
 	Pin Bone	Fäst ben
 	Pin Here	Fäst här
@@ -2029,6 +2049,7 @@ button state	Over	Hovring
 	Pose Armature	Posera skelett
 	Pose Bone	Posera ben
 	Posed by its bone: drag it with the Selection tool. Colour effect, blending and filters apply on every pose of the armature.	Poseras av sitt ben: dra det med markeringsverktyget. Färgeffekt, blandning och filter gäller i varje pose av skelettet.
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending, filters, symbol and looping apply on every pose of the armature.	Poseras av sitt ben: dra den med markeringsverktyget. Färgeffekt, blandning, filter, symbol och loopning gäller i varje pose av skelettet.
 	Position X	Position X
 	Position Y	Position Y
 	Position, rotation, scale, colour and filters each with their own ease	Position, rotation, skala, färg och filter med var sin easing
@@ -2118,6 +2139,7 @@ right channel	R	R
 	Read times in frames	Visa tider i bildrutor
 	Read times in seconds	Visa tider i sekunder
 	Reading frames with ffmpeg. The document changes when it is done.	Läser bildrutor med ffmpeg. Dokumentet ändras när det är klart.
+	Reading the pictures. The document changes when it is done.	Läser bilderna. Dokumentet ändras när det är klart.
 	Reading the sound…	Läser ljudet…
 	Reading the video with ffmpeg…	Läser videon med ffmpeg…
 	Reads the file again, or a revised one: the table's values change and everything bound to it follows	Läser filen igen, eller en ändrad version: tabellens värden ändras och allt som är bundet till den följer med
@@ -2363,6 +2385,7 @@ right channel	R	R
 	Scanning installed fonts…	Skannar installerade typsnitt…
 	Scatter	Spridning
 	Scene	Scen
+	Scenes	Scener
 	Screenshots	Skärmbilder
 	Script	Skript
 	Script language	Skriptspråk
@@ -2372,6 +2395,7 @@ right channel	R	R
 	Search the Library	Sök i biblioteket
 	Search the Movie Explorer	Sök i filmutforskaren
 	Search the User Guide	Sök i användarhandboken
+	Searching the folder for numbered pictures…	Söker efter numrerade bilder i mappen…
 	Seconds	Sekunder
 	Seconds into the video to begin at	Sekunder in i videon att börja vid
 	Seconds of video to take. 0 takes it to its end	Sekunder video att ta med. 0 tar med den till slutet
@@ -2581,7 +2605,9 @@ right channel	R	R
 	Stereo	Stereo
 	Stop after the frame being made; formats not started don't run	Stoppa efter bildrutan som skapas; format som inte har startat körs inte
 	Stop colour (this stop stays transparent)	Stoppfärg (det här stoppet förblir transparent)
+	Stop reading the pictures. The document stays as it is	Sluta läsa bilderna. Dokumentet förblir som det är
 	Stop reading the video. The document stays as it is	Sluta läsa videon. Dokumentet förblir som det är
+	Stop searching the folder. The document stays as it is	Sluta söka i mappen. Dokumentet förblir som det är
 	Stop the export; nothing is written	Stoppa exporten; ingenting skrivs
 	Stop the preview	Stoppa förhandsgranskningen
 	Stop {n}	Stopp {n}
@@ -2779,6 +2805,10 @@ right channel	R	R
 	The object stays as it is on the span's first frame ({undo} to undo)	Objektet förblir som det är på intervallets första bildruta ({undo} för att ångra)
 	The output is a folder; the frames in it are frame_00001.png and on.	Utdata är en mapp; bildrutorna i den heter frame_00001.png och framåt.
 	The pen's tilt turns the tip: the way it leans adds to the brush's angle	Pennans lutning vrider spetsen: åt vilket håll den lutar läggs till penselns vinkel
+	The pictures could not be imported: this computer would not start another thread.	Bilderna kunde inte importeras: den här datorn kunde inte starta ytterligare en tråd.
+	The pictures were not imported: another document was opened while searching for the sequence. Import them again.	Bilderna importerades inte: ett annat dokument öppnades medan sekvensen söktes. Importera dem igen.
+	The pictures were not imported: another document was opened while they were being read. Import them again.	Bilderna importerades inte: ett annat dokument öppnades medan de lästes. Importera dem igen.
+	The pictures were not imported: another document was opened. Import them again.	Bilderna importerades inte: ett annat dokument öppnades. Importera dem igen.
 	The pictures' longest edge. A smaller video is never enlarged; smaller pictures make a smaller document	Bildernas längsta kant. En mindre video förstoras aldrig; mindre bilder ger ett mindre dokument
 	The playhead is on an empty frame of this layer.	Spelmarkören står på en tom bildruta i det här lagret.
 	The plug-in runs each time the playhead enters this keyframe, reads where the movie is, and sends actions back. It can't change the document.	Pluginet körs varje gång spelmarkören når den här nyckelbildrutan, läser av var filmen är och skickar tillbaka åtgärder. Det kan inte ändra dokumentet.
@@ -2800,6 +2830,7 @@ right channel	R	R
 	The selected elements differ here; it shows the first one's. A change applies to all of them	De markerade elementen skiljer sig här; det första elementets värde visas. En ändring gäller för alla
 	The selected layers differ here; it shows the first one's. A change applies to all of them	De markerade lagren skiljer sig åt här; det första lagrets värde visas. En ändring gäller för alla
 	The selected objects turn, scale and skew together, as one arrangement	De markerade objekten roteras, skalas och skevas tillsammans, som ett arrangemang
+	The sequence was longer than one import takes: the rest was left out.	Sekvensen var längre än vad en import rymmer: resten utelämnades.
 	the shortcut editor	kortkommandoredigeraren
 	The soft edge is added round the fill	Den mjuka kanten läggs till runt fyllningen
 	The soft edge is taken from the fill, which keeps its size	Den mjuka kanten tas från fyllningen, som behåller sin storlek
@@ -2812,6 +2843,7 @@ right channel	R	R
 	The source filter sets the number and order of colour stops	Källfiltret bestämmer antalet färgstopp och deras ordning
 @plural	The span is {n} frame long — {undo} to undo|The span is {n} frames long — {undo} to undo	Intervallet är {n} bildruta långt — {undo} för att ångra|Intervallet är {n} bildrutor långt — {undo} för att ångra
 	The speech picks a mouth for each frame: a first pass to polish by hand.	Talet väljer en munform för varje bildruta: ett första utkast att finslipa för hand.
+	The stage is drawn on the CPU: the last session on the Metal window with the GPU stage did not end cleanly. Preferences are unchanged; ANICRAFT_STAGE_RENDERER=gpu uses the GPU stage.	Scenen ritas på CPU:n: den senaste sessionen i Metal-fönstret med GPU-scenen avslutades inte korrekt. Inställningarna är oförändrade; ANICRAFT_STAGE_RENDERER=gpu använder GPU-scenen.
 	The stage's height, in pixels	Scenens höjd i pixlar
 	The stage's width, in pixels	Scenens bredd i pixlar
 	The standard dark look: graphite panels, colour where it means something.	Det mörka standardutseendet: grafitgrå paneler, färg där den betyder något.
@@ -2876,6 +2908,7 @@ right channel	R	R
 	This MP4 needs ffmpeg on this computer, for {setting}.	Den här MP4-filen kräver ffmpeg på den här datorn, för {setting}.
 	this page has no window	den här sidan har inget fönster
 	This pattern has more dashes and gaps than these two; they stay as they are	Det här mönstret har fler streck och luckor än de här två; de förblir som de är
+	This picture looks like part of a numbered image sequence.	Den här bilden ser ut att vara del av en numrerad bildsekvens.
 	This preview build is managed by ArtCraft Launcher; its updates come from there.	Den här förhandsversionen hanteras av ArtCraft Launcher; dess uppdateringar kommer därifrån.
 	This scene	Den här scenen
 	This span has no motion tween. Create one to animate its object property by property.	Det här intervallet har ingen rörelseinterpolering. Skapa en för att animera objektet egenskap för egenskap.

@@ -2503,4 +2503,4 @@ which a draft list cannot name.
 
 ## AniCraft: Swedish rows kept up to date
 
-@kler adds and updates AniCraft's `sv` rows as AniCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `anicraft@5e07c6a5`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/anicraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.
+@kler adds and updates AniCraft's `sv` rows as AniCraft gains strings, written from the English meaning with craft-sv-translate, AI-assisted (Claude Code). Terms follow the existing Swedish rows. The English was checked against `anicraft@9fc3e2aa`. The author is a native Swedish speaker who spot-checks the Swedish but has not checked every string. The added rows are listed in `drafts/sv/anicraft.tsv` until a Reviewer accepts them, except rows that override a shared `common.tsv` string, which a draft list can't name.

@@ -3279,3 +3279,36 @@ button state	Up
 	“{id}” isn't installed here: Test Movie says so and plays on.
 	“{name}” is already open.
 	… older steps freed (memory budget)
+	1 image ({first}) — last picture in the sequence
+	1 image ({first}) — numbers skip; uncheck to include across gaps
+	A web browser hands over one file at a time, not the folder around it: use the desktop app to import an image sequence
+	Array placement handles
+	Copy all output lines
+	CPU (GPU held back after a session froze)
+	Enter imports the entire sequence · Esc cancels
+	Entire sequence
+	Esc cancels
+	Fewer than 2 images match this choice.
+	From this image
+	Import entire sequence
+	Import from this image
+	Import Image Sequence
+	Import image sequence (pick any one picture of the numbered run)
+	Import only this image
+	Importing Image Sequence
+	On: only consecutive numbers around this image (+1). Off: include numbered images across gaps (such as 10, 20, 30).
+	Only import sequentially numbered images
+	Pictures read
+	Posed by its bone: drag it with the Selection tool. Colour effect, blending, filters, symbol and looping apply on every pose of the armature.
+	Reading the pictures. The document changes when it is done.
+	Scenes
+	Searching the folder for numbered pictures…
+	Stop reading the pictures. The document stays as it is
+	Stop searching the folder. The document stays as it is
+	The pictures could not be imported: this computer would not start another thread.
+	The pictures were not imported: another document was opened while searching for the sequence. Import them again.
+	The pictures were not imported: another document was opened while they were being read. Import them again.
+	The pictures were not imported: another document was opened. Import them again.
+	The sequence was longer than one import takes: the rest was left out.
+	The stage is drawn on the CPU: the last session on the Metal window with the GPU stage did not end cleanly. Preferences are unchanged; ANICRAFT_STAGE_RENDERER=gpu uses the GPU stage.
+	This picture looks like part of a numbered image sequence.
