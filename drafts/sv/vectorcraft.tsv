@@ -8985,7 +8985,6 @@ variable-list-two	{0}, {1}
 	Edit Artwork
 	Edit Bookmark…
 	Edit Quick Actions
-	Edit selected paths
 	Edit selected paths within
 	Effect Settings…
 	Elbow
@@ -9270,7 +9269,6 @@ variable-list-two	{0}, {1}
 	Open a document to change this panel's size
 	Open a document to edit its SVG source.
 	Open a document to offset paths.
-	Open a document to search and replace art attributes.
 	Open a document to see its Action Studio list.
 	Open a document to see its quick actions.
 	Open a document to see the length of its paths.
@@ -9380,7 +9378,6 @@ variable-list-two	{0}, {1}
 	Relief:
 	Remove Bookmark
 	Remove color point
-	Remove Condition
 	Remove Font {n}
 	Remove from Favorites
 	Remove from Library
@@ -9739,7 +9736,6 @@ preflight-output	Screen
 	vectorcraft-cli mcp doesn't find a window started with --control. Open VectorCraft without it to get the setup command.
 	vectorcraft-cli was not found beside VectorCraft, so there is no setup command to copy.
 	Vehicle Icons
-	Vertical alignment
 	Vertical First
 	Vertical Offset
 	Wait for the canceled cutter operation to finish.
@@ -9759,7 +9755,6 @@ preflight-output	Screen
 	Whole Text
 	Width Points/Profile
 	With the Width tool, shows an arrow beside a selected or hovered closed path whose stroke has a width profile; drag it to move where the profile starts.
-	Within:
 	Word area {n} of {count}, {font}
 	Word Space
 	Work without a window
@@ -9808,3 +9803,132 @@ preflight-output	Screen
 	“{name}” no longer saves to its library item: the item was deleted, or another document has it open or has changed it. Save the document to a file to keep it.
 	• A filter or command can read eligible artwork on the active layer.
 	• A filter or command can read eligible artwork throughout the active document.
+	+ Add condition ({count}/{max})
+	A Language pack matches this type better: {language}.
+	Add <Highlight> option
+	Advanced Search & Replace
+	Agents Can Use All Your Files
+	AI Agents
+	Allow
+	An agent can then open, change and replace any file that you can.
+	An agent folder can't be opened, so there is no setup command to copy.
+	An agent has used this Preferences window. Close it and open it again to turn this setting on.
+	and
+	any
+	Art marks
+	Bounding box
+	Capture a shape from the selection first
+	Capture Selection
+	Capture the selected shape to fit into each match
+	Click to choose a color
+	Color changed to {color}
+	Compound/Non Compound
+	Corner highlight
+	Enter a number for this condition
+	Enter a replacement number
+	Fill != {color}
+	Fill {color}
+	Fill ~ {color}
+	Find match highlight
+	Font Size {op} {value} pt
+	Font {op} {font}
+	General:
+	Gradient stop
+	Hidden characters
+	Highlight cleared.
+	Highlighted the first {limit} of {total} objects.
+	Keyboard
+	Keyboard Increment:
+	Let Agents Use Files Outside Their Folders
+	Let agents use files outside their folders
+	Let agents use files outside their folders?
+	Live Corners
+	Live Corners not picked
+	Logic
+	Match {index} of {total}
+	Max {max} conditions
+	Name {op} "{pattern}"
+	Name…
+	New Font
+	New Font Size
+	New name…
+	New Opacity %
+	New Stroke Weight
+	No matches
+	No shape captured
+	Non Compound
+	not {type}
+	Object Centers
+	Object highlight
+	Object name
+	On this desktop, Automatic uses the desktop's title bar.
+	On this desktop, Automatic uses VectorCraft's title bar.
+	Opacity %
+	Opacity {op} {value}%
+	Open a document to search and replace text and art.
+	Open/Closed
+	Operator
+	or
+	Paper settings updated from the printer's Setup.
+@msg	Pasted with {n} note: {first}
+@msg	Pasted with {n} notes: {first}
+	Path (<= {max} pt)
+	Path (<= {max} pts)
+	Path (>= {min} pt)
+	Path (>= {min} pts)
+	Path (Length)
+	Path (Points)
+	Path ({min}-{max} pt)
+	Path ({min}-{max} pts)
+	Path ({state})
+	Path filter
+	Pixel grid
+	Populate conditions from the current selection
+	Preflight results updated.
+	Regex…
+	Remove condition
+	Replace with
+	Replacement text
+	Replacement text…
+	Ruler guides
+	Save this document under another name, or close the other one first.
+	Search in:
+	Search text
+	Select a replacement font
+	Select font…
+	Selection dots
+	Set Fixed Segments to 0 to use this option.
+	Set Fixed Stripes to 0 to use this option.
+	Shortcut Set:
+	Show Grid:
+	Smart Guides:
+	Snap to Glyph:
+	Snap to Grid:
+	Snap to Pixel:
+	Snap to Point:
+	Some linked files have not been compared with the document yet.
+	Sources
+	Stroke != {color}
+	Stroke {color}
+	Stroke {op} {value} pt
+	Stroke ~ {color}
+	Text "{pattern}"
+	Text /{pattern}/
+	Text = "{pattern}"
+	Text contains "{pattern}"
+	Text starts with "{pattern}"
+	Text…
+	This is on for agents that are set up without folders. An agent whose setup names folders can only use files in them.
+	Title Bar
+	Turning only the bounding box
+	Turning the artwork
+	Type side
+	Updating the preview…
+	Vertical Text Alignment
+	While Let AI agents use this window and Allow Agent Control are on, AI apps on this computer can use this window through vectorcraft-cli mcp.
+	Width and Height in {unit}
+	{matched} matched · {updated} updated
+	{matched} matched · {updated} updated · {skipped} skipped
+	{setting} is set to {value}
+	“Let agents use files outside their folders” is on: an agent can open, change and replace any file that you can. Click to open Preferences › AI Integrations.
+	“{name}” is already open.
