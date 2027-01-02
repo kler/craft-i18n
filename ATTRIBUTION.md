@@ -1580,6 +1580,28 @@ catalogs. `Marks and Bleeds` in `nl` also said a plug instead of printer's marks
 native speaker has reviewed the rows. All 33 are listed as Drafts in
 `drafts/<locale>/`.
 
+## Print bleed in Danish, Korean and Tamil (2026-12-29)
+
+20 corrected rows by @dotCooCoo, AI-assisted: in `vectorcraft.tsv`, two in `da`, one
+in `ko` and 10 in `ta`; in `pdfcraft.tsv`, one in `ko` and five in `ta`; and one in
+`stencilcraft.tsv` of `ta`. `da` and `ko` each had more than one word for the bleed
+and now say `beskæring` and `도련` in every row about it. In `ta` the old words can also be read as the
+edge of the cut, so the rows now say `வெட்டுக்கு வெளிப் பகுதி`, the area outside the cut.
+No native speaker has reviewed the rows. All 20 are listed as Drafts in
+`drafts/<locale>/`.
+
+## VectorCraft: reworded labels of the Pencil options and of the vertical text alignment (2026-12-31)
+
+VectorCraft changed the English text of these labels, and the app looks a translation up by
+that text. In the `vectorcraft.tsv` catalogs of 33 languages, 102 rows now have the new English text,
+changed by @dotCooCoo. Their wording is that of the translators named above, with two
+exceptions. The labels of the two distances in the Pencil options no longer end in a colon, as in the
+English. `Center Text Vertically`, earlier `Align Center`, now says that the alignment is vertical in
+`ar`, `fa`, `he`, `pa` and `sk`. 66 rows are new, two in each language, by @dotCooCoo, AI-assisted:
+`Edit selected paths` and `Within:`, taken from the words of the translated `Edit selected paths within`.
+No native speaker has reviewed the 66 rows and the five reworded ones. They are listed as Drafts in
+`drafts/<locale>/vectorcraft.tsv`.
+
 ## PhotoCraft: Brazilian Portuguese rows, part 3 of 3 (2026-12-25)
 
 511 rows of `locales/pt-br/photocraft.tsv`, from `Remove tool` to `“{name}” was not exported: its replaceme…`.
@@ -2424,6 +2446,60 @@ The rasterize prompt for type layers (storytold/photocraft#15695) called the lay
 uses 文字レイヤー and 文字, the words of the catalog's other rows, such as Type Layer and Rasterize Type.
 Corrected by @haranishi with AI assistance, from the plain meaning of the English. No native-speaker
 review has been recorded, so the row is listed as a Draft.
+
+## VectorCraft paste note summary
+
+Eight rows by @dotCooCoo, AI-assisted: the singular and plural paste note messages for
+German, Spanish, French and Japanese, drafted from the English source in
+`storytold/vectorcraft@50c4d0ad392`. The wording follows the corresponding open-note
+messages in these catalogs. No native speaker has reviewed the eight additions, which are
+listed as Drafts.
+
+## VectorCraft: Russian messages and tool names (2027-01-01)
+
+35 rows of `locales/ru/vectorcraft.tsv`, 21 of them new. 32 come from MarkKito (@MarkKitowindows):
+storytold/vectorcraft#16681 (`aa86c21fd8`), #16682 (`c950d651cc`), #16683 (`32e7837616`), #16684 (`0d17efb946`)
+and #16735 (`5dad219b12`). Those pull requests do not say whether AI was used or whether the author is a native
+speaker. @dotCooCoo ported them, AI-assisted, with these changes: a script is `сценарий` and a download is
+`скачивание`, the words this catalog already uses; the rows about opened and written file data and about
+file access on the web follow the English more closely; six rows about a file that a script opens or writes no longer
+read as if they meant the script's own file; and the two rows for aligning text to the top and the
+bottom have the app's current English text. Three rows are by @dotCooCoo with the wording of VectorCraft's own
+catalog: `Bar Graph Tool`, `Stacked Bar Graph Tool` and `Line Graph Tool`, because two graph tools had the
+same name. No native-speaker review is recorded. 32 rows are listed as Drafts. The other three are overrides of
+shared strings, which a draft list cannot name.
+
+## VectorCraft: Ukrainian names of the graph tools (2027-01-01)
+
+Five corrected rows of `locales/uk/vectorcraft.tsv` by @dotCooCoo, AI-assisted. The column and the bar graph tools
+had the same name, also in their stacked forms. All graph tools now have the names that VectorCraft's own
+Ukrainian catalog gives to these graphs. No native speaker has reviewed the rows, and all five are listed as Drafts.
+
+## VectorCraft: Tamil menu labels and the word for a script (2027-01-01)
+
+335 rows of `locales/ta/vectorcraft.tsv`, 307 of them new. 334 are by @newsbaba24x7 (NewsBaba), from
+storytold/vectorcraft#17408 (`aa1a43e18f`): menu labels, the names of workspaces and perspective presets, short
+help texts, and one word each for a script, a label and snapping. The translations are AI-assisted. Radhika and
+Mohan Raj, native speakers, reviewed the rows that were new in that pull request in a list and chose the words of the
+older ones. They had not seen them in the running app. @dotCooCoo ported the rows without a change of wording. One
+plural message of the app is two `@msg` rows here, since the catalog format has no `@msgplural` context. The 105 rows
+that are new here and come from the older rows of that pull request are listed as Drafts. So is the row `Revoke`, which
+@dotCooCoo added, AI-assisted, with the word that the help text beside that button uses.
+
+## VectorCraft, PhotoCraft and StencilCraft: tools that shared a name (2027-01-02)
+
+14 corrected rows by @dotCooCoo, AI-assisted, written from the plain meaning of the English:
+
+- `bs`, VectorCraft: `Wrinkle Tool` had the name of the Pucker tool.
+- `fr`, VectorCraft: `Shear Tool` had the name of the Warp tool. `Shear`, `Shear:` and `Shear…` get the same new
+  word, and so do `Shear` and `Shear…` in StencilCraft. PhotoCraft's French catalog already uses it.
+- `pa`, VectorCraft: `Measure Tool` had the name of the Dimension tool.
+- `ru` and `uk`, VectorCraft: `Scale Tool` had the name of the Zoom tool.
+- `ru`, PhotoCraft: `Crop Tool` had the name of the Frame tool. `Crop`, `Perspective Crop` and the help text that
+  names the Crop tool change with it.
+
+No native speaker has reviewed the rows. All are listed as Drafts except `Crop`, an override of a shared string,
+which a draft list cannot name.
 
 ## AniCraft: Swedish rows kept up to date
 
