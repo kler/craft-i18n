@@ -1582,3 +1582,114 @@ menu	Edit
 	{n} settings
 	{path}: a drawing can't store this file name. Take the backslash, or the space or quotation mark at its end, out of the name first.
 	{total} match(es) in {objects} object(s)
+	, 
+	2D model space
+	A picture of {width} × {height} pixels, kept in the drawing
+	A table of {rows} × {columns} cells
+	Add vertex
+	Align Viewport to Points
+	Another command started in another drawing while the file dialog was open; nothing was done with {path}.
+	Another command started while the file dialog was open; choose Insert ▸ Drawing File... again.
+	Answer the question about the open hyperlink first.
+	Block name
+	Close comparison
+	Close Text Style
+	Cmd+Enter to apply
+	Colors...
+	Context:
+	Coordinate format
+	Coordinate origin
+	Coordinate system
+	Copy Address
+	Crosshairs
+	Ctrl+click or Shift+click pick several layouts
+	Drawing File...
+	Drawing Objects
+	Drawing Objects at Original Coordinates
+	Drawing Recovery
+	Drawing Window Colors
+	Enter a trim mode option
+	Enter at most 10 angles.
+	Enter X scale factor
+	Grid major lines
+	Grid minor lines
+	Grip
+	Hyperlink
+	Insert a Drawing File...
+	Interface element:
+	Internal error
+	Layer Not Deleted
+	Layer States
+	List Drawings
+	Main menu
+	Match text orientation to layout?
+	Menu bar
+	No recent files from this provider
+	Object snap marker
+	One group for each layer
+	Only objects copied in this window can be chosen here. Use Ctrl+V to paste text and pictures from the clipboard.
+	Only {name} is being attached. Drop the other files one at a time.
+	Open Hyperlink
+	Open Hyperlink...
+	Open Recent — file provider
+	Open this drawing?
+	Open this page in the web browser?
+	Paste Special...
+	Paste the clipboard as:
+	Pick the insertion point of {name} on the drawing.
+	Picture
+	Place a DWG or DXF file in this drawing as a block; its place, scale and rotation are asked on the drawing
+	Point Size
+	Preview:
+	Recent files on this device
+	Recovery copies of {count} drawings with unsaved changes were autosaved.
+	Remove vertex
+	Report: {path}
+	Restore all contexts
+	Restore Element
+	Restore Interface
+	Save your work and restart CADCraft.
+	Scrolling on a trackpad or touch mouse zooms
+	Set Size in Absolute Units
+	Set Size Relative to Screen
+	Sheet / layout
+	Shortcut menu
+	Show the Model tab, or work inside a viewport, to pick the window there
+	Show this layout's sheet, outside its viewports, to pick the window there
+	Specify the distance between columns
+	SVG draws the whole sheet at 1:1: Extents, Fit to paper and the scale do not apply
+	Synchronize Viewports
+	The address is too long to open.
+	The boundary picks belong to another drawing or space.
+	The clipboard's cells can't be pasted as a table: {reason}.
+	The clipboard's text can't be pasted as text: {reason}.
+	The drawing could not be inserted.
+	The graphics driver reported an error ({count} times). CADCraft kept running, but the drawing may not display correctly.
+	The graphics driver reported an error. CADCraft kept running, but the drawing may not display correctly.
+	The picture on the clipboard is too large to paste.
+	The window was picked in another tab: the plot area is unchanged.
+	There is no drawing file at {path}.
+	There is no file dialog here: type -INSERT and the drawing's path.
+	There is no file system here to open a drawing from.
+	There is no file system here: a drawing file can't be inserted. Open it and copy what you need instead.
+	There is nothing on the clipboard to paste into the drawing.
+	Too many hatch islands to measure the filled area.
+	Tracking line
+	Turned off, it pans the drawing. Turned on, hold Shift to pan. It does not change how turning a mouse wheel zooms.
+	Uniform background
+	Write to this mail address?
+	{date} UTC · {size} KB
+	{entry} is not a number.
+	{name} is already a block in this drawing, so its definition is placed, not the file's (to replace it, type -INSERT and the file's path). Pick the insertion point.
+	{name} is drawn far from its base point, so its lower left corner goes where you click. To have it at its own coordinates, use INSERT with this name at {base} afterwards.
+	{name} is inserted, but its layers are off or frozen, so nothing shows.
+	{name} is inserted, but there are no objects in its model space to show.
+	{name} is inserted.
+	{name} is inserted. The view did not show it, so it was zoomed to it.
+	{name} options
+	{name} was not attached. Check the command history.
+	{name} was not attached: close the open window or text editor first.
+	{name} was not attached: finish the current prompt first.
+	{name} was not attached: its name is not valid Unicode.
+	{shortcut} is reserved for Restore Interface. Your shortcut for {command} was removed.
+	{why} The other files were skipped.

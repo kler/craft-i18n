@@ -46,6 +46,7 @@
 	+  |  Top  |  2D Wireframe	+  |  Ovanifrån  |  2D-trådram
 	+Bin	+Bin
 	+LOC	+LOC
+	, 	, 
 	.X of	.X för
 	.XY of	.XY för
 	.XZ of	.XZ för
@@ -57,6 +58,7 @@
 	1 Viewport	1 vyfönster
 	2 Points	2 punkter
 	2 Viewports	2 vyfönster
+	2D model space	2D-modellrymd
 	2D Solid	2D-solid
 	2D Wireframe	2D-trådram
 	3 Point	3 punkter
@@ -88,11 +90,13 @@
 	A file path is required.	En sökväg krävs.
 	A multiline style with this name already exists.	Det finns redan en multilinjestil med det här namnet.
 	A name has up to 31 characters and none of < > / \\ " : ; ? * | , = `	Ett namn har upp till 31 tecken och inget av < > / \\ " : ; ? * | , = `
+	A picture of {width} × {height} pixels, kept in the drawing	En bild på {width} × {height} pixlar, lagrad i ritningen
 	A recovery copy of the drawing with unsaved changes was autosaved.	En återställningskopia av ritningen med osparade ändringar sparades automatiskt.
 	A recovery copy of the open drawing with unsaved changes was autosaved.	En återställningskopia av den öppna ritningen med osparade ändringar sparades automatiskt.
 	A segment is too small for the tile capture precision.	Ett segment är för kort för precisionen när rutan hämtas.
 	A sheet of the width and height you type	Ett ark med den bredd och höjd du skriver in
 	A shortcut you give wins over CADCraft's own. Changes apply at once and are kept for next time.	Ett kortkommando du anger går före CADCrafts eget. Ändringar gäller direkt och sparas till nästa gång.
+	A table of {rows} × {columns} cells	En tabell med {rows} × {columns} celler
 	A text style with this name already exists.	Det finns redan en textstil med det här namnet.
 	A variable name starts with a letter and has only letters, digits and _	Ett variabelnamn börjar med en bokstav och innehåller bara bokstäver, siffror och _
 	About CADCraft	Om CADCraft
@@ -108,6 +112,7 @@
 	Add to Group Filter	Lägg till i gruppfilter
 	Add to Working Set	Lägg till i arbetsuppsättningen
 	Add Vertex	Lägg till hörnpunkt
+	Add vertex	Lägg till hörnpunkt
 	Add/Delete Scales...	Lägg till/ta bort skalor...
 	Add: Pick points	Lägg till: välj punkter
 	Add: Select objects	Lägg till: markera objekt
@@ -128,6 +133,7 @@
 	Align below previous attribute definition	Justera under föregående attributdefinition
 	Align block with object?	Justera blocket mot objektet?
 	Align Multileaders	Justera multihänvisningslinjer
+	Align Viewport to Points	Justera vyport efter punkter
 	Aligned	Justerat
 	All Annotation Objects	Alla annoteringsobjekt
 	All layouts	Alla layouter
@@ -171,8 +177,11 @@
 	Annotative	Annotativ
 	Annotative Object Scale	Annotativ objektskala
 	Annotative Update	Annotativ uppdatering
+	Another command started in another drawing while the file dialog was open; nothing was done with {path}.	Ett annat kommando startades i en annan ritning medan fildialogrutan var öppen. Inget gjordes med {path}.
+	Another command started while the file dialog was open; choose Insert ▸ Drawing File... again.	Ett annat kommando startades medan fildialogrutan var öppen. Välj Infoga ▸ Ritningsfil... igen.
 	Another command started while the file dialog was open; choose Layout from Template again.	Ett annat kommando startades medan fildialogrutan var öppen. Välj Layout från mall igen.
 	Another program or person saved this file after you opened it. Overwrite replaces their changes with this drawing.	Ett annat program eller en annan person sparade filen efter att du öppnade den. Skriv över ersätter deras ändringar med den här ritningen.
+	Answer the question about the open hyperlink first.	Svara först på frågan om den öppna hyperlänken.
 	Apparent Intersection	Skenbar skärningspunkt
 	Append to current selection set	Lägg till i aktuell markering
 	Apply changes to existing references	Tillämpa ändringarna på befintliga referenser
@@ -253,6 +262,7 @@
 	Block Libraries	Blockbibliotek
 	Block Library	Blockbibliotek
 	Block Name	Blocknamn
+	Block name	Blocknamn
 	Block name:	Blocknamn:
 	Block Reference	Blockreferens
 	Block to create or edit	Block att skapa eller redigera
@@ -357,11 +367,14 @@ justify	Center	Centrum
 	Close Block Editor	Stäng blockredigeraren
 	Close CADCraft	Stäng CADCraft
 	Close Comparison	Stäng jämförelse
+	Close comparison	Stäng jämförelse
 	Close panel	Stäng panel
+	Close Text Style	Stäng textstil
 	Close {panel}	Stäng {panel}
 	Closed	Sluten
 	Closed blank	Sluten, tom
 	Closed filled	Sluten, fylld
+	Cmd+Enter to apply	Cmd+Enter för att använda
 	Coincident	Sammanfallande
 	Collapse Palettes	Fäll ihop paletter
 	Collapse Tool Sets	Fäll ihop verktygsuppsättningar
@@ -379,6 +392,7 @@ justify	Center	Centrum
 	Color-dependent	Färgberoende
 	Color-dependent (.ctb): a style for each color	Färgberoende (.ctb): en stil för varje färg
 	Color...	Färg...
+	Colors...	Färger...
 	Column spacing	Kolumnavstånd
 	Combine collinear objects that meet end to end	Kombinera kolinjära objekt som möts ände mot ände
 	Combine collinear objects that partially overlap	Kombinera kolinjära objekt som delvis överlappar
@@ -415,6 +429,7 @@ justify	Center	Centrum
 	Construction Line	Konstruktionslinje
 	contains authoring elements. Open in Block Editor?	innehåller redigeringselement. Öppna i blockredigeraren?
 	Contents	Innehåll
+	Context:	Sammanhang:
 	Continuous	Kontinuerlig
 	Control Vertices	Styrpunkter
 	Convert Lines and Arcs to polylines	Konvertera linjer och bågar till polylinjer
@@ -424,7 +439,11 @@ justify	Center	Centrum
 	Convert to Line	Konvertera till linje
 	Converting the DWG	Konverterar DWG-filen
 	Coordinate	Koordinat
+	Coordinate format	Koordinatformat
+	Coordinate origin	Koordinatorigo
+	Coordinate system	Koordinatsystem
 	Coordinates	Koordinater
+	Copy Address	Kopiera adress
 	Copy an Object	Kopiera ett objekt
 	Copy as JSON	Kopiera som JSON
 	Copy Full File Path	Kopiera fullständig sökväg
@@ -449,7 +468,9 @@ justify	Center	Centrum
 	Create separate hatches	Skapa separata skrafferingar
 	Creates a user parameter	Skapar en användarparameter
 	Crosshair size	Hårkorsets storlek
+	Crosshairs	Hårkors
 	Crossing selection color:	Färg för korsande markering:
+	Ctrl+click or Shift+click pick several layouts	Ctrl+klick eller Shift+klick markerar flera layouter
 	Ctrl+Enter to apply	Ctrl+Enter för att använda
 	Ctrl+Enter to finish	Ctrl+Enter för att avsluta
 	Current dimension style	Aktuell måttstil
@@ -560,6 +581,7 @@ menu	Dimension	Måttsättning
 	Direction	Riktning
 	Disassociate Dimensions	Lösgör mått
 	Discard Changes	Släng ändringar
+	Dismiss	Stäng
 	Display joints	Visa skarvar
 	Display plot styles	Visa plottstilar
 	Display text backwards?	Visa text baklänges?
@@ -592,14 +614,19 @@ menu	Draw	Rita
 	Drawing (DXF)	Ritning (DXF)
 	Drawing as bytes	Ritningen som byte
 	Drawing Exchange Binary...	Drawing Exchange Binary...
+	Drawing File...	Ritningsfil...
 	Drawing Limits	Ritningsgränser
 	Drawing list	Ritningslista
+	Drawing Objects	Ritobjekt
+	Drawing Objects at Original Coordinates	Ritobjekt vid ursprungliga koordinater
+	Drawing Recovery	Återställning av ritning
 	Drawing Recovery Manager...	Återställ ritningar...
 	Drawing Recovery offers them at the next start.	Ritningsåterställning erbjuder dem vid nästa start.
 	Drawing Template (DWT)	Ritningsmall (DWT)
 	Drawing Units	Ritningsenheter
 	drawing units	ritningsenheter
 	Drawing Utilities	Ritningsverktyg
+	Drawing Window Colors	Färger i ritfönstret
 	Drawings (DWG, DXF)	Ritningar (DWG, DXF)
 	Drawings with no file yet are saved in the default version. 0 minutes turns automatic save off.	Ritningar som ännu saknar fil sparas i standardversionen. 0 minuter stänger av automatiskt sparande.
 	DView	DView
@@ -681,6 +708,7 @@ menu	Edit	Redigera
 	Enter a property to turn on or off	Ange en egenskap att slå på eller av
 	Enter a scale factor (nX or nXP)	Ange en skalfaktor (nX eller nXP)
 	Enter a text edit mode option	Ange ett alternativ för textredigeringsläge
+	Enter a trim mode option	Ange ett alternativ för trimningsläge
 	Enter a vertex editing option	Ange ett alternativ för hörnpunktsredigering
 	Enter alignment [TL/TC/TR/ML/MC/MR/BL/BC/BR]	Ange justering [TL/TC/TR/ML/MC/MR/BL/BC/BR]
 	Enter an annotation option	Ange ett annoteringsalternativ
@@ -696,6 +724,7 @@ menu	Edit	Redigera
 	Enter angle of xline (0) or	Ange konstruktionslinjens vinkel (0) eller
 	Enter area of rectangle in current units	Ange rektangelns area i aktuella enheter
 	Enter array type	Ange arraytyp
+	Enter at most 10 angles.	Ange högst 10 vinklar.
 	Enter attribute prompt	Ange attributets ledtext
 	Enter attribute tag	Ange attributtagg
 	Enter attribute tag name	Ange attributets taggnamn
@@ -993,6 +1022,7 @@ menu	Edit	Redigera
 	Enter viewport scale	Ange vyfönsterskala
 	Enter what to pick	Ange vad som ska väljas
 	Enter where to place the number	Ange var numret ska placeras
+	Enter X scale factor	Ange skalfaktor för X
 	Enter X scale factor, specify opposite corner	Ange X-skalfaktor, ange motsatt hörn
 	Enter xref name(s) to bind	Ange xref-namn att bädda in
 	Enter xref name(s) to detach	Ange xref-namn att koppla bort
@@ -1111,9 +1141,12 @@ menu	Edit	Redigera
 	Grey	Grå
 	Grid (F7)	Rutnät (F7)
 	Grid Display	Visa rutnät
+	Grid major lines	Rutnätets huvudlinjer
+	Grid minor lines	Rutnätets hjälplinjer
 	Grid On (F7)	Rutnät på (F7)
 	Grid snap	Fäst mot rutnät
 	Grid spacing	Rutnätsavstånd
+	Grip	Greppunkt
 	Grip Edit	Redigera med grepp
 	Grip Mirror	Spegla med grepp
 	Grip Option	Greppalternativ
@@ -1162,6 +1195,7 @@ menu	Edit	Redigera
 	How many drawing units a length on paper shows. A ratio such as 1:50 typed in either field sets both.	Hur många ritningsenheter en längd på papperet motsvarar. Ett förhållande som 1:50 som skrivs in i något av fälten anger båda.
 	How much one notch of the mouse wheel zooms.	Hur mycket ett hack på mushjulet zoomar.
 	How to apply:	Använd så här:
+	Hyperlink	Hyperlänk
 	ID Point	ID-punkt
 	Image Frame	Bildram
 	Image Position Lock	Positionslås för bild
@@ -1201,6 +1235,7 @@ menu	Edit	Redigera
 	Infer Constraints	Härled villkor
 	Inner arcs	Inre bågar
 	Inquiry	Information
+	Insert a Drawing File...	Infoga en ritningsfil...
 	Insert and Explode	Infoga och lös upp
 	Insert Block	Infoga block
 	Insert Column	Infoga kolumn
@@ -1220,9 +1255,11 @@ menu	Edit	Redigera
 	Inspect Drawing	Granska ritningen
 	Inspection	Granskning
 	Integral	Integral
+	Interface element:	Gränssnittselement:
 	Interface scale	Gränssnittsskala
 	Interface state	Gränssnittets tillstånd
 	Interface theme	Gränssnittstema
+	Internal error	Internt fel
 	Internal error; press Enter to end the command	Internt fel; tryck på Enter för att avsluta kommandot
 	Intersect	Snitt
 	Intersection	Skärningspunkt
@@ -1264,17 +1301,20 @@ menu	Edit	Redigera
 	Kilometers	Kilometer
 	Large Icons	Stora ikoner
 	Largest array	Största array
+	Later	Senare
 	Layer contains objects (double-click to make current)	Lagret innehåller objekt (dubbelklicka för att göra det aktuellt)
 	Layer Delete	Ta bort lager
 	Layer filters	Lagerfilter
 	Layer is empty (double-click to make current)	Lagret är tomt (dubbelklicka för att göra det aktuellt)
 	Layer Match	Matcha lager
 	Layer Merge	Sammanfoga lager
+	Layer Not Deleted	Lagret raderades inte
 	Layer Off	Stäng av lager
 	Layer Properties	Lageregenskaper
 	Layer Properties Manager	Hantera lageregenskaper
 	Layer Properties Manager — current viewport	Hantera lageregenskaper – aktuellt vyfönster
 	Layer State	Lagertillstånd
+	Layer States	Lagerlägen
 	Layer States Manager...	Hantera lagertillstånd...
 	Layer Tools	Lagerverktyg
 	Layers displayed: {shown} of {total}.   Current layer: {layer}	Visade lager: {shown} av {total}.   Aktuellt lager: {layer}
@@ -1329,6 +1369,7 @@ menu	Edit	Redigera
 	LISP command	LISP-kommando
 	List Blocks	Lista block
 	List Dimension Styles	Lista måttstilar
+	List Drawings	Lista ritningar
 	List Fonts	Lista typsnitt
 	List Groups	Lista grupper
 	List Layer Filters	Lista lagerfilter
@@ -1354,6 +1395,7 @@ menu	Edit	Redigera
 	Lower tolerance	Nedre tolerans
 	Ltscale	Linjetypsskala
 	LwPolyline	LwPolyline
+	Main menu	Huvudmeny
 	Major line every	Huvudlinje var
 	Major radius	Större radie
 	Make Current	Gör aktuellt
@@ -1367,6 +1409,7 @@ menu	Edit	Redigera
 	Match object	Matcha objekt
 	Match Properties	Matcha egenskaper
 	Match text orientation to layout	Anpassa textorienteringen till layouten
+	Match text orientation to layout?	Vill du anpassa textorienteringen efter layouten?
 	Materials Browser	Materialbläddrare
 	Measure angles clockwise?	Mäta vinklar medurs?
 	Measure Distance	Mät avstånd
@@ -1374,6 +1417,7 @@ menu	Edit	Redigera
 	Measurement	Mätning
 	Medium Icons	Medelstora ikoner
 	Menu Bar	Menyrad
+	Menu bar	Menyrad
 	Meters	Meter
 	Metric (millimetres)	Metriskt (millimeter)
 	Microinches	Mikrotum
@@ -1505,6 +1549,7 @@ menu	Modify	Ändra
 	No pattern preview available.	Ingen förhandsgranskning av mönstret tillgänglig.
 	No perpendicular from that point. Specify another second point	Ingen vinkelrät linje från den punkten. Ange en annan andra punkt
 	No plot style tables.	Inga plottstilstabeller.
+	No recent files from this provider	Inga senaste filer från den här leverantören
 	No saved layer states	Inga sparade lagertillstånd
 	No supported 3D mouse found	Ingen 3D-mus som stöds hittades
 	No table: object properties	Ingen tabell: objektegenskaper
@@ -1540,6 +1585,7 @@ menu	Modify	Ändra
 	Object Snap	Objektfäste
 	Object Snap (F3)	Objektfäste (F3)
 	Object snap aperture	Objektfästets sökområde
+	Object snap marker	Objektfästesmarkör
 	Object snap marker size	Objektfästets markörstorlek
 	Object Snap On (F3)	Objektfäste på (F3)
 	Object Snap Settings	Inställningar för objektfäste
@@ -1562,14 +1608,17 @@ menu	Modify	Ändra
 	Offset: enter a valid number	Förskjutning: ange ett giltigt tal
 	Offsets must be within ±100000 mm	Förskjutningar måste vara inom ±100000 mm
 	On/Off	På/av
+	One group for each layer	En grupp för varje lager
 	One of the Crafting Apps by the ArtCraft team and community.	En av Crafting Apps, gjord av ArtCraft-teamet och dess community.
 	Only in this drawing: {n}	Bara i den här ritningen: {n}
 	Only in {name}: {n}	Bara i {name}: {n}
 	Only layers with objects	Endast lager med objekt
+	Only objects copied in this window can be chosen here. Use Ctrl+V to paste text and pictures from the clipboard.	Endast objekt som kopierats i det här fönstret kan väljas här. Använd Ctrl+V för att klistra in text och bilder från Urklipp.
 	Only the file is renamed: drawings that keep a copy of the table keep its old name.	Bara filen byter namn: ritningar som har en kopia av tabellen behåller dess gamla namn.
 	Only the first {n} are shown.	Endast de första {n} visas.
 	Only this one	Bara den här
 	Only unused linetypes can be deleted.	Endast oanvända linjetyper kan raderas.
+	Only {name} is being attached. Drop the other files one at a time.	Endast {name} bifogas. Släpp de andra filerna en i taget.
 	Oops	Återställ raderade objekt
 	Open (⌘O)	Öppna (⌘O)
 	Open 30	Öppen 30
@@ -1579,13 +1628,18 @@ menu	Modify	Ändra
 	Open cancelled: {file}	Öppnandet avbröts: {file}
 	Open cancelled: {file} and {count} more	Öppnandet avbröts: {file} och {count} till
 	Open folder	Öppna mapp
+	Open Hyperlink	Öppna hyperlänk
+	Open Hyperlink...	Öppna hyperlänk...
 	Open in Block Editor	Öppna i blockredigeraren
 	Open Library...	Öppna bibliotek...
 	Open Provider File	Öppna leverantörsfil
 	Open Recent	Öppna senaste
+	Open Recent — file provider	Öppna senaste – filleverantör
 	Open Sample Drawing	Öppna exempelritning
 	Open sample drawing	Öppna exempelritning
 	Open Sheet Set...	Öppna ritningsuppsättning...
+	Open this drawing?	Vill du öppna den här ritningen?
+	Open this page in the web browser?	Vill du öppna den här sidan i webbläsaren?
 	Open Xref	Öppna extern referens
 	Open...	Öppna...
 	Opened drawings have no file name: save them to keep them.	Öppnade ritningar saknar filnamn: spara dem för att behålla dem.
@@ -1648,7 +1702,9 @@ menu	Modify	Ändra
 	Part of CADCraft keeps failing, so it can't continue.	En del av CADCraft misslyckas upprepade gånger, så appen kan inte fortsätta.
 	Paste as Block	Klistra in som block
 	Paste Image	Klistra in bild
+	Paste Special...	Klistra in special...
 	Paste Table	Klistra in tabell
+	Paste the clipboard as:	Klistra in innehållet i Urklipp som:
 	Paste to Command Line	Klistra in på kommandoraden
 	Paste to Original Coordinates	Klistra in på ursprungliga koordinater
 	Path Array	Array längs bana
@@ -1670,10 +1726,13 @@ menu	Modify	Ändra
 	Pick Objects	Välj objekt
 	Pick opposite corner of tile	Ange rutans motsatta hörn
 	Pick point	Välj punkt
+	Pick the insertion point of {name} on the drawing.	Välj insättningspunkten för {name} i ritningen.
 	Pick the window's corners in the drawing	Ange fönstrets hörn i ritningen
 	Pick two opposite corners for the tile	Välj två motstående hörn för rutan
 	Pick two opposite corners to define the repeating tile	Välj två motstående hörn för att definiera den upprepade rutan
 	Pickbox size	Markeringsrutans storlek
+	Picture	Bild
+	Place a DWG or DXF file in this drawing as a block; its place, scale and rotation are asked on the drawing	Placera en DWG- eller DXF-fil i den här ritningen som ett block. Placering, skala och rotation anges i ritningen
 	Place this configuration's viewports in the layout	Placera den här konfigurationens vyfönster i layouten
 	Plan View	Planvy
 	Plot	Plotta
@@ -1706,6 +1765,7 @@ menu	Modify	Ändra
 	Plotter Manager...	Hantera plottrar...
 	Plus/minus	Plus/minus
 	Point Filters	Punktfilter
+	Point Size	Punktstorlek
 	Point Style...	Punktstil...
 	Polar	Polär
 	Polar (distance < angle)	Polär (avstånd < vinkel)
@@ -1733,6 +1793,7 @@ menu	Modify	Ändra
 	Press the keys	Tryck på tangenterna
 	Preview of: {style}	Förhandsvisning av: {style}
 	Preview of: {style} (overrides)	Förhandsvisning av: {style} (lokala ändringar)
+	Preview:	Förhandsgranskning:
 	Previous Drawing	Föregående ritning
 	Previous Layer	Föregående lager
 	Previous vertex	Föregående hörnpunkt
@@ -1786,8 +1847,10 @@ menu	Modify	Ändra
 	Reassociate Dimensions	Återkoppla mått
 	Recalculate Table Formulas	Beräkna tabellformler igen
 	Recent Commands	Senaste kommandon
+	Recent files on this device	Senaste filer på den här enheten
 	Recent Input	Senaste inmatning
 	Recover...	Reparera...
+	Recovery copies of {count} drawings with unsaved changes were autosaved.	Återställningskopior av {count} ritningar med osparade ändringar sparades automatiskt.
 	Recovery copies of {k} drawings with unsaved changes were autosaved.	Återställningskopior av {k} ritningar med osparade ändringar sparades automatiskt.
 	Rectangular Array	Rektangulär array
 	Rectangular snap	Rektangulärt fäste
@@ -1817,6 +1880,7 @@ menu	Modify	Ändra
 	Remove Style Overrides	Ta bort lokala ändringar av stilen
 	Remove the viewport override	Ta bort vyfönstrets åsidosättning
 	Remove Vertex	Ta bort hörnpunkt
+	Remove vertex	Ta bort hörnpunkt
 	Remove, element {number}	Ta bort, element {number}
 	Rename Dimension Style	Byt namn på måttstil
 	Rename Drawing Objects...	Byt namn på ritobjekt...
@@ -1838,6 +1902,7 @@ menu	Modify	Ändra
 	Replace with:	Replace with:
 	Replacement text	Replacement text
 	Replaces the shortcut of {commands}	Ersätter kortkommandot för {commands}
+	Report: {path}	Rapport: {path}
 	Report: {}	Rapport: {}
 	Requires a point (x,y, @dx,dy or @d<a).	Kräver en punkt (x,y, @dx,dy eller @d<a).
 	Reset all bindings	Återställ alla tilldelningar
@@ -1846,6 +1911,9 @@ menu	Modify	Ändra
 	Reset Panel Layout	Återställ panellayout
 	Reset the scale list to the defaults?	Återställ skallistan till standardvärdena?
 	Reset to Defaults	Återställ standardvärden
+	Restore all contexts	Återställ alla sammanhang
+	Restore Element	Återställ element
+	Restore Interface	Återställ gränssnitt
 	Restore Layer State	Återställ lagertillstånd
 	Restore this button's default	Återställ knappens standardvärde
 	Results	Results
@@ -1905,6 +1973,7 @@ menu	Modify	Ändra
 	Save these changes to the page setup?	Vill du spara ändringarna i sidinställningarna?
 	Save these settings in the layout's page setup	Spara inställningarna i layoutens sidinställningar
 	Save to current style	Spara i aktuell stil
+	Save your work and restart CADCraft.	Spara ditt arbete och starta om CADCraft.
 	Save your work and restart CADCraft. Recovery copies are offered at the next start if needed.	Spara ditt arbete och starta om CADCraft. Återställningskopior erbjuds vid nästa start om det behövs.
 	Save your work. Autosave tries again after the SAVETIME interval; its folder is in Options.	Spara ditt arbete. Automatisk sparning försöker igen efter SAVETIME-intervallet; mappen anges under Alternativ.
 	Save...	Spara...
@@ -1927,6 +1996,7 @@ menu	Modify	Ändra
 	Screening	Rastrering
 	Scroll tabs left	Rulla flikarna åt vänster
 	Scroll tabs right	Rulla flikarna åt höger
+	Scrolling on a trackpad or touch mouse zooms	Rullning på en styrplatta eller touchmus zoomar
 	SE Isometric	Isometrisk SO
 	Search commands	Sök kommandon
 	Search fonts	Sök typsnitt
@@ -2120,6 +2190,8 @@ menu	Modify	Ändra
 	Set Layer Properties	Ange lageregenskaper
 	Set Layout Area	Ange layoutområde
 	Set Properties	Ange egenskaper
+	Set Size in Absolute Units	Ange storlek i absoluta enheter
+	Set Size Relative to Screen	Ange storlek relativt skärmen
 	Set Table Cell	Ange tabellcell
 	Set Table Cell Style	Ange tabellcellstil
 	Set Variable	Ange variabel
@@ -2129,9 +2201,11 @@ menu	Modify	Ändra
 	Shaded with Edges	Skuggad med kanter
 	Shades of Gray	Gråtoner
 	Share...	Dela...
+	Sheet / layout	Blad/layout
 	Sheet Books to PDF...	Blad till PDF-böcker...
 	Shift-click: invert this state on all other layers	Shift-klick: invertera detta tillstånd på alla andra lager
 	Shortcut Menu	Snabbmeny
+	Shortcut menu	Snabbmeny
 	Shortcut Menu: always enabled	Snabbmeny: alltid aktiverad
 	Shortcut Menu: enabled when command options are present	Snabbmeny: aktiverad när det finns kommandoalternativ
 	Show a basic title bar for the window buttons above CADCraft's own. GNOME doesn't draw title bars for apps, so this one doesn't follow its theme.	Visa en enkel namnlist för fönsterknapparna ovanför CADCrafts egen. GNOME ritar inte namnlister åt appar, så den här följer inte dess tema.
@@ -2152,7 +2226,9 @@ menu	Modify	Ändra
 	Show System Cursor	Visa systemets muspekare
 	Show the images as their files have them	Visa bilderna så som de är i sina filer
 	Show the layers of the objects you select	Visa lagren för de objekt du markerar
+	Show the Model tab, or work inside a viewport, to pick the window there	Visa fliken Modell, eller arbeta i en vyport, för att välja fönstret där
 	Show this configuration's viewports	Visa den här konfigurationens vyfönster
+	Show this layout's sheet, outside its viewports, to pick the window there	Visa layoutens blad, utanför dess vyportar, för att välja fönstret där
 	Show, move, resize and add the model area of every layout	Visa, flytta, ändra storlek på och lägg till modellområdet för varje layout
 	Show/Hide Lineweight	Visa/dölj linjetjocklek
 	Show/Hide Transparency	Visa/dölj genomskinlighet
@@ -2441,6 +2517,7 @@ menu	Modify	Ändra
 	Specify text width	Ange textbredd
 	Specify the angle between items	Ange vinkeln mellan objekten
 	Specify the angle to fill (+=ccw, -=cw)	Ange vinkel att fylla (+=moturs, -=medurs)
+	Specify the distance between columns	Ange avståndet mellan kolumnerna
 	Specify the distance between columns (|||)	Ange avståndet mellan kolumner (|||)
 	Specify the distance between levels	Ange avståndet mellan nivåer
 	Specify the distance between rows	Ange avståndet mellan rader
@@ -2513,6 +2590,7 @@ menu	Modify	Ändra
 	Surveyor's Units	Lantmäterienheter
 	SVG drawings (SVG, SVGZ)	SVG-ritningar (SVG, SVGZ)
 	SVG draws the sheet at 1:1: Fit to paper and the scale do not apply	SVG ritar bladet i 1:1: Anpassa till papper och skalan gäller inte
+	SVG draws the whole sheet at 1:1: Extents, Fit to paper and the scale do not apply	SVG ritar hela bladet i 1:1: Utsträckning, Anpassa till papper och skalan gäller inte
 	SW Isometric	Isometrisk SV
 	Sweep	Svep
 	Switch between model space in a viewport and paper space	Växla mellan modellrymd i ett vyfönster och pappersrymd
@@ -2523,6 +2601,7 @@ menu	Modify	Ändra
 	Symmetric	Symmetrisk
 	Synchronize Attributes	Synkronisera attribut
 	Synchronize Multiple-scale Positions	Synkronisera positioner för flera skalor
+	Synchronize Viewports	Synkronisera vyportar
 	Table Breaks	Tabellbrytningar
 	Table Cell Style	Tabellcellstil
 	Table Style...	Tabellstil...
@@ -2566,25 +2645,33 @@ menu	Modify	Ändra
 	That name is already in use, redefine it?	Namnet används redan. Vill du definiera om det?
 	Thaw All Layers	Tina alla lager
 	Thaw Layer	Tina lager
+	The address is too long to open.	Adressen är för lång för att öppnas.
 	The alternate font replaces a text style font that can't be found; empty: the built-in drafting font.	Ersättningstypsnittet ersätter ett typsnitt i en textstil som inte hittas; tomt: det inbyggda ritningstypsnittet.
 	The aperture is how near the cursor must come to a point for an object snap to find it.	Sökområdet anger hur nära en punkt markören måste komma för att objektfästet ska hitta den.
 	The attributes changed while this dialog was open. Review them and apply again.	Attributen ändrades medan dialogrutan var öppen. Granska dem och använd igen.
 	The attributes changed: the value was not applied.	Attributen ändrades: värdet användes inte.
+	The boundary picks belong to another drawing or space.	Gränsvalen hör till en annan ritning eller rymd.
 	The changes were not applied: {reason}	Ändringarna tillämpades inte: {reason}
+	The clipboard's cells can't be pasted as a table: {reason}.	Cellerna i Urklipp kan inte klistras in som en tabell: {reason}.
+	The clipboard's text can't be pasted as text: {reason}.	Texten i Urklipp kan inte klistras in som text: {reason}.
 	The current file doesn't look whole, so {name} stays as it is and the current file will be replaced.	Den aktuella filen verkar inte vara hel, så {name} lämnas som den är och den aktuella filen kommer att ersättas.
 	The current file is kept as {name} until the next save.	Den aktuella filen sparas som {name} till nästa sparande.
 	The default template and the automatic save file location are on Open and Save.	Standardmallen och platsen för automatiskt sparade filer finns under Öppna och spara.
 	The definition changed. Cancel and reopen the editor.	Definitionen har ändrats. Avbryt och öppna redigeraren igen.
 	The drawing changed. Cancel and reopen the editor.	Ritningen har ändrats. Avbryt och öppna redigeraren igen.
 	The drawing changed. Close the window and open it again.	Ritningen har ändrats. Stäng fönstret och öppna det igen.
+	The drawing could not be inserted.	Ritningen kunde inte infogas.
 	The drawing this window was opened for is closed; nothing was exported.	Ritningen som det här fönstret öppnades för är stängd; ingenting exporterades.
 	The drawing this window was opened for is closed; nothing was imported.	Ritningen som det här fönstret öppnades för är stängd; ingenting importerades.
 	The file could not be read to check whether someone else saved it ({reason}). Overwrite may replace their changes.	Filen kunde inte läsas för att kontrollera om någon annan har sparat den ({reason}). Skriv över kan ersätta deras ändringar.
 	The file is removed from the plot styles folder. Undo doesn't bring it back. Drawings that keep a copy of the table still plot with it.	Filen tas bort från mappen för plottstilar. Ångra återställer den inte. Ritningar som har en kopia av tabellen plottas fortfarande med den.
 	The graphics device stopped working (a driver reset or a GPU that stopped responding). CADCraft can't draw again until it restarts.	Grafikenheten slutade fungera (drivrutinen återställdes eller en GPU slutade svara). CADCraft kan inte rita igen förrän appen startas om.
+	The graphics driver reported an error ({count} times). CADCraft kept running, but the drawing may not display correctly.	Grafikdrivrutinen rapporterade ett fel ({count} gånger). CADCraft fortsatte att köras, men ritningen kanske inte visas korrekt.
+	The graphics driver reported an error. CADCraft kept running, but the drawing may not display correctly.	Grafikdrivrutinen rapporterade ett fel. CADCraft fortsatte att köras, men ritningen kanske inte visas korrekt.
 	The graphics driver reported an error{times}. CADCraft kept running, but the drawing may not display correctly.	Grafikdrivrutinen rapporterade ett fel{times}. CADCraft fortsatte att köras, men ritningen kanske inte visas korrekt.
 	The height must be a number, 0 or more.	Höjden måste vara ett tal, 0 eller mer.
 	The oblique angle must be between -85 and 85 degrees.	Snedställningsvinkeln måste vara mellan -85 och 85 grader.
+	The picture on the clipboard is too large to paste.	Bilden i Urklipp är för stor för att klistras in.
 	The settings must be a JSON object.	Inställningarna måste vara ett JSON-objekt.
 	The sheet as these settings plot it	Bladet så som de här inställningarna plottar det
 	The style was not renamed: {reason}	Stilen bytte inte namn: {reason}
@@ -2593,9 +2680,15 @@ menu	Modify	Ändra
 	The tag must not be empty or contain spaces	Taggen får inte vara tom eller innehålla blanksteg
 	The viewport of layout {name} is locked: unlock it to change its area	Vyfönstret i layouten {name} är låst: lås upp det för att ändra dess område
 	The width factor must be above 0 and at most 100.	Breddfaktorn måste vara större än 0 och högst 100.
+	The window was picked in another tab: the plot area is unchanged.	Fönstret valdes på en annan flik: plottområdet är oförändrat.
+	There is no drawing file at {path}.	Det finns ingen ritningsfil i {path}.
+	There is no file dialog here: type -INSERT and the drawing's path.	Det finns ingen fildialogruta här: skriv -INSERT och ritningens sökväg.
+	There is no file system here to open a drawing from.	Det finns inget filsystem här att öppna en ritning från.
 	There is no file system here to open {file} from; choose the file instead.	Det finns inget filsystem här att öppna {file} från; välj filen i stället.
+	There is no file system here: a drawing file can't be inserted. Open it and copy what you need instead.	Det finns inget filsystem här: en ritningsfil kan inte infogas. Öppna den och kopiera det du behöver i stället.
 	There is no plot styles folder here: tables are kept in the drawing.	Det finns ingen mapp för plottstilar här: tabellerna lagras i ritningen.
 	There is nothing here yet.	Här finns inget än.
+	There is nothing on the clipboard to paste into the drawing.	Det finns inget i Urklipp att klistra in i ritningen.
 	Thicken	Förtjocka
 	This block is already in the drawing, so its definition is used.	Det här blocket finns redan i ritningen, så dess definition används.
 	This drawing	Den här ritningen
@@ -2618,6 +2711,7 @@ menu	Modify	Ändra
 	Tolerance zero suppression	Nollundertryckning för tolerans
 	Tolerance...	Tolerans...
 	Tolerances	Toleranser
+	Too many hatch islands to measure the filled area.	För många skrafferingsöar för att mäta den fyllda arean.
 	Tool Bar	Verktygsfält
 	Tool Sets	Verktygsuppsättningar
 	TOP	OVAN
@@ -2630,6 +2724,7 @@ menu	Modify	Ändra
 	Trace	Bred linje
 	Track orthogonally only	Spåra bara ortogonalt
 	Track using all polar angle settings	Spåra med alla polära vinkelinställningar
+	Tracking line	Spårningslinje
 	Trailing	Avslutande
 	Transparent background	Transparent bakgrund
 	Trim	Trimma
@@ -2644,6 +2739,7 @@ menu	Modify	Ändra
 	Turned off, a right-click while a command runs does what Right-Click Customization sets for Command mode.	När det är avstängt gör ett högerklick under ett pågående kommando det som Anpassning av högerklick anger för kommandoläget.
 	Turned off, CADCraft never offers an update on its own; Help ▸ Check for Updates… still looks.	När detta är avstängt erbjuder CADCraft aldrig uppdateringar på eget initiativ; Hjälp ▸ Sök efter uppdateringar… söker fortfarande.
 	Turned off, it floats over the drawing. Drag its top edge to show more or fewer lines.	När det är avstängt svävar den över ritningen. Dra i dess överkant för att visa fler eller färre rader.
+	Turned off, it pans the drawing. Turned on, hold Shift to pan. It does not change how turning a mouse wheel zooms.	När det är av panoreras ritningen. När det är på håller du ned Shift för att panorera. Det påverkar inte hur mushjulet zoomar.
 	Turned off, the click starts a selection window and keeps what is selected.	När det är avstängt startar klicket ett markeringsfönster och behåller det som är markerat.
 	Turns	Varv
 	Type a command	Skriv ett kommando
@@ -2660,6 +2756,7 @@ menu	Modify	Ändra
 	Underline bottom line	Stryk under nedersta raden
 	Undo (⌘Z)	Ångra (⌘Z)
 	Undo Group of commands	Ångra kommandogrupp
+	Uniform background	Enhetlig bakgrund
 	Union	Förena
 	Unisolate Layer	Avsluta isolering av lager
 	Unitless	Enhetslös
@@ -2771,6 +2868,7 @@ menu	View	Visa
 	Write Block	Skriv block till fil
 	Write Block Pick	Skriv block till fil – välj
 	Write Block was opened on another drawing; open it again.	Skriv block till fil öppnades för en annan ritning; öppna det igen.
+	Write to this mail address?	Vill du skriva till den här e-postadressen?
 	X coordinate	X-koordinat
 	X offset (mm)	X-förskjutning (mm)
 	X-Ray	Röntgen
@@ -2802,11 +2900,24 @@ menu	View	Visa
 	{count} differences	{count} skillnader
 	{count} images	{count} bilder
 	{count} more types	{count} typer till
+	{date} UTC · {size} KB	{date} UTC · {size} KB
+	{entry} is not a number.	{entry} är inte ett tal.
 	{font} (not installed)	{font} (inte installerat)
 	{kind} (constraint {id})	{kind} (villkor {id})
 	{kind} constraint {name} = {expression}  (double-click to edit)	Villkor {kind} {name} = {expression}  (dubbelklicka för att redigera)
 	{name} changed on disk	{name} har ändrats på disken
 	{name} could not be checked	{name} kunde inte kontrolleras
+	{name} is already a block in this drawing, so its definition is placed, not the file's (to replace it, type -INSERT and the file's path). Pick the insertion point.	{name} finns redan som block i den här ritningen, så dess definition placeras, inte filens (om du vill ersätta den skriver du -INSERT och filens sökväg). Välj insättningspunkten.
+	{name} is drawn far from its base point, so its lower left corner goes where you click. To have it at its own coordinates, use INSERT with this name at {base} afterwards.	{name} är ritat långt från sin baspunkt, så dess nedre vänstra hörn hamnar där du klickar. Om du vill ha det vid dess egna koordinater använder du efteråt INSERT med det här namnet vid {base}.
+	{name} is inserted, but its layers are off or frozen, so nothing shows.	{name} har infogats, men dess lager är avstängda eller frysta, så inget visas.
+	{name} is inserted, but there are no objects in its model space to show.	{name} har infogats, men det finns inga objekt i dess modellrymd att visa.
+	{name} is inserted.	{name} har infogats.
+	{name} is inserted. The view did not show it, so it was zoomed to it.	{name} har infogats. Det syntes inte i vyn, så vyn zoomades till det.
+	{name} options	Alternativ för {name}
+	{name} was not attached. Check the command history.	{name} bifogades inte. Kontrollera kommandohistoriken.
+	{name} was not attached: close the open window or text editor first.	{name} bifogades inte: stäng först det öppna fönstret eller textredigeraren.
+	{name} was not attached: finish the current prompt first.	{name} bifogades inte: slutför först den aktuella ledtexten.
+	{name} was not attached: its name is not valid Unicode.	{name} bifogades inte: namnet är inte giltig Unicode.
 	{name} was not imported: close the open window first.	{name} importerades inte: stäng det öppna fönstret först.
 	{name}: draw its area	{name}: rita dess område
 	{name}: no area, click to give it one	{name}: inget område, klicka för att ge det ett
@@ -2835,8 +2946,10 @@ unit	{n} B	{n} B
 	{selected}/{total} selected	{selected}/{total} markerade
 	{sheet} (exports only this sheet)	{sheet} (exporterar bara det här bladet)
 	{sheet} (prints only this sheet)	{sheet} (skriver bara ut det här bladet)
+	{shortcut} is reserved for Restore Interface. Your shortcut for {command} was removed.	{shortcut} är reserverat för Återställ gränssnitt. Ditt kortkommando för {command} togs bort.
 	{style} (annotative)	{style} (annotativ)
 	{total} match(es) in {objects} object(s)	{total} träff(ar) i {objects} objekt
+	{why} The other files were skipped.	{why} De andra filerna hoppades över.
 	ƒx  New User Parameter	ƒx  Ny användarparameter
 	ΔLOC	ΔLOC
 	−LOC	−LOC
