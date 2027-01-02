@@ -2659,3 +2659,167 @@
 	“{name}” was not exported: its replacement file was not found. Export the remaining data sets?
 	“{name}” was not reverted: its file was not found.
 	It has been preserved. Editing panels or resetting the workspace will replace it.
+	A path with that name already exists.
+	A variable name must start with a letter, an underscore or a colon, and may contain only letters, digits, periods, hyphens, underscores and colons.
+	Add a vector mask
+	Add all
+	Add elements
+	Add Vector Mask To Selection
+	Added to the library
+	Another variable is already called “{name}”.
+	Another variable of a different type is already called “{name}”.
+	Answer the open question before creating layers.
+	Answer the open question before starting Liquify.
+	Applied to the layer
+	Apply character style
+	Apply color overlay
+	Apply layer style
+	Apply or cancel the pin warp first.
+	Apply the Perspective Warp?
+	Are you sure you want to delete "{name}"?
+	Auto Display Panel
+	Back to the list of libraries
+	Based on
+	Black Body
+	Blur Focal Distance
+	Blur Method
+	Bottom off
+	Bottom on
+	Cancel could not take back the applied data set.
+	Cancel could not take back the applied data set: other changes came after it.
+	Character style
+	Character styles
+	Color Picker (Overlay Color)
+	Could not complete the Motion Blur command because the selected area is empty.
+	Could not complete the Offset command because the selected area is empty.
+	Could not relink the smart object: "{name}" is damaged or in a format PhotoCraft cannot open.
+	Could not relink the smart object: {error}
+	Create new library
+	Cross twisted {angle}° clockwise
+	Cross twisted {angle}° counterclockwise
+	Deselect all measurements
+	Discard the changes to all frames of the layer “{layer}”?
+	Document Profile - {profile}
+	Don't Apply
+	Drag on the image to draw planes along its surfaces. Snap plane edges together to form corners.
+	Drag the corner pins to reshape the perspective, or use the straighten buttons in the options bar.
+	Draw more planes if needed, then select Warp in the options bar to adjust the perspective.
+	Enter a frame name
+	Enter a name for the new path.
+	Enter a name for the variable.
+	Enter a name for the workspace.
+	Export selected measurements
+	Export Template
+	File:
+	Finish placing the current file or cancel before dropping another file.
+	Fix Green/Magenta Fringe
+	Flame isn't available on a Smart Object.
+	Foreground color
+	Foreground color set
+	Height (px):
+	HSB
+	HSB/HSL Parameters
+	HSL
+	ICC Profile is off for this save, and a {standard} file that keeps the document's color embeds its profile. Convert the color to the destination, or save with ICC Profile on.
+	ICC Profile: {name}
+	Import Template
+	Increase Strength to smooth grain. Higher values can soften fine details.
+	Input mode
+	Inset Image
+	Intersect Vector Mask With Selection
+	Iris
+	JIS Maximum
+	JIS Weak
+	Kept with the text; line breaks and spacing do not follow it yet.
+	Kinsoku
+	Layer effect stroke color
+	Layer mask thumbnail
+	Layer style
+	Layer styles
+	Left off
+	Left on
+	less than {angle}
+	Libraries can't be saved now. They last until PhotoCraft closes.
+	Libraries keep colors, character styles, layer styles and graphics for use in every document.
+	Library name
+	Liquify could not open because the document or target changed.
+	Lock Layers is not available from this shortcut on the Background.
+	Make the fitted lines ordinary type that looks the same
+	measurementLog.autoDisplayPanel takes {"on": true or false}, or nothing to switch it
+	Metadata template files are unavailable in the browser.
+	Mojikumi
+	Mojikumi Set 1
+	Mojikumi Set 2
+	Mojikumi Set 3
+	Mojikumi Set 4
+	No layers were created because the document or selected layer changed.
+	No Templates Found
+	Number of Lines
+	Open SVG
+	Perspective Warp: drag the pins to adjust the perspective, then press Enter to commit
+	Picture Frame isn't available on a Smart Object.
+	Place from Local Disk - Embedded
+	Place from Local Disk - Linked
+	Reading {name}
+	Ready to Warp
+	Record measurements to the Measurement Log
+	Reduce the block edges left by JPEG compression and the halos along them. Halos around edges inside a block stay unchanged.
+	Release
+	Reset Color Balance
+	Reset Threshold
+	Right off
+	Right on
+	Row order
+	Select a layer and use + to add its colors, its style or a graphic of it.
+	Select all measurements
+	Select the layer mask
+	Select the vector mask
+	Set color
+	Show on Artboard Creation
+	Size Ratio:
+	Some libraries could not be loaded
+	Some library files can't be read. They are left as they are.
+	Spectrum
+	Specular Highlights
+	Start building a library
+	Step 1 of 2: Define Planes
+	Step 2 of 2: Adjust Perspective
+	Straight cross at {angle}°
+	Subtract Vector Mask From Selection
+	That name is reserved for the Work Path. Enter another name for the new path.
+	The color policy was not applied: access to the working-space profile file in Color Settings was denied
+	The color policy was not applied: converting to the working space would change the document's color mode
+	The color policy was not applied: the profile file of the working space in Color Settings can't be read
+	The command permissions changed. Choose the template again.
+	The document could not be converted to the working space: it keeps its profile
+	The document or its active layer changed, so no frame was restored. Choose Restore All Frames again.
+	The file changed on disk. Check the size again.
+	The File Info dialog changed. Choose the template again.
+	The inner bevel may look different when the effects become separate layers. Continue?
+	The measurements were exported, but not all of their histogram files: {error}
+	The metadata template has no packet.
+	The metadata templates folder is unavailable.
+	The name "{name}" belongs to a built-in workspace. Choose another name.
+	The Perspective Warp or its document has changed.
+	The profile file of the working space in Color Settings can't be used: the default working space was used instead
+	The shape was not placed: the transform before it is still being applied. Drop it again.
+	The template path is not Unicode.
+	The text layer changed before it could be warped.
+	To apply this filter and keep the text editable, convert the layer to a Smart Object. If you choose Rasterize, you can no longer edit the text.
+	Tool:
+	Top off
+	Top on
+	Transparent pixels are locked on this layer. Liquify may give unexpected results at its edges.
+	Trim away
+	Twirl preview
+	TXT (Tab delimited)
+	Untitled.txt
+	Warping this text removes its Faux Bold. Continue?
+	Width (px):
+	Width and Height must be at least 1 px
+	Width and Height must keep the drawing's proportions
+	Working CMYK - {profile}
+	Working Gray - {profile}
+	Working RGB - {profile}
+	XMP Files (*.xmp)
+	{preview}. {description}
